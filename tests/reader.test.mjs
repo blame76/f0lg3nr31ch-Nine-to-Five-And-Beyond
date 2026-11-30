@@ -5,7 +5,7 @@ import {spawnSync} from 'node:child_process';
 import {validateManifest,markdownToHtml} from '../scripts/lib.mjs';
 const c=JSON.parse(readFileSync('config/site.json','utf8')),m=JSON.parse(readFileSync('content/chapters/index.json','utf8'));
 test('Exact brand and canonical site',()=>{assert.equal(c.name,'f0lg3nr31ch');assert.equal(c.subtitle,'Nine to Five. And Beyond.');assert.equal(c.site_url,'https://folgenreich.benjamin-lam.de');});
-test('At least nine author-approved chapter snapshots, including Friday and the service onboarding',()=>{assert.ok(m.chapters.length>=9);assert.equal(new Set(m.chapters.map(x=>x.id)).size,m.chapters.length);for(const x of m.chapters){assert.ok(existsSync(x.path));assert.match(x.source_blob_sha,/^[a-f0-9]{40}$/);assert.ok(readFileSync(x.path,'utf8').length>(['die-gleiche-arbeit-nur-schneller','die-kleine-delle','eine-echte-entlastung','ein-ganz-normaler-donnerstag'].includes(x.id)?3000:(x.id==='der-t-rex-effekt'?6000:8000)));}});
+test('At least nine author-approved chapter snapshots, including Friday and the service onboarding',()=>{assert.ok(m.chapters.length>=9);assert.equal(new Set(m.chapters.map(x=>x.id)).size,m.chapters.length);for(const x of m.chapters){assert.ok(existsSync(x.path));assert.match(x.source_blob_sha,/^[a-f0-9]{40}$/);assert.ok(readFileSync(x.path,'utf8').length>(x.id==='darum-ging-es-nicht'?2800:(['die-gleiche-arbeit-nur-schneller','die-kleine-delle','eine-echte-entlastung','ein-ganz-normaler-donnerstag'].includes(x.id)?3000:(x.id==='der-t-rex-effekt'?6000:8000))));}});
 test('Public chapter markdown omits internal editorial labels',()=>{
  for(const chapter of m.chapters){
   const opening=readFileSync(chapter.path,'utf8').split(String.fromCharCode(10)).slice(0,8).join(' ');
@@ -27,3 +27,6 @@ test('Approved published chapters may be indexed independently of legal release 
 test('Manifest validation',()=>{assert.deepEqual(validateManifest(c,m),[]);const bad=structuredClone(m);bad.chapters[0].status='draft';assert.ok(validateManifest(c,bad).length>0);const badConfig={...c,published_chapters_indexing_approved:'yes'};assert.match(validateManifest(badConfig,m).join(' '),/published_chapters_indexing_approved must be boolean/);});
 test('Escaping in markdown reader',()=>{assert.match(markdownToHtml('Hello <script>'),/&lt;script&gt;/);});
 test('Validation executable',()=>{const r=spawnSync(process.execPath,['scripts/check.mjs'],{encoding:'utf8'});assert.equal(r.status,0,r.stderr);});
+
+// Folge 22 ist eine bewusst kurze Miniatur; der vollständige freigegebene Schluss ist verbindlich.
+test('Folge 22 behält den lakonischen Schluss',()=>{const text=readFileSync('content/chapters/darum-ging-es-nicht.md','utf8');assert.ok(text.trimEnd().endsWith('Alex wusste genau, was jetzt zu tun war.\n\nIn der Fehlermeldung stand es nicht.'));});

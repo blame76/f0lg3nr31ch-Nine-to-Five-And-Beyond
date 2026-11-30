@@ -87,7 +87,24 @@ export function renderCampaignImage(chapter){
  // Familienkalender motif: a smiling pixel dinosaur and a readable calendar.
  // No external asset, font or network request; social crawlers receive one 1200x630 PNG.
  // Self-contained fictional bakery and chocolate-cake visuals, generated as PNG.
- if(c.union_strike_card===true){
+ if(c.coffee_card===true){
+  const cream=[247,234,211],ink=[67,43,30],wood=[153,104,72],light=[255,247,232],coffee=[85,45,24];
+  fillRect(0,0,W,H,cream);
+  fillRect(700,0,500,H,wood);
+  for(let y=0;y<H;y+=64)fillRect(700,y,500,2,[139,91,62]);
+  function oval(cx,cy,rx,ry,color){for(let dy=-ry;dy<=ry;dy++){const dx=rx*Math.sqrt(Math.max(0,1-dy*dy/(ry*ry)));fillRect(cx-dx,cy+dy,dx*2+1,1,color);}}
+  oval(938,343,209,196,[112,74,51]);oval(938,328,202,192,light);oval(938,328,175,166,[228,210,182]);
+  oval(1085,326,51,43,light);oval(1085,326,30,22,wood);
+  oval(938,328,140,140,light);oval(938,328,119,119,coffee);oval(938,328,111,111,[128,72,37]);oval(920,307,80,73,[145,84,43]);
+  text('GUTER KAFFEE',55,86,8,ink);
+  text('BRAUCHT KEINEN',55,170,7,ink);
+  text('BESONDEREN ANLASS.',55,235,5,ink);
+  fillRect(55,320,565,3,wood);
+  text('NUR EINE EINGESCHALTETE',55,365,4,ink);
+  text('KAFFEEMASCHINE.',55,414,5,ink);
+  fillRect(0,580,W,50,ink);
+  text('FIKTIVE KAFFEEWERBUNG - ROMANFOLGE '+String(position).padStart(2,'0'),35,595,3,cream);
+ } else if(c.union_strike_card===true){
   // Original, deterministic strike-poster alternative. No real organisation or event.
   const ink=[27,26,24],paper=[248,231,188],red=[186,28,35],bright=[220,42,43],shade=[116,24,29];
   fillRect(0,0,W,H,paper);

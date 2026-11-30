@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "chapter_id": "darum-ging-es-nicht",
+  "reviewed_on": "2026-11-30",
+  "editorial_note": "Die Veranstaltung, der Vortrag und die Shops sind fiktiv. Die Quellen vertiefen Fehlermeldungen, Barrierefreiheit, Sicherheit und Wissenstransfer; die psychologischen Studien sind keine Erklärung oder Diagnose der Romanfigur. Eine Meldung über eine nicht aufgegebene Bestellung setzt einen verlässlich bekannten Bestellstatus voraus.",
+  "sources": [
+    {
+      "id": "fehlermeldungen",
+      "placement": "inline",
+      "anchor": "Es ging um Sprache. Um die Frage, was eine Fehlermeldung mit einem Menschen macht, der eigentlich nur etwas kaufen möchte.",
+      "title": "Verständliche Fehlermeldungen",
+      "description": "Der UX-Leitfaden empfiehlt sichtbare, konstruktive und respektvolle Fehlermeldungen, die bei der Behebung helfen.",
+      "publisher": "Nielsen Norman Group",
+      "source_title": "Error-Message Guidelines (2023)",
+      "url": "https://www.nngroup.com/articles/error-message-guidelines/"
+    },
+    {
+      "id": "formularfehler",
+      "placement": "inline",
+      "anchor": "Er ließ ein Pflichtfeld leer. Die Fehlermeldung erschien direkt unter dem Feld.",
+      "title": "Fehler bei der Eingabe",
+      "description": "Das Designsystem empfiehlt Meldungen am betroffenen Feld, die erklären, was schiefging und wie es korrigiert werden kann.",
+      "publisher": "GOV.UK Design System",
+      "source_title": "Error message",
+      "url": "https://design-system.service.gov.uk/components/error-message/"
+    },
+    {
+      "id": "sicherheit",
+      "placement": "inline",
+      "anchor": "Der Fehler wurde protokolliert. Es gab eine Referenznummer, eine Benachrichtigung und eine ausführliche technische Dokumentation.",
+      "title": "Interne Fehlerdetails und Nutzerkommunikation",
+      "description": "Der Sicherheitsleitfaden empfiehlt die Trennung von interner Fehlerprotokollierung und öffentlichen Fehlermeldungen. Verständliche Hinweise müssen keine vertraulichen Systemdetails offenlegen.",
+      "publisher": "OWASP",
+      "source_title": "Error Handling Cheat Sheet",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/Error_Handling_Cheat_Sheet.html"
+    },
+    {
+      "id": "barrierefreiheit",
+      "placement": "further",
+      "title": "Barrierefreie Fehleridentifikation",
+      "description": "WCAG 2.2 verlangt in Erfolgskriterium 3.3.1 bei automatisch erkannten Eingabefehlern die Identifikation des betroffenen Elements und eine textliche Beschreibung. Das Kriterium bezieht sich nicht pauschal auf jeden Systemfehler.",
+      "publisher": "W3C WAI",
+      "source_title": "Understanding SC 3.3.1: Error Identification",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/error-identification"
+    },
+    {
+      "id": "einstellungseffekt",
+      "placement": "further",
+      "title": "Vertraute Lösungen lenken Aufmerksamkeit",
+      "description": "In Schachexperimenten untersuchten Bilalić, McLeod und Gobet, wie vertraute Lösungsmuster die Aufmerksamkeit erfahrener Spieler binden. Das ist eine mögliche Analogie, keine Diagnose der Romanfigur.",
+      "publisher": "Bilalić, McLeod & Gobet / Cognition",
+      "source_title": "Why good thoughts block better ones: The mechanism of the pernicious Einstellung (set) effect (2008)",
+      "url": "https://ora.ox.ac.uk/objects/uuid%3A35f1a6b9-7f69-4201-a085-e14aafff912f"
+    },
+    {
+      "id": "expertise",
+      "placement": "further",
+      "title": "Expertenwissen vermitteln",
+      "description": "Die Untersuchung von Hinds, Patterson und Pfeffer betrachtet den Zusammenhang zwischen Expertise, Wissenstransfer und der anschließenden Leistung von Anfängern. Sie erlaubt keine pauschale Aussage über alle Experten.",
+      "publisher": "Hinds, Patterson & Pfeffer / Journal of Applied Psychology",
+      "source_title": "Bothered by abstraction: The effect of expertise on knowledge transfer and subsequent novice performance (2001)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11768064/"
+    }
+  ]
+}

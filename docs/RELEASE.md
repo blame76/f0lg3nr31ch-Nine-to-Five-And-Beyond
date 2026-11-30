@@ -108,3 +108,7 @@ Auf ausdrücklichen Veröffentlichungsauftrag: unveränderte Manuskriptfassung a
 ## Folge 21 – Bis auf Weiteres. (26.11.2026)
 
 Auf ausdrücklichen Veröffentlichungsauftrag: redaktionell überarbeitete Fortsetzung von Folge 20. Die unterschiedlichen Ursachen bleiben getrennt; nur geprüfte technische Ausnahmen kommen infrage. Keine beschlossenen Entlassungen oder neue Beauftragung der Grafikerin. Zwei fiktive interne Unterlagen. Vier geprüfte Quellen zu Risikomanagement, regionaler Wirtschaftsstruktur, Ausbildung und Beteiligung. Typografische fiktive Arbeitgeberkampagne: „Wir übernehmen Verantwortung. Auch wenn es sich nicht rechnet?“ Die globalen Freigabe- und Rechtsflags bleiben unverändert. Live-Auslieferung nach Merge gesondert prüfen.
+
+## Folge 22 – Darum ging es nicht. (30.11.2026)
+
+Ausdrückliche Autorenfreigabe nach drei Feinschliffen (konkrete Formularprüfung, gestrichener Wiederholungssatz, lakonischer Dialog). Quelle: privater Manuskript-PR #35, Revision 7d5f08b720860bdae9739a2f017ab0eb06a8f9c2. Sechs Hintergrundquellen, drei dezente Textanker und drei Vertiefungen. Die psychologischen Studien sind keine Diagnose der Romanfigur. Fiktive Kaffeewerbung als eigenständig im Reader-Build erzeugte PNG-Grafik (Tasse auf Holz, warme Farben), keine reale Rösterei oder Warenbestellung. Bestehende globale Rechts- und Indexierungsflags unverändert. Live-Auslieferung nach Merge gesondert prüfen.
