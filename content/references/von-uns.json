@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "chapter_id": "von-uns",
+  "reviewed_on": "2026-12-01",
+  "editorial_note": "Die Agentur, Personen, Arbeitsunterlagen, Fachbeitrag und technischen Versuche sind fiktiv. Die externen Quellen sind real. Die Folge zeigt ein mögliches Arbeitsmodell, nicht den Nachweis einer realen Prozessvalidierung oder rechtlich geklärter Modelltrainingsdaten.",
+  "sources": [
+    {
+      "id": "impostor",
+      "placement": "inline",
+      "anchor": "Alex musste an den Vortrag vom Vorabend denken.",
+      "title": "Expertise und Selbstzweifel",
+      "description": "Der Vortrag war eine Inspiration für die Folge, gehört beim Bremer Webmontag am 30.11.2026. Kraft diskutiert Selbstzweifel und den Unterschied zwischen überzeugender Sprache und tatsächlich geprüftem Wissen. Der Beitrag ist keine Zustimmung des Vortragenden zur fiktiven Arbeitsweise.",
+      "publisher": "Justus Kraft / Moinframe",
+      "source_title": "Embracing the Impostor (Konferenzbericht, 16.10.2026)",
+      "url": "https://moinfra.me/posts/kirby-konf-2026"
+    },
+    {
+      "id": "strangler",
+      "placement": "inline",
+      "anchor": "Die Suche ließ sich unabhängig vom übrigen System ersetzen.",
+      "title": "Schrittweise Modernisierung",
+      "description": "Fowler beschreibt die schrittweise Ablösung von Legacy-Funktionalität und die Bedeutung von Übergangslösungen. Das Muster ist kein Nachweis genereller Kostenvorteile.",
+      "publisher": "Martin Fowler",
+      "source_title": "Strangler Fig (2024)",
+      "url": "https://martinfowler.com/bliki/StranglerFigApplication.html"
+    },
+    {
+      "id": "aws",
+      "placement": "further",
+      "title": "Grenzen der Übergangsarchitektur",
+      "description": "Der Praxisleitfaden beschreibt Koexistenz, Routing und Rückbau sowie Voraussetzungen und Risiken. Eine Rückfallstrategie muss für die konkrete Funktion ausgearbeitet werden.",
+      "publisher": "AWS Prescriptive Guidance",
+      "source_title": "Strangler fig pattern",
+      "url": "https://docs.aws.amazon.com/prescriptive-guidance/latest/modernization-decomposing-monoliths/strangler-fig.html"
+    },
+    {
+      "id": "drpr",
+      "placement": "further",
+      "title": "Verantwortungsvolle KI in der PR",
+      "description": "Die berufsethische Richtlinie behandelt Transparenz, Wahrhaftigkeit, menschliche Kontrolle und KI-Kompetenz. Sie ist kein Gesetz und belegt keine tatsächlichen Abläufe der fiktiven Agentur.",
+      "publisher": "Deutscher Rat für Public Relations",
+      "source_title": "DRPR-Richtlinie zum Einsatz von KI in der PR (17.09.2026)",
+      "url": "https://drpr-online.de/kodizes/drpr-richtlinien/drpr-richtlinie-zum-einsatz-von-ki-in-pr/"
+    },
+    {
+      "id": "ap",
+      "placement": "further",
+      "title": "KI als redaktionelles Hilfsmittel",
+      "description": "AP beschreibt zulässige Assistenzaufgaben, behält aber Quellenprüfung und redaktionelles Urteil bei Menschen. Journalistische Standards sind nicht automatisch PR-Vorschriften.",
+      "publisher": "Associated Press",
+      "source_title": "AP updates newsroom standards for artificial intelligence (23.07.2026)",
+      "url": "https://www.ap.org/the-definitive-source/announcements/ap-updates-newsroom-standards-for-artificial-intelligence/"
+    },
+    {
+      "id": "common-pile",
+      "placement": "further",
+      "title": "Nachvollziehbarere Trainingsdaten",
+      "description": "Das Projekt untersucht Sprachmodelltraining auf Texten aus gemeinfreien und offen lizenzierten Sammlungen. Es ist keine Garantie für sämtliche Rechte, Modellvarianten oder Eignung im deutschen PR-Alltag.",
+      "publisher": "Common Pile / Hugging Face",
+      "source_title": "Announcing the Common Pile and Comma v0.1 (2025)",
+      "url": "https://huggingface.co/blog/common-pile/common-pile-v0p1-announcement"
+    }
+  ]
+}
