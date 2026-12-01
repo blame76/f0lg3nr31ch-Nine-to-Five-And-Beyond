@@ -872,6 +872,45 @@
         "path": "content/references/darum-ging-es-nicht.json",
         "reviewed_on": "2026-11-30"
       }
+    },
+    {
+      "id": "von-uns",
+      "title": "Von uns.",
+      "description": "Alex entdeckt einen hervorragenden Fachartikel aus seiner eigenen Abteilung. Nur kennt ihn dort niemand. In der Unternehmenskommunikation erfährt er, wie er entstanden ist.",
+      "source_ref": "1cf07fd579a24d48a96ebc116b4b8bc95edfef6c/episodes/texts/von-uns.md",
+      "source_blob_sha": "3c39946ee3488647cf517d94e477c8f615c91aea",
+      "status": "approved",
+      "position": 23,
+      "path": "content/chapters/von-uns.md",
+      "campaign": {
+        "category": "Fiktive Fachredaktion · Unternehmenskommunikation",
+        "headline": "Sie müssen nicht alles wissen.",
+        "subheadline": "Aber Sie sollten wissen, wer es weiß.",
+        "promise": "Wir machen Ihr Wissen sichtbar.",
+        "context": "Fiktive Agenturkampagne aus der Romanwelt. Keine buchbare Dienstleistung.",
+        "seo_title": "Von uns. – KI-gestützte Fachredaktion und Expertise",
+        "seo_description": "Folge 23 des Romans Folgenreich: Wie menschliche Fachkompetenz, Redaktion und KI bei der Unternehmenskommunikation zusammenarbeiten.",
+        "social_title": "Sie müssen nicht alles wissen.",
+        "social_description": "Aber Sie sollten wissen, wer es weiß. Fiktive Fachredaktion aus Folgenreich.",
+        "image": "share/von-uns.png",
+        "image_alt": "Fiktive Werbekampagne: Sie müssen nicht alles wissen. Aber Sie sollten wissen, wer es weiß.",
+        "image_lines": [
+          "SIE MUESSEN NICHT",
+          "ALLES WISSEN."
+        ],
+        "image_detail": [
+          "ABER SIE SOLLTEN WISSEN",
+          "WER ES WEISS."
+        ],
+        "accent": "#A7B8A5"
+      },
+      "approved_by": "Benjamin Lam",
+      "approved_at": "2026-12-01",
+      "research": {
+        "status": "linked",
+        "path": "content/references/von-uns.json",
+        "reviewed_on": "2026-12-01"
+      }
     }
   ]
 }
