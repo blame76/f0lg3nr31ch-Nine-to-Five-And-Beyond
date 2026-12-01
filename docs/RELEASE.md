@@ -112,3 +112,7 @@ Auf ausdrücklichen Veröffentlichungsauftrag: redaktionell überarbeitete Forts
 ## Folge 22 – Darum ging es nicht. (30.11.2026)
 
 Ausdrückliche Autorenfreigabe nach drei Feinschliffen (konkrete Formularprüfung, gestrichener Wiederholungssatz, lakonischer Dialog). Quelle: privater Manuskript-PR #35, Revision 7d5f08b720860bdae9739a2f017ab0eb06a8f9c2. Sechs Hintergrundquellen, drei dezente Textanker und drei Vertiefungen. Die psychologischen Studien sind keine Diagnose der Romanfigur. Fiktive Kaffeewerbung als eigenständig im Reader-Build erzeugte PNG-Grafik (Tasse auf Holz, warme Farben), keine reale Rösterei oder Warenbestellung. Bestehende globale Rechts- und Indexierungsflags unverändert. Live-Auslieferung nach Merge gesondert prüfen.
+
+## Folge 23 – Von uns. (01.12.2026)
+
+Ausdrückliche Autorenfreigabe. Vollständiges Manuskript aus privatem Branch draft/2026-12-01-von-uns, Revision 1cf07fd579a24d48a96ebc116b4b8bc95edfef6c. Fiktive Dokumente und eingebetteter Fachartikel in bestehender Akten-Darstellung, Quellen separat. Justus Kraft als erste Inspirationsquelle; keine Übernahme seiner Figur. Fachartikel, technische Versuche und Beteiligte innerhalb der Romanwelt fiktiv. Eigene typografische Share-Preview. Globale Indexierungs- und Rechtsfreigabeflags unverändert. Zwei eigenständige Magazinbeiträge in separater redaktioneller Arbeit.
