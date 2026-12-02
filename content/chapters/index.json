@@ -916,8 +916,8 @@
       "id": "nicht-mehr-verfuegbar",
       "title": "Nicht mehr verfügbar.",
       "description": "Nach einem Lagerbrand muss Alex die Bestellannahme eines Elektronikhändlers stoppen. Was aus den Bestellungen geworden ist, weiß zunächst niemand.",
-      "source_ref": "20bbb2220f8ac610ad7210dc775bef721d146f96/episodes/texts/nicht-mehr-verfuegbar.md",
-      "source_blob_sha": "d43c42edd5b2948a3e410856e88571a78bab1764",
+      "source_ref": "26ebb3bd9ef4632440199ad32579a43f5446d03d/episodes/texts/nicht-mehr-verfuegbar.md",
+      "source_blob_sha": "41240609d0c8fd651fa44928f63f77e3ba187412",
       "status": "approved",
       "position": 24,
       "path": "content/chapters/nicht-mehr-verfuegbar.md",
@@ -948,6 +948,46 @@
       "research": {
         "status": "linked",
         "path": "content/references/nicht-mehr-verfuegbar.json",
+        "reviewed_on": "2026-12-02"
+      },
+      "modified_on": "2026-12-02"
+    },
+    {
+      "id": "bis-weihnachten",
+      "title": "Bis Weihnachten.",
+      "description": "Der Lagerbrand bindet Alex' Team. Andere Kunden warten, Mitarbeiter müssen nach Hause und Martin muss entscheiden, wie viel Risiko die Agentur übernimmt.",
+      "source_ref": "26ebb3bd9ef4632440199ad32579a43f5446d03d/episodes/texts/bis-weihnachten.md",
+      "source_blob_sha": "c8a3ff9933ec3f0231b87bc8a8342d7ad1c8985c",
+      "status": "approved",
+      "position": 25,
+      "path": "content/chapters/bis-weihnachten.md",
+      "campaign": {
+        "category": "Fiktive Mittagstischwerbung",
+        "headline": "Auch heute. Solange der Vorrat reicht.",
+        "subheadline": "Kartoffel-Möhren-Stampf mit gebratenen Champignons.",
+        "promise": "Zeit für eine Mittagspause.",
+        "context": "Fiktive Mittagstischwerbung aus der Romanwelt. Keine bestellbaren Speisen.",
+        "seo_title": "Bis Weihnachten. – Arbeitszeit und Verantwortung",
+        "seo_description": "Folge 25 des Romans Folgenreich: Ein ungeplanter Notfalleinsatz, offene Rechnungen, andere Kunden und private Verpflichtungen bringen die Agentur an ihre Grenzen.",
+        "social_title": "Auch heute. Solange der Vorrat reicht.",
+        "social_description": "Kartoffel-Möhren-Stampf mit gebratenen Champignons. Fiktive Mittagstischwerbung aus Folgenreich.",
+        "image": "share/bis-weihnachten.png",
+        "image_alt": "Fiktive Mittagstischwerbung: Kartoffel-Möhren-Stampf mit gebratenen Champignons.",
+        "image_lines": [
+          "AUCH HEUTE.",
+          "MITTAGSTISCH."
+        ],
+        "image_detail": [
+          "KARTOFFEL-MOEHREN-STAMPF",
+          "MIT GEBRATENEN CHAMPIGNONS."
+        ],
+        "accent": "#DDB780"
+      },
+      "approved_by": "Benjamin Lam",
+      "approved_at": "2026-12-02",
+      "research": {
+        "status": "linked",
+        "path": "content/references/bis-weihnachten.json",
         "reviewed_on": "2026-12-02"
       }
     }
