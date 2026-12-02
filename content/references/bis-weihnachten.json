@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "chapter_id": "bis-weihnachten",
+  "reviewed_on": "2026-12-02",
+  "editorial_note": "Die Agentur, internen Unterlagen und Beträge sind fiktiv. Kundenbezogener Aufwand ist nicht mit der gesamten Arbeitszeit gleichzusetzen. Die Szene stellt keine arbeits- oder insolvenzrechtliche Einzelfallprüfung dar.",
+  "sources": [
+    {
+      "id": "arbeitszeit",
+      "placement": "inline",
+      "anchor": "Und wann hast du Pause gemacht?",
+      "title": "Arbeitszeit und tägliche Höchstgrenzen",
+      "description": "§ 3 ArbZG begrenzt die werktägliche Arbeitszeit grundsätzlich auf acht Stunden; eine Verlängerung auf zehn Stunden ist an Ausgleichsvoraussetzungen gebunden. Ausnahmen und Anwendungsbereich sind im Einzelfall zu prüfen.",
+      "publisher": "Gesetze im Internet",
+      "source_title": "§ 3 Arbeitszeitgesetz",
+      "url": "https://www.gesetze-im-internet.de/arbzg/__3.html"
+    },
+    {
+      "id": "vorleistung",
+      "placement": "inline",
+      "anchor": "Wer hat uns die zusätzlichen Leistungen beauftragt?",
+      "title": "Gefährdete Gegenleistung",
+      "description": "§ 321 BGB regelt unter bestimmten Voraussetzungen die Unsicherheitseinrede bei Vorleistungspflichten. Daraus folgt kein pauschales Recht, alle laufenden Vertragsleistungen einzustellen.",
+      "publisher": "Gesetze im Internet",
+      "source_title": "§ 321 Bürgerliches Gesetzbuch",
+      "url": "https://www.gesetze-im-internet.de/bgb/__321.html"
+    },
+    {
+      "id": "geschaeftsfuehrung",
+      "placement": "inline",
+      "anchor": "Dann betrachten wir das als bewusst eingegangenes Risiko. Nicht als sicheren Zahlungseingang.",
+      "title": "Sorgfalt der Geschäftsführung",
+      "description": "§ 43 GmbHG regelt die Sorgfaltspflichten von GmbH-Geschäftsführern. Die Zulässigkeit eines konkreten Risikobudgets hängt von der jeweiligen Situation ab.",
+      "publisher": "Gesetze im Internet",
+      "source_title": "§ 43 GmbH-Gesetz",
+      "url": "https://www.gesetze-im-internet.de/gmbhg/__43.html"
+    },
+    {
+      "id": "ruhezeit",
+      "placement": "further",
+      "title": "Ruhezeit nach Arbeitsende",
+      "description": "§ 5 ArbZG sieht grundsätzlich elf Stunden ununterbrochene Ruhezeit vor. Anwendbarkeit und gesetzliche Ausnahmen sind gesondert zu prüfen.",
+      "publisher": "Gesetze im Internet",
+      "source_title": "§ 5 Arbeitszeitgesetz",
+      "url": "https://www.gesetze-im-internet.de/arbzg/__5.html"
+    }
+  ]
+}
