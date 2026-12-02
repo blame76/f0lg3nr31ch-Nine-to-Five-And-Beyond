@@ -911,6 +911,45 @@
         "path": "content/references/von-uns.json",
         "reviewed_on": "2026-12-01"
       }
+    },
+    {
+      "id": "nicht-mehr-verfuegbar",
+      "title": "Nicht mehr verfügbar.",
+      "description": "Nach einem Lagerbrand muss Alex die Bestellannahme eines Elektronikhändlers stoppen. Was aus den Bestellungen geworden ist, weiß zunächst niemand.",
+      "source_ref": "20bbb2220f8ac610ad7210dc775bef721d146f96/episodes/texts/nicht-mehr-verfuegbar.md",
+      "source_blob_sha": "d43c42edd5b2948a3e410856e88571a78bab1764",
+      "status": "approved",
+      "position": 24,
+      "path": "content/chapters/nicht-mehr-verfuegbar.md",
+      "campaign": {
+        "category": "Fiktive IT-Notfallvorsorge",
+        "headline": "Wenn nichts mehr läuft.",
+        "subheadline": "Notfallplanung beginnt vor dem Ausfall.",
+        "promise": "Wiederherstellung testen, bevor sie gebraucht wird.",
+        "context": "Fiktive Agenturkampagne aus der Romanwelt. Keine buchbare Dienstleistung.",
+        "seo_title": "Nicht mehr verfügbar. – Lagerbrand und IT-Notfall",
+        "seo_description": "Folge 24 des Romans Folgenreich: Ein Lagerbrand, ein Bestellstopp und ein ungetesteter Wiederanlauf bringen einen Elektronikhändler in Bedrängnis.",
+        "social_title": "Wenn nichts mehr läuft.",
+        "social_description": "Notfallplanung beginnt vor dem Ausfall. Fiktive Agenturkampagne aus Folgenreich.",
+        "image": "share/nicht-mehr-verfuegbar.png",
+        "image_alt": "Fiktive IT-Notfallvorsorge: Wenn nichts mehr läuft. Notfallplanung beginnt vor dem Ausfall.",
+        "image_lines": [
+          "WENN NICHTS",
+          "MEHR LAEUFT."
+        ],
+        "image_detail": [
+          "NOTFALLPLANUNG BEGINNT",
+          "VOR DEM AUSFALL."
+        ],
+        "accent": "#B4A092"
+      },
+      "approved_by": "Benjamin Lam",
+      "approved_at": "2026-12-02",
+      "research": {
+        "status": "linked",
+        "path": "content/references/nicht-mehr-verfuegbar.json",
+        "reviewed_on": "2026-12-02"
+      }
     }
   ]
 }
