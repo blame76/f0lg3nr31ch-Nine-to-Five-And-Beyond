@@ -116,3 +116,7 @@ Ausdrückliche Autorenfreigabe nach drei Feinschliffen (konkrete Formularprüfun
 ## Folge 23 – Von uns. (01.12.2026)
 
 Ausdrückliche Autorenfreigabe. Vollständiges Manuskript aus privatem Branch draft/2026-12-01-von-uns, Revision 1cf07fd579a24d48a96ebc116b4b8bc95edfef6c. Fiktive Dokumente und eingebetteter Fachartikel in bestehender Akten-Darstellung, Quellen separat. Justus Kraft als erste Inspirationsquelle; keine Übernahme seiner Figur. Fachartikel, technische Versuche und Beteiligte innerhalb der Romanwelt fiktiv. Eigene typografische Share-Preview. Globale Indexierungs- und Rechtsfreigabeflags unverändert. Zwei eigenständige Magazinbeiträge in separater redaktioneller Arbeit.
+
+## Folge 24 – Nicht mehr verfügbar. (02.12.2026)
+
+Ausdrückliche Autorenfreigabe für die vollständige, unveränderte Manuskriptfassung aus privatem Draft-PR #37, Revision `20bbb2220f8ac610ad7210dc775bef721d146f96`. Der Bestellabgleich wird als zugängliche Tabelle dargestellt; vier Inline-Hintergründe und drei Vertiefungen sind von der Prosa getrennt. Privatwagenablösung ist eine fiktive örtliche Lösung, keine verifizierte Dienstvorschrift. Typografische Share-Preview zur fiktiven IT-Notfallvorsorge statt eines Brandfotos. Keine vorweggenommene Insolvenzentscheidung. Rechtliche Gesamtfreigabe und bestehende Indexierungsflags unverändert. Kein unabhängiges Gegenreview bestätigt. Live-Auslieferung nach Merge gesondert prüfen.
