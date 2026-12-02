@@ -143,6 +143,18 @@ output('roman/index.html',page({title:'Alle Folgen',slug:'roman/',body:'<section
 for(let i=0;i<list.length;i++){
  const c=list[i],raw=readFileSync(path.join(root,c.path),'utf8').replace(/^# [^\n]+\n+/,'');
  let research=c.research.status==='linked' ? renderResearchChapter(raw,readJson(c.research.path),c.id) : {chapterHtml:c.id==='eigentlich-ganz-okay'?renderDocumentChapter(raw):markdownToHtml(raw),notesHtml:''};
+ // Episode 24: retain the approved Markdown verbatim and render its one status table
+ // as accessible HTML rather than a paragraph of pipe-delimited text.
+ if(c.id==='nicht-mehr-verfuegbar'){
+  const matches=raw.match(/^\|[^\n]+(?:\n\|[^\n]+)+$/gm)||[];
+  if(matches.length!==1)throw new Error('Folge 24: expected one status table');
+  const source=matches[0], rows=source.split('\n').map(line=>line.trim().slice(1,-1).split('|').map(cell=>cell.trim()));
+  if(rows.length!==7||rows.some(row=>row.length!==2)||!rows[1].every(cell=>/^:?-+:?$/.test(cell)))throw new Error('Folge 24: invalid status table');
+  const old=markdownToHtml(source);
+  if(research.chapterHtml.split(old).length!==2)throw new Error('Folge 24: status table not unique');
+  const table='<div class="akte-table-wrap"><table aria-label="Bestellabgleich, Arbeitsstand 09:12 Uhr"><thead><tr>'+rows[0].map(cell=>'<th scope="col">'+e(cell)+'</th>').join('')+'</tr></thead><tbody>'+rows.slice(2).map(row=>'<tr>'+row.map(cell=>'<td>'+e(cell)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
+  research={...research,chapterHtml:research.chapterHtml.replace(old,table)};
+ }
  // Reader exception requested by the author: no academic sources or outbound links
  // for this private-life miniaturе, only a short weekend sign-off.
  if(c.id==='eine-echte-entlastung'){

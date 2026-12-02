@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "chapter_id": "nicht-mehr-verfuegbar",
+  "reviewed_on": "2026-12-02",
+  "editorial_note": "Brand, Händler, Beschäftigte und Bestellzahlen sind fiktiv. Die Quellen erläutern reale Abläufe und Risiken, nicht einen konkreten Schadensfall. Die Ablösung per Privatwagen ist eine fiktive örtliche Lösung, keine allgemeine Dienstvorschrift.",
+  "sources": [
+    {
+      "id": "schichtwechsel",
+      "placement": "inline",
+      "anchor": "Können wir den Wechsel hier vor Ort durchführen?",
+      "title": "Besatzungswechsel außerhalb der Wache",
+      "description": "Die Johanniter berichten über einen Schichtwechsel-Pkw zur Ablösung an einer Klinik. Das belegt die Möglichkeit einer Ablösung außerhalb der Wache, nicht die konkrete Privatwagenregelung oder den Funkablauf im Roman.",
+      "publisher": "Johanniter-Unfall-Hilfe",
+      "source_title": "Schichtwechsel-PKW im Rettungsdienst eingeführt (2024)",
+      "url": "https://www.johanniter.de/presse/nachricht/schichtwechsel-pkw-im-rettungsdienst-eingefuehrt-11511/"
+    },
+    {
+      "id": "versandstatus",
+      "placement": "inline",
+      "anchor": "Sendungsnummer seit gestern Mittag. Elektronisch angekündigt.",
+      "title": "Versandlabel und tatsächliche Übergabe",
+      "description": "Die elektronische Ankündigung bezeichnet die Übermittlung der Versanddaten. Sie bestätigt nicht, dass die physische Sendung bereits übernommen wurde.",
+      "publisher": "DHL",
+      "source_title": "Bedeutung des Sendungsstatus",
+      "url": "https://www.dhl.de/de/privatkunden/hilfe-kundenservice/sendungsverfolgung/was-bedeutet-mein-sendungsstatus.html"
+    },
+    {
+      "id": "restore",
+      "placement": "inline",
+      "anchor": "Die komplette Umgebung aus der Sicherung hochgezogen.",
+      "title": "Datensicherung und Wiederherstellungstests",
+      "description": "Der IT-Grundschutz-Baustein beschreibt fehlende Wiederherstellungstests als Risiko. Erfolgreiche Sicherungsläufe allein gewährleisten keine erfolgreiche Wiederherstellung.",
+      "publisher": "IT-Grundschutzkompendium (Online-Fassung)",
+      "source_title": "CON.3 Datensicherungskonzept",
+      "url": "https://www.it-grundschutzkompendium.de/con_konzepte_und_vorgehensweisen/con.3_datensicherungskonzept"
+    },
+    {
+      "id": "reserve",
+      "placement": "inline",
+      "anchor": "Unser Zahlungsdienstleister prüft gerade, ob er weitere Auszahlungen an uns zurückhält.",
+      "title": "Reserven bei Zahlungsdiensten",
+      "description": "PayPal nennt unter anderem Lieferfristen, Konflikte und Rückbuchungen als Faktoren für mögliche Sicherheitsreserven. Der Zahlungsdienstleister in der Geschichte ist nicht näher bezeichnet.",
+      "publisher": "PayPal",
+      "source_title": "Warum wird mein Geld als Reserve einbehalten?",
+      "url": "https://www.paypal.com/de/cshelp/article/warum-wird-mein-geld-als-reserve-einbehalten-help392"
+    },
+    {
+      "id": "versicherung",
+      "placement": "further",
+      "title": "Fälligkeit einer Versicherungsleistung",
+      "description": "§ 14 VVG regelt die Fälligkeit nach notwendigen Erhebungen und unter Voraussetzungen einen Abschlagsanspruch nach einem Monat. Eine sofortige Schadenzahlung ist nicht garantiert.",
+      "publisher": "Gesetze im Internet",
+      "source_title": "§ 14 Versicherungsvertragsgesetz",
+      "url": "https://www.gesetze-im-internet.de/vvg_2008/__14.html"
+    },
+    {
+      "id": "rueckabwicklung",
+      "placement": "further",
+      "title": "Gegenleistung bei ausgeschlossener Leistungspflicht",
+      "description": "§ 326 BGB regelt unter anderem den Wegfall der Gegenleistung und Rückforderung bei ausgeschlossener Leistungspflicht. Eine Verzögerung oder ein Lagerbrand bedeutet nicht automatisch Unmöglichkeit.",
+      "publisher": "Gesetze im Internet",
+      "source_title": "§ 326 Bürgerliches Gesetzbuch",
+      "url": "https://www.gesetze-im-internet.de/bgb/__326.html"
+    },
+    {
+      "id": "insolvenz",
+      "placement": "further",
+      "title": "Antragspflicht bei Insolvenzreife",
+      "description": "§ 15a InsO verlangt bei den erfassten Rechtsformen den Antrag ohne schuldhaftes Zögern bei Zahlungsunfähigkeit oder Überschuldung. Die Höchstfristen sind keine allgemeine Schonfrist.",
+      "publisher": "Gesetze im Internet",
+      "source_title": "§ 15a Insolvenzordnung",
+      "url": "https://www.gesetze-im-internet.de/inso/__15a.html"
+    }
+  ]
+}
