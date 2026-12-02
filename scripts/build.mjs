@@ -155,6 +155,22 @@ for(let i=0;i<list.length;i++){
   const table='<div class="akte-table-wrap"><table aria-label="Bestellabgleich, Arbeitsstand 09:12 Uhr"><thead><tr>'+rows[0].map(cell=>'<th scope="col">'+e(cell)+'</th>').join('')+'</tr></thead><tbody>'+rows.slice(2).map(row=>'<tr>'+row.map(cell=>'<td>'+e(cell)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
   research={...research,chapterHtml:research.chapterHtml.replace(old,table)};
  }
+ // Episode 25: three fictional documents retain the approved prose and table contents.
+ if(c.id==='bis-weihnachten'){
+  const docs=raw.split(/^---\s*$/m).map(s=>s.trim()).filter(s=>s.startsWith('**FOLGENREICH ·'));
+  if(docs.length!==3)throw new Error('Folge 25: expected three fictional documents');
+  for(const doc of docs){
+   const tables=doc.match(/^\|[^\n]+(?:\n\|[^\n]+)+$/gm)||[];
+   if(tables.length!==1)throw new Error('Folge 25: expected one table per document');
+   const source=tables[0],rows=source.split('\n').map(line=>line.trim().slice(1,-1).split('|').map(cell=>cell.trim()));
+   if(rows.length<3||rows.some(row=>row.length!==rows[0].length)||!rows[1].every(cell=>/^:?-+:?$/.test(cell)))throw new Error('Folge 25: invalid table');
+   const original=markdownToHtml(doc),oldTable=markdownToHtml(source);
+   if(research.chapterHtml.split(original).length!==2||original.split(oldTable).length!==2)throw new Error('Folge 25: document or table not unique');
+   const table='<div class="akte-table-wrap"><table><thead><tr>'+rows[0].map(cell=>'<th scope="col">'+e(cell)+'</th>').join('')+'</tr></thead><tbody>'+rows.slice(2).map(row=>'<tr>'+row.map(cell=>'<td>'+e(cell)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
+   const rendered='<section class="roman-dokument roman-akte" aria-label="Fiktive interne Unterlage"><p class="dokument-label">Fiktive interne Unterlage</p>'+original.replace(oldTable,table)+'</section>';
+   research={...research,chapterHtml:research.chapterHtml.replace(original,rendered)};
+  }
+ }
  // Reader exception requested by the author: no academic sources or outbound links
  // for this private-life miniaturе, only a short weekend sign-off.
  if(c.id==='eine-echte-entlastung'){
