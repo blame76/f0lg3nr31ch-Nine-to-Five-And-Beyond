@@ -194,7 +194,7 @@ Alex sagte zunächst nichts.
 
 Der Geschäftsführer legte auf.
 
-Alex öffnete den Laptop am Küchentisch. Der Shop war erreichbar. Auf der Startseite war noch das Banner für die verlängerten Cyber-Monday-Angebote zu sehen.
+Alex öffnete den Laptop am Küchentisch. Neben ihm stand die Tasse, die er sich gerade eingeschenkt hatte. Der Shop war erreichbar. Auf der Startseite war noch das Banner für die verlängerten Cyber-Monday-Angebote zu sehen.
 
 *Nur solange der Vorrat reicht.*
 
@@ -436,6 +436,18 @@ Das Dokument zur Wiederanlaufplanung, nach dem er gesucht hatte, fand er nicht.
 
 ---
 
+Kurz nach zwölf fragte Leon, ob jemand mit in die Küche komme.
+
+„Geh schon mal“, sagte Alex. „Ich muss noch kurz telefonieren.“
+
+Jamal sah auf die Uhr.
+
+„Ich auch gleich.“
+
+Als Leon zurückkam, saßen beide noch an ihren Rechnern.
+
+---
+
 Am frühen Nachmittag traf der erste Export des Logistikdienstleisters ein.
 
 Es gab Bestellungen, zu denen zwei Versandlabels erzeugt worden waren. Es gab Aufträge mit mehreren Paketen. Manche waren nur teilweise gepackt worden. Bei anderen fehlte im Shop jede Rückmeldung, obwohl der Paketdienst bereits einen Übernahmescan gemeldet hatte.
@@ -499,6 +511,8 @@ Alex leitete die Frage an den Kunden weiter. Er würde dafür keine Antwort erfi
 Jamal hatte inzwischen einen Teil der Transaktionen mit den Bestellungen und Versanddaten abgleichen können. Für eine erste Gruppe lagen ausreichend belastbare Informationen vor, um dem Kunden konkrete Vorschläge zur weiteren Bearbeitung zu machen. Für den Rest fehlten Daten oder Entscheidungen.
 
 „Wir kommen voran“, sagte er.
+
+„Ich bin allerdings um fünf weg.“
 
 Alex nickte.
 
