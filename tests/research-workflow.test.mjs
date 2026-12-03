@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {validateManifest,readJson,markdownToHtml} from '../scripts/lib.mjs';
-import {renderResearchChapter,validateResearchSources} from '../scripts/references.mjs';
+import {renderResearchChapter,validateResearchSources,renderResearchProse} from '../scripts/references.mjs';
 
 const config=readJson('config/site.json');
 const manifest=readJson('content/chapters/index.json');
@@ -34,7 +34,7 @@ test('All chapter-specific source anchors are distinct, ordered and genuinely in
   assert.equal((notesHtml.match(/rel="noopener noreferrer"/g)||[]).length,catalog.sources.length);
   assert.doesNotMatch(notesHtml,/<script|<iframe|<img/i);
   const noMarkers=chapterHtml.replace(/ <sup class="research-sup">[\s\S]*?<\/sup>/g,'');
-  assert.equal(noMarkers,markdownToHtml(prose),'Rendered source notes must not change the approved prose: '+chapter.id);
+  assert.equal(noMarkers,renderResearchProse(prose,chapter.id),'Rendered source notes must not change the approved prose: '+chapter.id);
  }
 });
 test('Future chapters cannot be approved without a source review or a reasoned exception',()=>{
