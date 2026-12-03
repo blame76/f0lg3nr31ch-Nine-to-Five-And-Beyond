@@ -1,6 +1,7 @@
-import {escapeHtml, markdownToHtml} from './lib.mjs';
+import {escapeHtml, markdownToHtml, renderDocumentChapter} from './lib.mjs';
 
 const e = escapeHtml;
+export const renderResearchProse=(chapterText,chapterId)=>chapterId==='der-kurze-dienstweg'?renderDocumentChapter(chapterText,{expectedDocuments:5,expectedDashboards:0}):markdownToHtml(chapterText);
 const safeUrl = value => typeof value==='string' && /^https:\/\/[^\s<>"']+$/.test(value);
 const key = id => 'hintergrund-'+id;
 
@@ -9,7 +10,7 @@ export function validateResearchSources(chapterText, catalog, expectedChapterId=
   if(catalog?.schema_version!==1 || catalog?.chapter_id!==expectedChapterId || !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(expectedChapterId||'') || !Array.isArray(catalog?.sources)) return ['Ungültiger Quellenkatalog'];
   if(!/^\d{4}-\d{2}-\d{2}$/.test(catalog.reviewed_on||'')) errors.push('Fehlendes Quellen-Prüfdatum');
   if(!catalog.editorial_note || catalog.editorial_note.length<30) errors.push('Fehlende redaktionelle Einordnung');
-  const ids=new Set(), html=markdownToHtml(chapterText);
+  const ids=new Set(), html=renderResearchProse(chapterText,expectedChapterId);
   let lastAnchorPosition=-1;
   for(const source of catalog.sources) {
     if(!source || typeof source!=='object') {errors.push('Ungültiger Quelleneintrag');continue;}
@@ -32,7 +33,7 @@ export function validateResearchSources(chapterText, catalog, expectedChapterId=
 export function renderResearchChapter(chapterText, catalog, expectedChapterId=catalog?.chapter_id) {
   const errors=validateResearchSources(chapterText,catalog,expectedChapterId);
   if(errors.length) throw new Error(errors.join('\n'));
-  let html=markdownToHtml(chapterText), i=0;
+  let html=renderResearchProse(chapterText,expectedChapterId), i=0;
   for(const source of catalog.sources.filter(s=>s.placement==='inline')) {
     i++;
     const needle=e(source.anchor), paragraphs=html.match(/<p>[\s\S]*?<\/p>/g)||[];

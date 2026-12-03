@@ -70,7 +70,7 @@ export function markdownToHtml(markdown){
 }
 
 /** Fictional documents are part of the narrative, not research notes. */
-export function renderDocumentChapter(markdown){
+export function renderDocumentChapter(markdown,{expectedDocuments=4,expectedDashboards=1}={}){
   const parts=markdown.split(/^::: (akte|dashboard|ende)\s*$/m);
   let result='',mode=null,documents=0,dashboards=0;
   const renderBody=body=>{
@@ -97,6 +97,6 @@ export function renderDocumentChapter(markdown){
       result+='<section class="roman-dokument roman-'+mode+'" aria-label="'+label+'"><p class="dokument-label">'+label+'</p>'+renderBody(parts[i])+'</section>\n';
     }else result+=markdownToHtml(parts[i])+'\n';
   }
-  if(mode||documents!==4||dashboards!==1)throw new Error('Folge 19: expected four documents and one dashboard');
+  if(mode||documents!==expectedDocuments||dashboards!==expectedDashboards)throw new Error('Unexpected number of fictional documents or dashboards');
   return result;
 }

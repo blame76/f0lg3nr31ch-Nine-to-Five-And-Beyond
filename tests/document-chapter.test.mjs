@@ -15,3 +15,12 @@ test('Episode 19 preserves narrative order and renders four fictional records pl
  assert.throws(()=>renderDocumentChapter(raw.replace('::: ende','::: akte')));
  assert.ok(renderDocumentChapter(raw.replace('Tariq hatte bereits','<script>Tariq hatte bereits')).includes('&lt;script&gt;'));
 });
+
+test('Episode 27 renders five fictional records and preserves the CRM ending',()=>{
+ const raw=readFileSync('content/chapters/der-kurze-dienstweg.md','utf8');
+ const html=renderDocumentChapter(raw,{expectedDocuments:5,expectedDashboards:0});
+ assert.equal((html.match(/class="roman-dokument roman-akte"/g)||[]).length,5);
+ assert.match(html,/<th scope="col">Rechnerische Restkapazität<\/th>/);
+ assert.doesNotMatch(html,/::: /);
+ assert.match(html.trim(),/<p>Es war eine gute Woche gewesen\.<\/p>$/);
+});
