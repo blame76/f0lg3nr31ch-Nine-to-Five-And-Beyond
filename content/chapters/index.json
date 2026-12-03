@@ -990,6 +990,46 @@
         "path": "content/references/bis-weihnachten.json",
         "reviewed_on": "2026-12-02"
       }
+    },
+    {
+      "id": "understatement",
+      "title": "Der Admin: Understatement",
+      "description": "Ein vielversprechender B2B-Pitch, ein laufender Notfalleinsatz und ein Gespräch in der Kaffeeküche über Erbschaften, Leistung und berufliche Freiheit.",
+      "source_ref": "58c3e96a2893ff004d7e325d5625740ae3b5fd2a/episodes/texts/understatement.md",
+      "source_blob_sha": "fe516cbe49a2dbac9fe85f173af241e6e6597c09",
+      "status": "approved",
+      "position": 26,
+      "path": "content/chapters/understatement.md",
+      "campaign": {
+        "category": "Fiktive Anzeige · Nachlassplanung",
+        "headline": "Richtig Vererben,",
+        "subheadline": "oder die Kunst nicht einfach tot umzufallen.",
+        "promise": "Vorsorge statt Überraschungen.",
+        "context": "Satirische Anzeige aus der Romanwelt. Keine buchbare Dienstleistung und keine Rechts- oder Steuerberatung.",
+        "seo_title": "Der Admin: Understatement – Arbeit, Erbschaft und Privileg",
+        "seo_description": "Folge 26 des fiktiven Romans Folgenreich: Ein B2B-Pitch, ein laufender Notfalleinsatz und ein Gespräch über Vermögen, Leistung und Freiheit.",
+        "social_title": "Richtig Vererben, oder die Kunst nicht einfach tot umzufallen.",
+        "social_description": "Fiktive Anzeige aus Folgenreich. Romanfolge 26: Der Admin – Understatement.",
+        "image": "share/understatement.png",
+        "image_alt": "Fiktive Anzeige: Richtig Vererben, oder die Kunst nicht einfach tot umzufallen.",
+        "image_lines": [
+          "RICHTIG VERERBEN",
+          "ODER DIE KUNST NICHT",
+          "EINFACH TOT UMZUFALLEN."
+        ],
+        "image_detail": [
+          "VORSORGE STATT",
+          "UEBERRASCHUNGEN."
+        ],
+        "accent": "#DCCDA9"
+      },
+      "approved_by": "Benjamin Lam",
+      "approved_at": "2026-12-03",
+      "research": {
+        "status": "linked",
+        "path": "content/references/understatement.json",
+        "reviewed_on": "2026-12-03"
+      }
     }
   ]
 }

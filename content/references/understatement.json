@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "chapter_id": "understatement",
+  "reviewed_on": "2026-12-03",
+  "editorial_note": "Die Romanhandlung, Unternehmen, Vermögensangaben und Personen sind fiktiv. Die Quellen beleuchten unterschiedliche Perspektiven auf Erbschaft, Leistung, Eigentum und berufliche Freiheit. Forschungsbefunde, journalistische Recherchen und persönliche Positionen sind voneinander zu unterscheiden. Die Anzeige ist fiktiv und keine Rechts- oder Steuerberatung.",
+  "sources": [
+    {
+      "id": "familienvermoegen",
+      "placement": "inline",
+      "anchor": "„Seine Familie ist wohl ziemlich vermögend“, warf Martin ein.",
+      "title": "Vermögende Familien und berufliche Freiheit",
+      "description": "Isabell Stamm beschreibt in einem Forschungsbericht den Wandel von Unternehmerfamilien hin zu Gesellschafter- und Investorenfamilien. Die Berufswahl der Nachkommen und die Rolle als Eigentümer können auseinanderfallen. Qualitative Forschung, keine Aussage über die fiktive Familie.",
+      "publisher": "Max-Planck-Institut für Gesellschaftsforschung",
+      "source_title": "Vermögende Familien im Kapitalismus (2023)",
+      "url": "https://www.mpifg.de/1205989/2023-05-forsch-bericht-stamm"
+    },
+    {
+      "id": "sicherheitsnetz",
+      "placement": "inline",
+      "anchor": "„Würde ich auch gerne mal ausprobieren. Unternehmertum mit Sicherheitsnetz.“",
+      "title": "Unternehmerischer Erfolg und sein Sicherheitsnetz",
+      "description": "Sebastian Klein reflektiert seine eigenen Gründungserfahrungen und gesellschaftlichen Voraussetzungen unternehmerischen Erfolgs. Ein persönlicher Essay mit normativen Positionen, kein repräsentativer Forschungsbefund.",
+      "publisher": "Neue Narrative",
+      "source_title": "Die Wirtschaft der Zukunft braucht Zebras",
+      "url": "https://www.neuenarrative.de/magazin/die-wirtschaft-der-zukunft-braucht-zebras"
+    },
+    {
+      "id": "karriere",
+      "placement": "inline",
+      "anchor": "Ein erheblicher Teil seines Lebens bestand darin, sich und anderen zu beweisen, dass seine Leistungen nicht ausschließlich das Ergebnis seiner Herkunft waren.",
+      "title": "Familienvermögen als Karrierefaktor",
+      "description": "Gisa Funck bespricht Julia Friedrichs’ Buch über die Bedeutung von Erbschaften für Lebenswege und Chancen und benennt auch Schwächen des Buches. Rezension von 2015, keine aktuelle Vermögensstatistik.",
+      "publisher": "Deutschlandfunk",
+      "source_title": "Sachbuch Wir Erben – Vermögen wird zum Karrierefaktor (03.08.2015)",
+      "url": "https://www.deutschlandfunk.de/sachbuch-wir-erben-vermoegen-wird-zum-karrierefaktor-100.html"
+    },
+    {
+      "id": "erben-apuz",
+      "placement": "further",
+      "title": "Erben aus unterschiedlichen Perspektiven",
+      "description": "Die APuZ-Themenausgabe versammelt Beiträge zur gesellschaftlichen, wirtschaftlichen und rechtlichen Bedeutung von Erbschaften. Die einzelnen Beiträge vertreten unterschiedliche wissenschaftliche und normative Perspektiven.",
+      "publisher": "Bundeszentrale für politische Bildung",
+      "source_title": "Aus Politik und Zeitgeschichte: Erben (10/2026)",
+      "url": "https://www.bpb.de/shop/zeitschriften/apuz/erben-2026/"
+    },
+    {
+      "id": "friedrichs",
+      "placement": "further",
+      "title": "Leseempfehlung: Wir Erben",
+      "description": "Julia Friedrichs untersucht journalistisch, wie familiäres Vermögen Chancen, Entscheidungen und Lebensentwürfe beeinflusst. Das Original erschien 2015 als Wir Erben: Was Geld mit Menschen macht; der Link führt zur späteren Taschenbuchausgabe mit geändertem Untertitel. Keine vollständige Buchauswertung.",
+      "publisher": "Piper / Berlin Verlag",
+      "source_title": "Julia Friedrichs: Wir Erben",
+      "url": "https://www.piper.de/buecher/wir-erben-isbn-978-3-492-30899-1"
+    },
+    {
+      "id": "klein",
+      "placement": "further",
+      "title": "Leseempfehlung: Toxisch reich",
+      "description": "Sebastian Klein setzt sich aus eigener Erfahrung und mit gesellschaftspolitischer Positionierung mit extremem Reichtum auseinander. Die Veranstaltungsseite dokumentiert die Buchvorstellung im Gespräch mit Julia Friedrichs; sie ersetzt keine vollständige Buchlektüre.",
+      "publisher": "Publix / oekom Verlag (Buch)",
+      "source_title": "Toxisch reich – Buchpremiere von Sebastian Klein (03.04.2025)",
+      "url": "https://www.publix.de/veranstaltungen/toxisch-reich"
+    },
+    {
+      "id": "rick",
+      "placement": "further",
+      "title": "Reichtum und steuerliche Privilegien",
+      "description": "Der Immobilienunternehmer Josef Rick kritisiert in der MONITOR-Reportage auch steuerliche Gestaltungsmöglichkeiten, von denen er selbst profitiert. Ein journalistisch eingeordnetes Einzelbeispiel, keine allgemeine Aussage über die Besteuerung großer Vermögen.",
+      "publisher": "WDR MONITOR",
+      "source_title": "Reichtum verpflichtet? Die Verantwortung der Superreichen (01.08.2024)",
+      "url": "https://www1.wdr.de/daserste/monitor/sendungen/monitor-reichtum-verpflichtet-110.html"
+    }
+  ]
+}
