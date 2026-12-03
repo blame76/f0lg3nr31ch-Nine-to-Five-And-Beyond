@@ -8,7 +8,9 @@ Sie hatten gemeinsam in einem Verein gesessen, dessen Veranstaltungen Ralf inzwi
 
 Einen Tisch bekam er eigentlich immer.
 
-„Wie läuft's bei euch?“, fragte sein Gegenüber.
+Ihm gegenüber saß Thomas, Geschäftsführer von Kavelgrund, einem Fachhandel für Haus, Garten und Werkstatt.
+
+„Wie läuft's bei euch?“, fragte Thomas.
 
 „Kann mich nicht beklagen. Viel Bewegung gerade. KI natürlich. Das verändert bei uns im Moment eine ganze Menge.“
 
@@ -24,7 +26,7 @@ In den vergangenen Jahren war es allerdings zunehmend schwieriger geworden, die 
 
 Nicht zuletzt deshalb, weil er sie gelegentlich verkaufte, bevor jemand geprüft hatte, ob man sie überhaupt erbringen konnte.
 
-„Sag mal“, begann sein Gegenüber, „ihr macht doch auch Onlineshops, oder?“
+„Sag mal“, begann Thomas, „ihr macht doch auch Onlineshops, oder?“
 
 „Alles.“
 
@@ -54,7 +56,7 @@ Ralf nahm sein Handy.
 
 „Dafür kennt man sich doch.“
 
-Der Geschäftsführer öffnete sein Postfach und suchte nach der Nachricht seines kaufmännischen Leiters.
+Thomas öffnete sein Postfach und suchte nach der Nachricht von Markus, seinem kaufmännischen Leiter.
 
 „Ich hab manchmal das Gefühl, die wollen uns für jede Kleinigkeit ein Angebot schreiben.“
 
@@ -68,7 +70,7 @@ Der Geschäftsführer öffnete sein Postfach und suchte nach der Nachricht seine
 
 Der Kellner räumte die Teller ab.
 
-„Und dann hört man überall, was inzwischen mit KI möglich ist“, sagte der Geschäftsführer.
+„Und dann hört man überall, was inzwischen mit KI möglich ist“, sagte Thomas.
 
 Ralf nickte.
 
@@ -108,7 +110,7 @@ Neben seinem Teller lag ein Buch.
 
 *Delegieren für Fortgeschrittene – Wie Sie Ihre Probleme erfolgreich zu denen anderer Menschen machen.*
 
-Eine Mitarbeiterin aus der zentralen Ressourcenplanung kam herein.
+Nadine aus der zentralen Ressourcenplanung kam herein.
 
 „Moin.“
 
@@ -154,7 +156,7 @@ In der Ressourcenplanung gab es eine Suchfunktion.
 
 Man konnte nach Gesellschaften, Standorten, Qualifikationen, Rollen und verfügbaren Kapazitäten filtern.
 
-Die Mitarbeiterin suchte nach PHP.
+Nadine suchte nach PHP.
 
 Sie erhielt siebenundzwanzig Ergebnisse.
 
@@ -174,10 +176,10 @@ Nach Auswahl von Magento waren es noch sechs.
 | --- | --- | ---: |
 | Jamal | PHP, Magento | 2 Std. |
 | Leon | PHP, Magento, ERP | 3 Std. |
-| Entwickler A | PHP, Magento | 6 Std. |
-| Entwicklerin B | PHP, Magento | 4 Std. |
+| Florian | PHP, Magento | 6 Std. |
+| Anja | PHP, Magento | 4 Std. |
 | Daniel | PHP, Magento | 5 Std. |
-| Entwickler D | PHP, Magento | 8 Std. |
+| Carsten | PHP, Magento | 8 Std. |
 
 Grundlage: hinterlegte Qualifikationen und bestätigte Projektbuchungen.
 
@@ -187,7 +189,7 @@ Nicht berücksichtigt: kurzfristige Störungen, noch nicht eingetragene Aufgaben
 
 Sie schrieb Alex an.
 
-**People & Operations**
+**Nadine · People & Operations**
 
 Moin, kurze Rückfrage. Sind Jamal und Leon heute vollständig gebunden?
 
@@ -197,7 +199,7 @@ Die Antwort kam einige Minuten später.
 
 Ja.
 
-**People & Operations**
+**Nadine · People & Operations**
 
 Auch keine Stunde?
 
@@ -207,15 +209,15 @@ Nein. Wir müssen bis 16 Uhr den Stand für den Elektronikhändler fertig haben.
 
 Sie bedankte sich und öffnete die nächste Gesellschaft.
 
-Der Entwickler mit acht Stunden Restkapazität hatte vor fünf Jahren zuletzt mit Magento gearbeitet. Inzwischen entwickelte er hauptsächlich Anwendungen auf Basis von Symfony.
+Carsten hatte vor fünf Jahren zuletzt mit Magento gearbeitet. Inzwischen entwickelte er hauptsächlich Anwendungen auf Basis von Symfony.
 
-Eine weitere Entwicklerin hatte angegeben, dass ihre Kapazitätsplanung nicht aktuell sei. Die für diese Woche vorgesehene Abnahme war verschoben worden. Stattdessen bereitete sie bereits die nächste Projektphase vor.
+Anja hatte angegeben, dass ihre Kapazitätsplanung nicht aktuell sei. Die für diese Woche vorgesehene Abnahme war verschoben worden. Stattdessen bereitete sie bereits die nächste Projektphase vor.
 
-Ein Kollege befand sich in einer internen Schulung.
+Florian befand sich in einer internen Schulung.
 
 Bei Daniel war nicht ersichtlich, weshalb er am Freitag überhaupt noch fünf Stunden verfügbar sein sollte.
 
-Bevor sie seinen Teamleiter anrufen konnte, meldete sich Ralf.
+Bevor sie Stefan, Daniels Teamleiter, anrufen konnte, meldete sich Ralf.
 
 „Hast du schon jemanden gefunden?“
 
@@ -323,7 +325,7 @@ Darunter stand die Frage, ob das nicht eigentlich Aufgabe der Projektleitung sei
 
 Die Diskussion war seit elf Tagen offen.
 
-Sie schloss das Dokument und rief Daniels Teamleiter an.
+Sie schloss das Dokument und rief Stefan an.
 
 „Daniel hätte theoretisch noch Kapazität.“
 
@@ -353,7 +355,7 @@ Magento kannte er gut.
 
 Das Shopsystem des Kunden, um den es ging, kannte er nicht.
 
-„Was soll ich denn machen?“, fragte er seinen Teamleiter.
+„Was soll ich denn machen?“, fragte er Stefan.
 
 „Erst mal draufgucken.“
 
@@ -387,7 +389,7 @@ Seine Tochter hatte am Nachmittag eine Veranstaltung in der Schule.
 
 „Mach das.“
 
-Der Teamleiter ging.
+Stefan ging.
 
 Zwei Minuten später erhielt Daniel eine Nachricht von Ralf.
 
@@ -407,9 +409,9 @@ Ja klar. Erst mal gucken.
 
 ---
 
-### 13:41 Uhr – Auf Kundenseite
+### 13:41 Uhr – Kavelgrund
 
-Die E-Commerce-Verantwortliche hatte das Angebot der Agentur bereits am Montag zur Freigabe weitergeleitet.
+Julia, die bei Kavelgrund für den Onlineshop verantwortlich war, hatte das Angebot der Agentur bereits am Montag zur Freigabe weitergeleitet.
 
 Sie hatte mit der Buchhaltung drei Referenzbestellungen zusammengestellt. Gemeinsam mit einem Entwickler der Agentur hatte sie weitere Konstellationen durchgesprochen, in denen der Fehler ebenfalls auftreten konnte.
 
@@ -435,7 +437,7 @@ Der geplante Umsetzungstermin war für die kommende Woche reserviert.
 
 „Keine Ahnung.“
 
-Sie schrieb dem kaufmännischen Leiter.
+Sie schrieb Markus.
 
 Die Antwort kam kurz darauf.
 
@@ -481,7 +483,7 @@ Sie lehnte sich in ihrem Stuhl zurück.
 
 Sie beendete das Gespräch.
 
-Der kaufmännische Leiter war vor anderthalb Jahren ins Unternehmen gekommen. Er hatte einige Verträge neu verhandelt, überflüssige Softwareabonnements gekündigt und eine Reihe von Ausgaben hinterfragt, über die vorher niemand besonders intensiv nachgedacht hatte.
+Markus war vor anderthalb Jahren ins Unternehmen gekommen. Er hatte einige Verträge neu verhandelt, überflüssige Softwareabonnements gekündigt und eine Reihe von Ausgaben hinterfragt, über die vorher niemand besonders intensiv nachgedacht hatte.
 
 Das war durchaus sinnvoll gewesen.
 
@@ -493,7 +495,7 @@ Bei der letzten Abteilungsbesprechung hatte er angekündigt, die Abhängigkeit v
 
 Ihre Frage, welche zusätzlichen Kapazitäten dafür intern geschaffen werden sollten, war unbeantwortet geblieben.
 
-Sie schrieb ihrer Ansprechpartnerin bei der Agentur, dass die Freigabe weiterhin ausstehe.
+Sie schrieb Miriam, ihrer Projektleiterin bei der Agentur Punktfuge, dass die Freigabe weiterhin ausstehe.
 
 Es war die dritte Nachricht dieser Art in dieser Woche.
 
@@ -507,7 +509,7 @@ Er war allerdings an einem Punkt angekommen, an dem er auf eine Rückmeldung des
 
 Er öffnete die Unterlagen von Ralf.
 
-Auf dem Angebot stand der Name einer Agentur, die er kannte.
+Auf dem Angebot stand der Name Punktfuge. Daniel kannte die Agentur.
 
 Er hatte nie dort gearbeitet. Er kannte aber einige ihrer Entwickler. Mit einem hatte er vor Jahren bei einem anderen Arbeitgeber zusammengearbeitet. Einen anderen traf er gelegentlich auf Entwicklerveranstaltungen. Mit einer Kollegin hatte er sich einmal länger über die Pflege älterer Shopsysteme unterhalten.
 
@@ -527,7 +529,7 @@ Daniel las den Namen des Kunden.
 
 Dann erinnerte er sich.
 
-Im vergangenen Sommer hatte er sich mit einem Entwickler der Agentur über schwierige Kundenbeziehungen unterhalten.
+Im vergangenen Sommer hatte er sich mit Nils, einem Entwickler von Punktfuge, über schwierige Kundenbeziehungen unterhalten.
 
 „Die Firma ist eigentlich super“, hatte der über eben diesen Kunden gesagt.
 
@@ -561,7 +563,7 @@ Daniel hatte gelacht.
 
 „Keine Ahnung.“
 
-Der Entwickler hatte einen Schluck Kaffee getrunken.
+Nils hatte einen Schluck Kaffee getrunken.
 
 „Das Schlimme ist, dass die Leute beim Kunden inzwischen selbst genervt sind. Die müssen sich mittlerweile für Entscheidungen rechtfertigen, die wir gemeinsam mit ihnen getroffen haben.“
 
@@ -603,7 +605,7 @@ Daniel öffnete das Angebot.
 
 ::: akte
 
-**EXTERNER DIENSTLEISTER · ANGEBOTSAUSZUG**
+**PUNKTFUGE · ANGEBOTSAUSZUG FÜR KAVELGRUND**
 
 **Korrektur abweichender Positions- und Gesamtbeträge bei rabattierten Bestellungen**
 
@@ -842,7 +844,7 @@ Daniel antwortete nicht.
 
 „Das ist doch Haarspalterei.“
 
-Daniels Teamleiter stand inzwischen in der Tür.
+Stefan stand inzwischen in der Tür.
 
 „Alles okay bei euch?“
 
@@ -862,7 +864,7 @@ Ralf sah ihn an.
 
 „Laut eurer eigenen Planung hat er heute fünf Stunden frei.“
 
-„Laut unserer Planung“, sagte der Teamleiter, „hätte er die Fehleranalyse für den Maschinenbauer gestern abgeschlossen.“
+„Laut unserer Planung“, sagte Stefan, „hätte er die Fehleranalyse für den Maschinenbauer gestern abgeschlossen.“
 
 „Dann stimmt eure Planung eben nicht.“
 
@@ -880,7 +882,7 @@ Ralf schüttelte den Kopf.
 
 „Ihr macht euch das Leben schon ganz schön bequem hier.“
 
-Der Teamleiter zeigte auf den Besprechungsraum gegenüber.
+Stefan zeigte auf den Besprechungsraum gegenüber.
 
 „Ralf. Nicht hier.“
 
@@ -900,7 +902,7 @@ Der Teamleiter zeigte auf den Besprechungsraum gegenüber.
 
 „Ein brauchbares.“
 
-Der Teamleiter legte sein Handy auf den Tisch.
+Stefan legte sein Handy auf den Tisch.
 
 „Seit kurz vor eins beschäftigen sich mehrere Leute mit deiner Anfrage. People & Operations hat verschiedene Gesellschaften kontaktiert. Mehrere Teamleiter haben ihre Planung überprüft. Daniel hat die Unterlagen gelesen. Jetzt sitzen wir beide hier.“
 
@@ -946,7 +948,7 @@ Ralf hatte die Tür bereits geöffnet.
 
 Er ging.
 
-Der Teamleiter blieb noch einen Moment sitzen.
+Stefan blieb noch einen Moment sitzen.
 
 Dann schrieb er Daniel.
 
@@ -976,7 +978,7 @@ Alex würde dafür jemanden brauchen.
 
 Er wusste noch nicht, wen.
 
-In diesem Moment erhielt er eine Nachricht von Daniels Teamleiter.
+In diesem Moment erhielt er eine Nachricht von Stefan.
 
 *Kurze Frage: Kennst du jemanden, der sich mit Magento-Preisberechnung in Verbindung mit ERP auskennt?*
 
@@ -1036,9 +1038,9 @@ Sofern keine weiteren Gründe gegen die bestehende Zusammenarbeit sprechen, soll
 
 ::: ende
 
-Er schickte das Dokument an seinen Teamleiter.
+Er schickte das Dokument an Stefan.
 
-„Danke“, sagte dieser.
+„Danke“, sagte Stefan.
 
 „Soll ich die Zeit irgendwo buchen?“
 
@@ -1050,13 +1052,13 @@ Er hatte noch knapp fünfzig Minuten.
 
 ---
 
-### 15:36 Uhr – Auf Kundenseite
+### 15:36 Uhr – Kavelgrund
 
-Die Ansprechpartnerin der bisherigen Agentur hatte sich bei dem E-Commerce-Team des Kunden gemeldet.
+Miriam hatte sich bei Julia gemeldet.
 
 Man müsse den vorgesehenen Umsetzungstermin inzwischen anderweitig vergeben. Sobald die Freigabe vorliege, werde man einen neuen Termin abstimmen.
 
-Die E-Commerce-Verantwortliche rief sie an.
+Julia rief sie an.
 
 „Tut mir leid. Ich weiß auch nicht, was da gerade passiert.“
 
@@ -1082,7 +1084,7 @@ Ein anderes Mal hatte der Kunde eine kurzfristige Anforderung gestellt, deren Au
 
 Sie hatten beides gemeinsam geklärt.
 
-„Ich hoffe, ihr nehmt uns das nicht übel“, sagte die E-Commerce-Verantwortliche.
+„Ich hoffe, ihr nehmt uns das nicht übel“, sagte Julia.
 
 „Nein.“
 
@@ -1102,7 +1104,7 @@ Eine kurze Pause.
 
 „Ja. Wir haben einfach zu viele Verschiebungen.“
 
-Die E-Commerce-Verantwortliche schwieg.
+Julia schwieg.
 
 Sie hatte in den vergangenen Jahren häufig auf kurzem Dienstweg Termine mit der Agentur vereinbaren können. Man hatte sich aufeinander verlassen.
 
@@ -1118,7 +1120,7 @@ Sie sagte den Termin mit der Buchhaltung ab.
 
 ### 15:53 Uhr
 
-Ralf rief seinen Bekannten an.
+Ralf rief Thomas an.
 
 „Du, ich hab da noch mal meine Spezialisten draufgucken lassen.“
 
@@ -1142,19 +1144,19 @@ Sie sprachen noch kurz über ein größeres Digitalisierungsvorhaben, das im kom
 
 Ralf schlug vor, sich im Januar noch einmal zusammenzusetzen.
 
-Sein Bekannter fand die Idee gut.
+Thomas fand die Idee gut.
 
 ---
 
 ### 16:02 Uhr
 
-Daniel hatte seine Jacke bereits an, als ihm eine Nachricht der Ressourcenplanung angezeigt wurde.
+Daniel hatte seine Jacke bereits an, als ihm eine Nachricht von Nadine angezeigt wurde.
 
 *Kannst du mir noch sagen, worauf wir deine Stunden für die Anfrage von Ralf buchen sollen?*
 
 Er schrieb zurück.
 
-*Interne Akquise. Gesellschaft bitte mit meinem Teamleiter klären.*
+*Interne Akquise. Gesellschaft bitte mit Stefan klären.*
 
 Dann fuhr er zur Schule.
 
@@ -1196,13 +1198,13 @@ Er las das Angebot der anderen Agentur.
 
 Dann sah er sich den bisherigen Nachrichtenverlauf an.
 
-Um 16:19 Uhr bat er Daniels Teamleiter um einen kurzen Rückruf.
+Um 16:19 Uhr bat er Stefan um einen kurzen Rückruf.
 
 ---
 
-### 16:24 Uhr – Auf Kundenseite
+### 16:24 Uhr – Kavelgrund
 
-Die E-Commerce-Verantwortliche erhielt eine Nachricht ihres Geschäftsführers.
+Julia erhielt eine Nachricht von Thomas.
 
 *Habe das Angebot noch einmal unabhängig durch einen anderen Dienstleister prüfen lassen. Ihr könnt die Umsetzung jetzt beauftragen.*
 
@@ -1214,7 +1216,7 @@ Anschließend antwortete sie.
 
 *Danke. Ich kläre einen neuen Umsetzungstermin.*
 
-Sie leitete die Freigabe an ihre Ansprechpartnerin bei der Agentur weiter.
+Sie leitete die Freigabe an Miriam weiter.
 
 Die automatische Abwesenheitsnotiz kam wenige Sekunden später.
 
@@ -1226,169 +1228,187 @@ Sie schloss ihr Postfach.
 
 ### 16:31 Uhr – Geschäftsführerrunde
 
-Ralf hatte sich ungewöhnlich früh zu Wort gemeldet.
+„Bevor wir anfangen, hätte ich noch ein Thema“, sagte Ralf.
 
-„Ich würde gerne mal grundsätzlich darüber sprechen, wer hier eigentlich entscheidet.“
+Martin schob seine Unterlagen beiseite.
 
-Martin sah auf.
+„Ja?“
 
-„In welchem Zusammenhang?“
+„Wir müssen mal darüber sprechen, wie wir eigentlich Neukunden gewinnen wollen.“
 
-„Vertrieb. Kunden. Mitarbeiter. Alles.“
-
-Eine der Geschäftsführerinnen schob ihre Brille nach oben.
-
-Ralf erzählte von dem Mittagessen.
-
-Von dem Angebot.
-
-Von den Schwierigkeiten, einen geeigneten Entwickler zu finden.
-
-Und schließlich von Daniel.
+Ralf erzählte von dem Mittagessen, dem Angebot und den Schwierigkeiten, einen Entwickler zu finden.
 
 „Die machen mittlerweile, was sie wollen. Jeder spielt sich auf, jeder muss erst mal erklären, warum etwas nicht geht. Ich hab heute mit einem Entwickler darüber diskutiert, ob er überhaupt bereit ist, sich ein Problem anzusehen.“
 
-„Er hat es sich angesehen“, sagte Martin.
+„Wer war das denn?“, fragte Andreas, einer der Geschäftsführer der Tochtergesellschaften.
 
-„Ja, nachdem ich da persönlich hin bin.“
+„Daniel.“
 
-„Die Einschätzung liegt mir vor.“
+Claudia, die Geschäftsführerin von Daniels Gesellschaft, sah auf.
 
-„Dann hast du ja gesehen, was dabei rausgekommen ist.“
-
-„Eine vernünftige Einschätzung.“
-
-Ralf lachte.
-
-„Das ist doch kein Vertrieb.“
-
-„Nein. Das ist eine technische Einschätzung.“
-
-„Wir brauchen aber Leute, die auch mal unternehmerisch denken.“
-
-Die Geschäftsführerin neben Martin meldete sich.
-
-„Daniel arbeitet in meiner Gesellschaft.“
+„Mein Daniel?“
 
 „Ja.“
 
-„Und du hast meinen Mitarbeitern heute erklärt, dass sie sich das Leben bequem machen.“
+„Mit Stefan habe ich vorhin gesprochen.“
 
-„So habe ich das nicht gesagt.“
+„Na wunderbar.“
 
-„Wie denn?“
+„Was wolltest du denn von ihm?“
 
-Ralf antwortete nicht sofort.
+„Eine Einschätzung.“
 
-„Wir müssen hier auch mal ein bisschen Klartext reden dürfen.“
+Martin öffnete das Dokument auf seinem Notebook.
 
-„Natürlich. Dann lass uns Klartext reden.“
+„Die hast du bekommen.“
 
-Sie öffnete ihre Notizen.
+„Darum geht's doch gar nicht.“
 
-„Daniel hat heute eine laufende Fehleranalyse unterbrochen. Sein Teamleiter hat Zeit investiert. People & Operations hat in mehreren Gesellschaften nach geeigneten Mitarbeitern gesucht. Alles für eine Anfrage, die weder mit mir abgestimmt noch beauftragt war.“
+„Worum dann?“
 
-„Das ist Akquise.“
+„Dass ich für so eine Kleinigkeit den halben Nachmittag hinter den Leuten herlaufen muss.“
 
-„Deine Akquise.“
+Andreas nickte.
 
-„Wir sind doch eine Gruppe.“
+„Wobei ich schon finde, dass wir für solche Anfragen eine Möglichkeit schaffen müssen. Ich kann ja auch nicht jedes Mal ein Projekt aufsetzen, wenn ich bei einem potenziellen Kunden sitze.“
 
-„Ja. Aber du bist nicht der Vorgesetzte aller Mitarbeiter dieser Gruppe.“
+„Danke“, sagte Ralf.
 
-Martin ließ einen Moment verstreichen.
+„Aber was ist denn konkret schiefgelaufen?“
 
-„Kennst du eigentlich den Geschäftsführer der anderen Agentur?“
+„Die wollten sich nicht mal in den Shop einloggen.“
 
-„Nicht persönlich. Warum?“
+Martin sah auf.
 
-„Ich kenne ihn seit fast achtzehn Jahren.“
+„In welchen Shop?“
 
-Ralf sah ihn an.
+„In den von Kavelgrund.“
 
-„Wir haben früher bei zwei größeren Projekten zusammengearbeitet. Wir haben uns Kunden empfohlen, wenn einer von uns nicht die richtige Kompetenz hatte. Vor drei Jahren hat er uns bei einem Projekt ausgeholfen, für das wir selbst keine Leute mehr hatten.“
+„Du wolltest Daniel Zugang zum Produktivsystem besorgen?“
 
-„Ja, schön.“
+„Wenn das nötig gewesen wäre.“
 
-„Ich kenne auch einige seiner Mitarbeiter.“
+„Ralf!“
 
-„Das spielt doch überhaupt keine Rolle.“
+Martin hatte die Stimme gehoben.
 
-„Doch. Du versuchst gerade, uns als bessere Alternative zu einer Agentur zu positionieren, deren Arbeit du nicht beurteilen kannst.“
+„Wir haben seit Dienstag einen Kunden, dessen Geschäft gerade nicht funktioniert. Meine Leute beschäftigen sich seit Mittwochmorgen damit, herauszufinden, welche seiner Bestellungen bezahlt und welche ausgeliefert worden sind. Und du versuchst währenddessen, uns ohne jede Vorbereitung in das nächste fremde System reinzubringen?“
 
-„Ich wollte einem Bekannten helfen.“
+„Jetzt vergleichst du aber Äpfel mit Birnen.“
 
-„Das hast du offenbar getan. Daniel hat ihm empfohlen, das Angebot anzunehmen.“
+„Nein. Ich versuche dir gerade zu erklären, warum ich heute keine Leute für dich hatte.“
 
-„Eben. Wo ist dann das Problem?“
+Claudia legte ihren Stift auf den Tisch.
 
-Martin klappte seinen Laptop zu.
+„Und ich hätte es ganz nett gefunden, wenn du mich vorher gefragt hättest.“
 
-„Weißt du eigentlich, was du da heute gemacht hast? Du hast die Arbeit eines Wettbewerbers infrage gestellt, ohne sie beurteilen zu können. Du hast Mitarbeiter aus laufenden Projekten gezogen und anschließend diejenigen angegriffen, die versucht haben, dir zu helfen.“
+„Seit wann muss ich dich fragen, wenn ich mit einem Entwickler spreche?“
 
-„Jetzt mach mal halblang.“
+„Sprechen kannst du mit ihm, so viel du möchtest.“
 
-„Nein, Ralf. Genau das habe ich die letzten Jahre zu oft gemacht.“
+Ralf lachte.
+
+„Ach, komm.“
+
+Martin drehte sein Notebook wieder zu sich.
+
+„Kennst du eigentlich Henrik?“
+
+„Henrik?“
+
+„Den Geschäftsführer von Punktfuge.“
+
+„Nein. Warum?“
+
+„Ich kenne Henrik seit fast achtzehn Jahren.“
+
+„Und?“
+
+„Wir haben zusammen Projekte gemacht. Wir empfehlen uns gegenseitig Kunden. Als uns vor drei Jahren die Leute für ein Projekt fehlten, hat er uns zwei seiner Entwickler zur Verfügung gestellt.“
+
+„Das ist doch schön. Deswegen können wir trotzdem um denselben Kunden konkurrieren.“
+
+„Natürlich können wir das.“
+
+Martin tippte auf das Angebot.
+
+„Aber was genau wolltest du hier besser machen?“
+
+„Ich wollte wissen, ob wir das günstiger hinbekommen.“
+
+„Und?“
+
+„Offensichtlich nicht.“
+
+„Gut.“
+
+Martin klappte sein Notebook zu.
+
+„Dann haben die Kollegen ihren Job gemacht.“
 
 ---
 
 ### 16:48 Uhr
 
-Eine der Geschäftsführerinnen erinnerte an ein Projekt aus dem Frühjahr.
-
-Ralf hatte einem Kunden eine Migration innerhalb von sechs Wochen in Aussicht gestellt. Die zuständige Gesellschaft hatte nach der ersten Analyse vier Monate veranschlagt.
-
-Ein anderer Geschäftsführer erwähnte eine Ausschreibung, für die kurzfristig mehrere Mitarbeiter aus laufenden Projekten herausgezogen worden waren.
-
-Ralf hatte damals auf die strategische Bedeutung des Kunden verwiesen.
-
-Die Ausschreibung war verloren gegangen.
-
-Im Frühjahr hatte man sich darauf verständigt, gesellschaftsübergreifende Leistungszusagen vorher mit der jeweils zuständigen Geschäftsführung abzustimmen.
-
-„Jetzt werden hier sämtliche Sachen der letzten Jahre ausgepackt“, sagte Ralf.
-
-„Nein“, antwortete Martin. „Wir sprechen darüber, warum wir immer wieder dieselben Diskussionen führen.“
-
-„Weil keiner mehr verkaufen will.“
-
-„Ralf.“
-
-„Ohne Leute wie mich würden einige von euch hier überhaupt nicht sitzen.“
+„Wisst ihr, was mich daran stört?“, sagte Ralf. „Dass hier niemand mehr unternehmerisch denkt. Ohne Leute wie mich würden einige von euch überhaupt nicht hier sitzen.“
 
 Niemand widersprach ihm.
 
 Es war nicht ganz falsch.
 
-„Du hast uns Kunden gebracht, die für diese Gruppe wichtig waren und sind“, sagte Martin. „Das haben wir dir auch nie abgesprochen.“
+Ralf sah zu Martin.
 
-„Merkt man gerade.“
+Claudia sah ihn an.
 
-„Und wir haben dir deshalb Dinge durchgehen lassen, die wir anderen nicht hätten durchgehen lassen dürfen.“
+„Wir hatten im Frühjahr eine Absprache.“
 
-„Martin“, sagte die Geschäftsführerin neben ihm. „Du hast ihn jahrelang verteidigt.“
+„Das war keine Leistungszusage. Das war ein Mittagessen.“
 
-„Ich weiß.“
+„Ralf, du standest heute Nachmittag im Büro eines meiner Mitarbeiter und wolltest, dass er an einem fremden Shop arbeitet.“
 
-„Immer wenn wir Probleme mit ihm hatten, hast du uns erklärt, wie wichtig seine Kunden für die Gruppe sind.“
+„Ich wollte, dass er sich das ansieht.“
 
-„Ich weiß.“
+„Das hat er doch.“
 
-Ralf schob seinen Stuhl zurück.
+„Ja, das haben wir jetzt oft genug festgestellt.“
 
-„Gut. Dann sprecht doch einfach in Zukunft selbst mit den Kunden.“
+Ralf sah erneut zu Martin.
 
-„Das ist nicht der Punkt“, sagte Martin. „Für die Arbeitsleistung anderer Menschen brauchst du eine Vereinbarung.“
+„Sag du doch auch mal was dazu.“
 
-„Dann soll ich also für jeden Scheiß um Erlaubnis fragen.“
+„Was möchtest du denn hören?“
 
-„Du hast dich im Frühjahr selbst damit einverstanden erklärt.“
+„Na, wie wir in Zukunft an Kunden kommen sollen.“
 
-Ralf stand auf.
+„Indem wir Leistungen verkaufen, die wir auch erbringen können.“
 
-„Ich habe heute einem Kunden geholfen. Mehr nicht.“
+„Das mache ich seit dreißig Jahren.“
 
-Er ging.
+„Dann sollte das ja kein Problem sein.“
+
+Andreas zog sein Handy aus der Tasche. Er hatte seiner Frau versprochen, um sechs zu Hause zu sein.
+
+„Können wir uns darauf verständigen, dass wir das Thema Akquise im Januar noch mal auf die Tagesordnung setzen?“
+
+„Gerne“, sagte Ralf. „Vielleicht erklärt ihr mir dann auch mal, was ich einem Kunden zukünftig noch sagen darf.“
+
+Er stand auf und nahm sein Notebook.
+
+„Ich hab für heute jedenfalls genug.“
+
+„Schönes Wochenende“, sagte Andreas.
+
+Ralf antwortete nicht mehr.
+
+Martin wartete, bis die Tür geschlossen war.
+
+„Wie viele Punkte haben wir noch?“
+
+„Vier.“
+
+Er öffnete sein Notebook.
+
+„Okay.“
 
 ---
 
@@ -1396,15 +1416,19 @@ Er ging.
 
 Ralf war wieder in seinem Büro.
 
-Auf dem Handy hatte er eine Nachricht seines Bekannten.
+Auf dem Handy hatte er eine Nachricht von Thomas.
 
 *Danke noch mal. Hat mir wirklich geholfen. Wegen Januar melde ich mich.*
 
-Ralf antwortete mit einem Daumen nach oben.
+Ralf lehnte sich zurück.
+
+Wenigstens einer, der verstanden hatte, worum es ging.
+
+Er antwortete mit einem Daumen nach oben.
 
 Dann öffnete er das zentrale CRM der Folgenreich-Gruppe.
 
-Er ergänzte die Unternehmensdaten des Kontakts und erfasste eine Vertriebsaktivität.
+Er ergänzte die Unternehmensdaten von Kavelgrund und erfasste eine Vertriebsaktivität.
 
 ::: akte
 
@@ -1416,7 +1440,7 @@ Datum: 04.12.2026
 
 Kontaktart: Persönliches Gespräch / Geschäftsessen
 
-Anlass: Potenzieller Neukunde
+Anlass: Potenzieller Neukunde · Kavelgrund
 
 **Ergebnis**
 
