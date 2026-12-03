@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "chapter_id": "der-kurze-dienstweg",
+  "reviewed_on": "2026-12-03",
+  "editorial_note": "Die Romanhandlung und Kalkulation sind fiktiv. Die weiterführenden Quellen beleuchten Erfahrungswissen, informelle berufliche Netzwerke, fachlichen Widerspruch und den Weg von einer Codeänderung zur sicheren Auslieferung. Sie bewerten keine konkreten Unternehmen oder Angebotspreise.",
+  "sources": [
+    {
+      "id": "tacit-knowledge",
+      "placement": "inline",
+      "anchor": "Die bisherige Liste enthielt überwiegend Rollen, Programmiersprachen und Frameworks.",
+      "title": "Implizites Wissen und Teamgedächtnis",
+      "description": "Sharon M. Ryan untersucht in ihrer Dissertation anhand von 48 Softwareteams mit 181 Befragten, wie Erfahrungswissen und das Wissen darüber, wer was weiß, mit Zusammenarbeit und Teamleistung zusammenhängen. Die Zusammenfassung beschreibt Zusammenhänge, keine universelle Formel zur Kapazitätsplanung.",
+      "publisher": "Dublin City University",
+      "source_title": "An investigation of the acquisition and sharing of tacit knowledge in software development teams (2005)",
+      "url": "https://doras.dcu.ie/18203/"
+    },
+    {
+      "id": "meetups",
+      "placement": "inline",
+      "anchor": "Auf einem Webmontag, bei einem Kaffee nach einem Vortrag oder auf dem gemeinsamen Weg zur Straßenbahn erfuhr man gelegentlich Dinge, die in keiner Pressemitteilung standen.",
+      "title": "Informelle Netzwerke unter Softwareentwicklern",
+      "description": "Claire Ingram und Anders Drachen untersuchten lokale Technologie-Meetups durch Interviews und eine Befragung. Die Arbeit beschreibt fachlichen Erfahrungsaustausch und Aufbau lokaler Netzwerke, nicht speziell Gerüchte über Bremer Unternehmen.",
+      "publisher": "ACM / White Rose Research Online, University of York",
+      "source_title": "How Software Practitioners Use Informal Local Meetups to Share Software Engineering Knowledge (ICSE 2020)",
+      "url": "https://eprints.whiterose.ac.uk/id/eprint/156323/"
+    },
+    {
+      "id": "release-engineering",
+      "placement": "inline",
+      "anchor": "„Ralf, wir ändern auch bei unseren eigenen Kunden nicht einfach irgendwelche PHP-Dateien auf dem Server.“",
+      "title": "Warum eine Codeänderung noch kein Release ist",
+      "description": "Dinah McNutt beschreibt den Weg vom Repository über Build, Tests und Freigaben bis zur Auslieferung. Die Google-Praxis illustriert die eigenständige Arbeit hinter einem Release; sie schreibt keinem kleinen Shop eine bestimmte Infrastruktur vor.",
+      "publisher": "Google SRE",
+      "source_title": "Site Reliability Engineering, Chapter 8: Release Engineering",
+      "url": "https://sre.google/sre-book/release-engineering/"
+    },
+    {
+      "id": "psychological-safety",
+      "placement": "inline",
+      "anchor": "„Die machen mittlerweile, was sie wollen. Jeder spielt sich auf, jeder muss erst mal erklären, warum etwas nicht geht. Ich hab heute mit einem Entwickler darüber diskutiert, ob er überhaupt bereit ist, sich ein Problem anzusehen.“",
+      "title": "Widerspruch und psychologische Sicherheit",
+      "description": "Amy Edmondson beschreibt anhand von 51 Teams eines Industrieunternehmens Zusammenhänge zwischen psychologischer Sicherheit und Lernverhalten. Der Befund hilft, die Bedeutung angstfreien fachlichen Widerspruchs zu verstehen; er diagnostiziert keine Romanfigur.",
+      "publisher": "Harvard University / Administrative Science Quarterly",
+      "source_title": "Psychological Safety and Learning Behavior in Work Teams (1999)",
+      "url": "https://dash.harvard.edu/entities/publication/13a7b031-0fdd-45ec-a7e0-2b80e2bc679f"
+    },
+    {
+      "id": "canary",
+      "placement": "further",
+      "title": "Risiken bei der Produktivsetzung begrenzen",
+      "description": "Das SRE Workbook erklärt schrittweise Auslieferung, Auswertung und Rücknahme einer Softwareversion. Canary-Releases sind ein mögliches Verfahren, dessen Eignung von der konkreten Systemarchitektur abhängt.",
+      "publisher": "Google SRE",
+      "source_title": "The Site Reliability Workbook: Canarying Releases",
+      "url": "https://sre.google/workbook/canarying-releases/"
+    }
+  ]
+}

@@ -1030,6 +1030,46 @@
         "path": "content/references/understatement.json",
         "reviewed_on": "2026-12-03"
       }
+    },
+    {
+      "id": "der-kurze-dienstweg",
+      "title": "Der kurze Dienstweg.",
+      "description": "Eine Gefälligkeit beim Geschäftsessen bringt die Ressourcenplanung durcheinander. Daniel kennt Magento – aber nicht den Shop des potenziellen Kunden.",
+      "source_ref": "c1cad879bee15722b513f0867b0dff9837adaa89/episodes/texts/der-kurze-dienstweg.md",
+      "source_blob_sha": "2dffdcae6bfe1cb45a5af7b40ee5e0b359692b57",
+      "status": "approved",
+      "position": 27,
+      "path": "content/chapters/der-kurze-dienstweg.md",
+      "campaign": {
+        "category": "Fiktive Obstwerbung",
+        "headline": "Äpfel und Birnen. Im Angebot.",
+        "subheadline": "Äpfel 1 kg 2,49 € · Birnen 1 kg 2,99 €.",
+        "promise": "Vergleichen lohnt sich.",
+        "context": "Fiktiver Obstprospekt aus der Romanwelt. Keine tatsächlich angebotene Ware.",
+        "seo_title": "Der kurze Dienstweg. – Projektwissen und Verantwortung",
+        "seo_description": "Folge 27 des fiktiven Romans Folgenreich: Ein Geschäftsessen, freie Kapazitäten auf dem Papier und die Frage, was eine kleine Softwareänderung wirklich erfordert.",
+        "social_title": "Äpfel und Birnen. Im Angebot.",
+        "social_description": "Äpfel 1 kg 2,49 € · Birnen 1 kg 2,99 €. Fiktive Obstwerbung aus Folgenreich.",
+        "image": "share/der-kurze-dienstweg.png",
+        "image_alt": "Fiktive Obstwerbung mit Angeboten für Äpfel und Birnen, je ein Kilogramm.",
+        "image_lines": [
+          "AEPFEL UND BIRNEN",
+          "IM ANGEBOT."
+        ],
+        "image_detail": [
+          "AEPFEL 1 KG 2.49 EUR",
+          "BIRNEN 1 KG 2.99 EUR"
+        ],
+        "accent": "#D6E8A6"
+      },
+      "approved_by": "Benjamin Lam",
+      "approved_at": "2026-12-03",
+      "research": {
+        "status": "linked",
+        "path": "content/references/der-kurze-dienstweg.json",
+        "reviewed_on": "2026-12-03"
+      },
+      "document_chapter": true
     }
   ]
 }
