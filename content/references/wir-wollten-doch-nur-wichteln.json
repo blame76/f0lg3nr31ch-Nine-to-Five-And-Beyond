@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "chapter_id": "wir-wollten-doch-nur-wichteln",
+  "reviewed_on": "2026-12-04",
+  "editorial_note": "Die Romanhandlung, Personen und Kostenansätze sind fiktiv. Die Quellen beleuchten Aufgabenverteilung, Kapazitätsplanung und steuerliche Rahmenbedingungen; sie belegen keine konkreten Unternehmensvorgänge und ersetzen keine individuelle steuerliche Beratung.",
+  "sources": [
+    {
+      "id": "low-promotability",
+      "placement": "inline",
+      "anchor": "Auf Nadine ist Verlass.",
+      "title": "Wer übernimmt die wenig karrierefördernden Aufgaben?",
+      "description": "Die Studie von Babcock, Recalde, Vesterlund und Weingart findet bei Aufgaben, die andere lieber abgeben, Unterschiede zwischen Frauen und Männern beim freiwilligen Melden, bei Anfragen und beim Annehmen solcher Aufgaben. Erwartungen an die Bereitschaft anderer spielen eine Rolle; einzelne Figuren werden damit nicht diagnostiziert.",
+      "publisher": "American Economic Association",
+      "source_title": "Gender Differences in Accepting and Receiving Requests for Tasks with Low Promotability (2017)",
+      "url": "https://www.aeaweb.org/articles?id=10.1257/aer.20141734"
+    },
+    {
+      "id": "capacity-reserve",
+      "placement": "inline",
+      "anchor": "Bei den Service-Teams haben wir schon in der Jahresplanung Zeit für interne Aufgaben und ungeplante Kundenarbeit vorgesehen.",
+      "title": "Kapazität, Auslastung und Wartezeiten",
+      "description": "Kingmans Warteschlangenmodell untersucht stark ausgelastete Systeme. Unter seinen Modellannahmen wachsen Wartezeiten nahe der Kapazitätsgrenze stark. Daraus folgt kein allgemeiner optimaler Fakturierungsgrad für Agenturen.",
+      "publisher": "Journal of the Royal Statistical Society, Series B",
+      "source_title": "J. F. C. Kingman: On Queues in Heavy Traffic (1962)",
+      "url": "https://academic.oup.com/jrsssb/article/24/2/383/7035157"
+    },
+    {
+      "id": "wage",
+      "placement": "inline",
+      "anchor": "Auf den Tüten standen die Namen der Mitarbeiter. In jeder lag ein Umschlag mit einer Weihnachtskarte und einem Hundert-Euro-Schein.",
+      "title": "Weihnachtsgeschenke und Arbeitslohn",
+      "description": "§ 19 EStG unterscheidet Arbeitslohn und begünstigte Zuwendungen bei Betriebsveranstaltungen. Der Geldumschlag in der Geschichte ist als regulär abgerechnete Netto-Sonderzahlung gedacht, nicht als steuerfreier Sachbezug. Die tatsächliche Abrechnung hängt vom Einzelfall ab.",
+      "publisher": "Bundesministerium der Justiz / Bundesamt für Justiz",
+      "source_title": "Einkommensteuergesetz § 19",
+      "url": "https://www.gesetze-im-internet.de/estg/__19.html"
+    },
+    {
+      "id": "sre",
+      "placement": "further",
+      "title": "Zeit für nachhaltige Entwicklungsarbeit schützen",
+      "description": "Google beschreibt für SRE eine Begrenzung operativer Arbeit, um Zeit für Engineering freizuhalten. Das ist ein Beispiel einer spezifischen Organisation und kein allgemeines Agentur-Auslastungsziel.",
+      "publisher": "Google SRE",
+      "source_title": "Site Reliability Engineering: Eliminating Toil",
+      "url": "https://sre.google/sre-book/eliminating-toil/"
+    },
+    {
+      "id": "betriebsveranstaltung",
+      "placement": "further",
+      "title": "Steuerliche Behandlung von Betriebsveranstaltungen",
+      "description": "Die Lohnsteuerhinweise 2026 erläutern Voraussetzungen, Kosten und Geschenke bei betrieblichen Veranstaltungen. Der Freibetrag von 110 Euro gilt unter gesetzlichen Voraussetzungen für bis zu zwei Veranstaltungen jährlich. Die fiktive Controlling-Kalkulation ist keine steuerliche Bemessungsgrundlage.",
+      "publisher": "Bundesministerium der Finanzen",
+      "source_title": "Lohnsteuer-Hinweise 2026, Anhang 11a – Betriebsveranstaltungen",
+      "url": "https://ao.bundesfinanzministerium.de/lsth/2026/B-Anhaenge/Anhang-11a/inhalt.html"
+    }
+  ]
+}
