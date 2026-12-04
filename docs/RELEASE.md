@@ -124,3 +124,7 @@ Ausdrückliche Autorenfreigabe für die vollständige, unveränderte Manuskriptf
 ## Folgen 24 und 25 – 02.12.2026
 
 Autorenfreigabe zur erweiterten Fassung von „Bis Weihnachten.“ (Folge 25) und zum Kontinuitätsabgleich der aktuellen Folge 24. Private Manuskriptrevision `26ebb3bd9ef4632440199ad32579a43f5446d03d`. Folge 24: drei kleine Ergänzungen zu Morgenroutine, Mittagspause und Jamals angekündigtem Feierabend; Rettungsdiensteinstieg, übrige Handlung und Ende erhalten. Folge 25: erweiterte Prosa unverändert, drei fiktive interne Unterlagen als zugängliche Tabellen; vier geprüfte gesetzliche Hintergründe, keine Einzelfallbewertung. Typografische fiktive Mittagstisch-Share-Preview. Jamals Rolle bleibt unbesetzt bis zur Abstimmung am Donnerstag, keine Insolvenzentscheidung. Globaler Indexierungs- und Rechtsstatus unverändert. Unabhängiges Review ausstehend; Live-Status nach Merge gesondert prüfen.
+
+## Folge 28 – Wir wollten doch nur wichteln. (04.12.2026)
+
+Ausdrückliche Autorenfreigabe nach abschließendem Skalpell. Manuskript aus privatem Arbeitsrepository unverändert übernommen. Handlung 07.–10.12., RDM-Frühstück 10.12., Arbeitskreisfrühstück 15.12. Fiktive Kostenansätze, keine nachgewiesenen Umsatzverluste. Netto-Sonderzahlung regulär abgerechnet; keine individuelle Steuerberatung. Fünf redaktionell ausgewählte Quellen, drei Inline-Anker. Fiktive Frühstückswerbung als deterministisches Share-PNG. Keine Änderung der juristischen Gesamt-Release-Flags oder anderer Kapitel. Live-Bereitstellung nach Main-Merge gesondert prüfen.

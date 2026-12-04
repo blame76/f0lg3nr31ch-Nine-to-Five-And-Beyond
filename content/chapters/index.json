@@ -1070,6 +1070,46 @@
         "reviewed_on": "2026-12-03"
       },
       "document_chapter": true
+    },
+    {
+      "id": "wir-wollten-doch-nur-wichteln",
+      "title": "Wir wollten doch nur wichteln.",
+      "description": "Ein Weihnachtsfrühstück, viele Vorschläge und niemand, der sich kümmern möchte. Nadine übernimmt die Organisation, während das Controlling über den Wert interner Arbeit nachdenkt. Bei RDM geht es anders.",
+      "source_ref": "ffde4be3cf51312984931b4923d01197ac16fdf6/episodes/texts/wir-wollten-doch-nur-wichteln.md",
+      "source_blob_sha": "dd0a7f3d8c3eb73e85d378e4be4a7005c0e79b29",
+      "status": "approved",
+      "position": 28,
+      "path": "content/chapters/wir-wollten-doch-nur-wichteln.md",
+      "campaign": {
+        "category": "Fiktive Frühstückswerbung",
+        "headline": "Frühstück. Für alle, die Zeit haben.",
+        "subheadline": "18 Euro pro Person. Wichteln nicht inbegriffen.",
+        "promise": "Ein gemeinsamer Morgen.",
+        "context": "Fiktive Café-Werbung aus der Romanwelt. Keine buchbare Veranstaltung und kein reales Angebot.",
+        "seo_title": "Wir wollten doch nur wichteln. – Arbeit, Organisation und Weihnachtsfrühstück",
+        "seo_description": "Folge 28 des Romans Folgenreich: Ein KI-Arbeitskreis plant ein Weihnachtsfrühstück. Nadine übernimmt die Organisation, das Controlling rechnet nach und RDM feiert unkompliziert.",
+        "social_title": "Frühstück. Für alle, die Zeit haben.",
+        "social_description": "18 Euro pro Person. Wichteln nicht inbegriffen. Fiktive Frühstückswerbung aus Folgenreich.",
+        "image": "share/wir-wollten-doch-nur-wichteln.png",
+        "image_alt": "Fiktive Frühstückswerbung: Frühstück für 18 Euro pro Person, Wichteln nicht inbegriffen.",
+        "image_lines": [
+          "FRUEHSTUECK.",
+          "FUER ALLE",
+          "DIE ZEIT HABEN."
+        ],
+        "image_detail": [
+          "18 EURO PRO PERSON.",
+          "WICHTELN NICHT INBEGRIFFEN."
+        ],
+        "accent": "#E4C99B"
+      },
+      "approved_by": "Benjamin Lam",
+      "approved_at": "2026-12-04",
+      "research": {
+        "status": "linked",
+        "path": "content/references/wir-wollten-doch-nur-wichteln.json",
+        "reviewed_on": "2026-12-04"
+      }
     }
   ]
 }
