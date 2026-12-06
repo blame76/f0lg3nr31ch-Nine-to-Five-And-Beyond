@@ -128,3 +128,8 @@ Autorenfreigabe zur erweiterten Fassung von „Bis Weihnachten.“ (Folge 25) un
 ## Folge 28 – Wir wollten doch nur wichteln. (04.12.2026)
 
 Ausdrückliche Autorenfreigabe nach abschließendem Skalpell. Manuskript aus privatem Arbeitsrepository unverändert übernommen. Handlung 07.–10.12., RDM-Frühstück 10.12., Arbeitskreisfrühstück 15.12. Fiktive Kostenansätze, keine nachgewiesenen Umsatzverluste. Netto-Sonderzahlung regulär abgerechnet; keine individuelle Steuerberatung. Fünf redaktionell ausgewählte Quellen, drei Inline-Anker. Fiktive Frühstückswerbung als deterministisches Share-PNG. Keine Änderung der juristischen Gesamt-Release-Flags oder anderer Kapitel. Live-Bereitstellung nach Main-Merge gesondert prüfen.
+
+
+## Dezember-Ausgabe – Das Web nach dem Klick. (06.12.2026)
+
+Ausdrücklicher Autorenauftrag zur Sicherung und Veröffentlichung des fünfteiligen Dossiers. Quellenstand 06.12.2026; Prognosen für 2027, fiktionale Beispiele und tatsächliche Fachquellen sind getrennt. Markdown im Arbeitsrepository und Reader gesichert; bestehender Magazinstil, Verlinkung über Titelgeschichte und Magazinübersicht, zentraler Publikationsregistereintrag. Keine Änderung der rechtlichen Gesamtfreigabe. Unverifizierte Patent-Produktionsschlüsse, konkrete Ranking-Gewichte und GEO-Umsatzgarantien wurden bewusst nicht übernommen. Keine neue Romanfolge.
