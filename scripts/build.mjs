@@ -311,7 +311,8 @@ writeFileSync(interviewPath,interview.replace('<a href="./" aria-current="page">
 output(contextArticleSlug+'index.html',renderContextArticle({markdown:readFileSync(path.join(root,'content/magazine/2026-12/ki-lesbar.md'),'utf8'),stylesheet:editorialCss,site}));
 output(contextArticleSlug+'share-preview.png',renderCampaignImage({position:1,campaign:{accent:'#E8FF00',context_editorial_card:true}}));
 output(rdmSlug+'index.html',renderRdmInterview({markdown:readFileSync(path.join(root,'content/magazine/2026-12/wem-gehoert-die-gewonnene-zeit.md'),'utf8'),stylesheet:editorialCss,site}));
-output(dossierSlug+'index.html',renderDossier({markdown:readFileSync(path.join(root,'content/magazine/2026-12/das-web-nach-dem-klick.md'),'utf8'),stylesheet:editorialCss}));
+output(dossierSlug+'index.html',renderDossier({markdown:readFileSync(path.join(root,'content/magazine/2026-12/das-web-nach-dem-klick.md'),'utf8'),stylesheet:editorialCss,site}));
+output(dossierSlug+'share-preview.png',renderCampaignImage({position:1,campaign:{accent:'#E8FF00',seo_dossier_card:true}}));
 // Synchronize canonical and robots policy for all output, including static sub-sites.
 synchronizePublications(dist,site,publications);
 const indexable=publications.filter(p=>p.index);

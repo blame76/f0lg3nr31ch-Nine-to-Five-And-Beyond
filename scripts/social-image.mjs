@@ -130,6 +130,43 @@ export function renderCampaignImage(chapter){
   fillRect(0,268,W,51,paper);text('NICHT GEGEN TECHNIK. GEGEN AUSTAUSCHBARKEIT.',48,282,4,ink);
   fillRect(0,539,W,48,red);text('MENSCHEN SIND KEINE KOSTENSTELLE.',49,550,4,paper);
   fillRect(0,587,W,43,ink);text('FIKTIVE ANZEIGE / FOLGENREICH / ROMANFOLGE 20',48,601,3,paper);
+ } else if(c.seo_dossier_card===true){
+  // Editorial illustration: the classic search results disappear behind an AI answer.
+  const ink=[21,21,21],paper=[244,241,232],neon=[232,255,0],gray=[130,130,120],blue=[44,73,170];
+  fillRect(0,0,W,H,ink);
+  fillRect(0,0,W,100,paper);
+  text('WHITE TRASH & WHITEPAPERS',48,22,5,ink);
+  text('THE 2027 ISSUE',870,31,3,ink);
+  fillRect(0,100,W,8,neon);
+  text('DAS WEB',47,151,14,paper);
+  text('NACH DEM',47,260,12,paper);
+  fillRect(38,360,659,139,neon);
+  text('KLICK.',51,372,16,ink);
+  text('SEO / GEO / KI-AGENTEN',48,532,4,paper);
+  // A stylised search interface: its link list is interrupted by the answer overlay.
+  fillRect(730,137,426,407,paper);
+  fillRect(746,153,394,50,ink);
+  text('SUCHE',761,166,3,paper);
+  fillRect(880,170,196,7,gray);fillRect(880,184,140,5,gray);
+  for(let i=0;i<4;i++){
+   const y=224+i*72;
+   fillRect(759,y,295-i*22,10,blue);
+   fillRect(759,y+21,337,5,gray);
+   fillRect(759,y+33,268-i*15,5,gray);
+  }
+  fillRect(785,259,350,230,ink);
+  fillRect(774,248,350,230,neon);
+  text('KI-ANTWORT',791,269,5,ink);
+  fillRect(794,322,307,8,ink);fillRect(794,341,278,8,ink);
+  fillRect(794,360,297,8,ink);fillRect(794,379,214,8,ink);
+  fillRect(794,408,307,2,ink);
+  text('0 KLICKS',794,426,5,ink);
+  // A cursor outside the answer, unable to reach the covered link.
+  const cursor=[[1091,458],[1091,522],[1108,507],[1123,533],[1135,526],[1120,500],[1141,500]];
+  function poly(points,color){for(let y=Math.min(...points.map(p=>p[1]));y<=Math.max(...points.map(p=>p[1]));y++){let xs=[];for(let i=0,j=points.length-1;i<points.length;j=i++){const [a,b]=points[i],[c,d]=points[j];if((b>y)!==(d>y))xs.push(a+(c-a)*(y-b)/(d-b));}xs.sort((a,b)=>a-b);for(let i=0;i+1<xs.length;i+=2)fillRect(xs[i],y,xs[i+1]-xs[i]+1,1,color);}}
+  poly(cursor,ink);poly([[1095,468],[1095,514],[1109,501],[1124,527],[1129,524],[1114,497],[1132,497]],paper);
+  fillRect(0,590,W,40,paper);
+  text('FIKTIVES MAGAZIN / REALE FACHRECHERCHE / FOLGENREICH',48,602,3,ink);
  } else if(c.context_editorial_card===true){
   const ink=[21,21,21],paper=[244,241,232],neon=[232,255,0],gray=[87,87,81];
   fillRect(0,0,W,H,paper);fillRect(0,0,W,112,ink);fillRect(0,112,W,9,neon);
