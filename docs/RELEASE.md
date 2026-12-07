@@ -133,3 +133,7 @@ Ausdrückliche Autorenfreigabe nach abschließendem Skalpell. Manuskript aus pri
 ## Dezember-Ausgabe – Das Web nach dem Klick. (06.12.2026)
 
 Ausdrücklicher Autorenauftrag zur Sicherung und Veröffentlichung des fünfteiligen Dossiers. Quellenstand 06.12.2026; Prognosen für 2027, fiktionale Beispiele und tatsächliche Fachquellen sind getrennt. Markdown im Arbeitsrepository und Reader gesichert; bestehender Magazinstil, Verlinkung über Titelgeschichte und Magazinübersicht, zentraler Publikationsregistereintrag. Keine Änderung der rechtlichen Gesamtfreigabe. Unverifizierte Patent-Produktionsschlüsse, konkrete Ranking-Gewichte und GEO-Umsatzgarantien wurden bewusst nicht übernommen. Keine neue Romanfolge.
+
+## Folge 30 – Auch ohne mich. (07.12.2026)
+
+Ausdrückliche Autorenfreigabe zur Veröffentlichung der gesicherten Fassung `ef3e6f1681be1954f9b9b5785fdec6a85da64724/episodes/texts/auch-ohne-mich.md`. Prosa und Honorartabelle unverändert übernommen; die Tabelle wird im Reader als semantische HTML-Tabelle dargestellt. Auf Wunsch zunächst keine Referenzmaterialien, keine Links zur separat entwickelten ARBEITSPROBE / KI und keine zusätzliche Werbeanzeige. Neutrale typografische Share-Preview. Quellenentscheidung `none` dokumentiert. Fiktive Angaben sind keine Marktmessung. Bestehende Indexierungs- und Rechtsfreigabeflags unverändert. Cloudflare-Live-Status separat prüfen.

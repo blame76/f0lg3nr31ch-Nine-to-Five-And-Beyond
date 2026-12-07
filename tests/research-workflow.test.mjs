@@ -13,13 +13,14 @@ test('All approved chapters have reviewed research decisions; explicitly documen
  assert.ok(manifest.chapters.length>=9);
  assert.equal(manifest.chapters.filter(c=>c.status==='approved').length,manifest.chapters.length);
  assert.equal(manifest.chapters.filter(c=>c.status==='release-candidate').length,0);
- assert.equal(manifest.chapters.filter(c=>c.research.status==='linked').length,manifest.chapters.length-4);
+ assert.equal(manifest.chapters.filter(c=>c.research.status==='linked').length,manifest.chapters.length-5);
  assert.equal(manifest.chapters.find(c=>c.id==='der-t-rex-effekt').research.status,'none');
  assert.equal(manifest.chapters.find(c=>c.id==='eine-echte-entlastung').research.status,'none');
  assert.equal(manifest.chapters.find(c=>c.id==='vorabexemplar').research.status,'none');
  assert.equal(manifest.chapters.find(c=>c.id==='eigentlich-ganz-okay').research.status,'none');
+ assert.equal(manifest.chapters.find(c=>c.id==='auch-ohne-mich').research.status,'none');
  assert.deepEqual(validateManifest(config,manifest),[]);
- assert.equal(catalogs.length,manifest.chapters.length-4);
+ assert.equal(catalogs.length,manifest.chapters.length-5);
 });
 test('All chapter-specific source anchors are distinct, ordered and genuinely in the prose',()=>{
  for(const {chapter,catalog,prose} of catalogs){

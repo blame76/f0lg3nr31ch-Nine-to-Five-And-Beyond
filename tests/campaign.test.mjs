@@ -54,14 +54,14 @@ test('Build uses per-chapter OG images, truthful SEO, and preserves noindex befo
   assert.ok(!/[\u0080-\uFFFF]/.test(head),'entire HTML head must be ASCII-only for legacy social crawlers');
   assert.ok(!head.includes('fÃ¼r'));
   assert.ok(!head.includes('â'));
-  if(!c.campaign.cocoa_card)assert.ok(html.includes(c.campaign.recipe_card?'Fiktives Rezeptmotiv aus dem Agenturroman':'Fiktive Agenturkampagne aus dem Roman'));
+  if(!c.campaign.cocoa_card&&!c.campaign.editorial_preview)assert.ok(html.includes(c.campaign.recipe_card?'Fiktives Rezeptmotiv aus dem Agenturroman':'Fiktive Agenturkampagne aus dem Roman'));
   // The native browser reader should discover the prose, not a pre-chapter campaign.
   const article=html.indexOf('<article class="reader"');
   const articleEnd=html.indexOf('</article>',article);
   const pager=html.indexOf('<nav class="pager"',articleEnd);
   const campaign=html.indexOf('<aside class="campaign-bridge"',pager);
   assert.ok(article>0&&articleEnd>article&&pager>articleEnd);
-  if(c.campaign.cocoa_card)assert.equal(campaign,-1,'Kakao is a share preview, not a separate ad in the novel');
+  if(c.campaign.cocoa_card||c.campaign.editorial_preview)assert.equal(campaign,-1,'Editorial share preview is not a separate ad in the novel');
   else assert.ok(campaign>pager);
   assert.ok(!html.includes('<aside class="notice"'));
   assert.doesNotMatch(html,/Arbeitsfassung|Release-Kandidat|private[srn]? Autorenarchiv|Öffentliche Vorschau/i);
@@ -196,4 +196,20 @@ test('Episode 13 is author-approved and has one self-generated fictional Bingo i
  assert.match(html,/Fiktive Buzzword-Bingo-Karte/);
  assert.match(html,/Die fehlende Übersetzungsfunktion/);
  assert.doesNotMatch(html,/Arbeitsfassung|auf Wunsch des Autors/i);
+});
+
+
+test('Episode 30 contains only approved prose, fee table and editorial preview',()=>{
+ const c=chapters.find(c=>c.id==='auch-ohne-mich');
+ assert.ok(c&&c.status==='approved'&&c.position===30);
+ assert.equal(c.research.status,'none');
+ const r=spawnSync(process.execPath,['scripts/build.mjs'],{encoding:'utf8',maxBuffer:1024*1024*4});
+ assert.equal(r.status,0,r.stderr);
+ const html=readFileSync('dist/roman/auch-ohne-mich/index.html','utf8');
+ assert.match(html,/<table aria-label="Noras fiktive Honorarkalkulation">/);
+ assert.match(html,/<strong>2\.850 €<\/strong>/);
+ assert.ok(!html.includes('class="research-notes"'));
+ assert.ok(!html.includes('class="campaign-bridge"'));
+ assert.ok(!html.includes('benjamin-lam.github.io/arbeitsprobe-ki'));
+ assert.ok(html.includes('Sie wollte, dass sie selbst entscheiden konnten, ob sie sie noch brauchten.'));
 });
