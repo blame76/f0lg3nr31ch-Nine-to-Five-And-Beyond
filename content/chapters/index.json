@@ -1148,6 +1148,45 @@
         "reviewed_on": "2026-12-07"
       },
       "document_chapter": true
+    },
+    {
+      "id": "auch-ohne-mich",
+      "title": "Auch ohne mich.",
+      "description": "Nora Feld braucht neue Aufträge. Sie entwickelt ein KI-Beratungsangebot, das ihre Kunden nicht an sie binden soll. Die Agentur entdeckt dabei Fragen zur eigenen Arbeit.",
+      "source_ref": "ef3e6f1681be1954f9b9b5785fdec6a85da64724/episodes/texts/auch-ohne-mich.md",
+      "source_blob_sha": "6ec4319ebcb334c972833c1ccd5fb72ec2edd1e4",
+      "status": "approved",
+      "position": 30,
+      "path": "content/chapters/auch-ohne-mich.md",
+      "campaign": {
+        "category": "Fiktiver Roman · Redaktionelle Vorschau",
+        "headline": "Auch ohne mich.",
+        "subheadline": "Eine Aufgabe. Eine Arbeitsprobe. Eine Übergabe.",
+        "promise": "Eine Geschichte über Arbeit und Unabhängigkeit.",
+        "context": "Redaktionelle Vorschau auf eine fiktive Romanfolge; keine Werbung, kein buchbares Beratungsangebot und keine Verlinkung des Begleitprojekts.",
+        "seo_title": "Auch ohne mich. – KI-Beratung und Open Source",
+        "seo_description": "Folge 30 des fiktiven Agenturromans Folgenreich: Nora Feld entwickelt ein KI-Beratungsangebot als zweites Standbein. Was bleibt beim Kunden?",
+        "social_title": "Auch ohne mich. | Folgenreich – Folge 30",
+        "social_description": "Eine fiktive Romanfolge über Nora Feld, KI-Beratung, offene Werkzeuge und wirtschaftliche Unabhängigkeit.",
+        "image": "share/auch-ohne-mich.png",
+        "image_alt": "Typografische Vorschau zur fiktiven Romanfolge 30: Auch ohne mich.",
+        "image_lines": [
+          "AUCH OHNE MICH."
+        ],
+        "image_detail": [
+          "FOLGENREICH",
+          "FOLGE 30"
+        ],
+        "accent": "#88A89B",
+        "editorial_preview": true
+      },
+      "approved_by": "Benjamin Lam",
+      "approved_at": "2026-12-07",
+      "research": {
+        "status": "none",
+        "reviewed_on": "2026-12-07",
+        "reason": "Auf ausdrücklichen Autorenwunsch zunächst ohne Referenzmaterial. Fiktive Kalkulation, Modellantworten und Geschäftsbeziehungen sind keine empirischen Belege; das Begleitprojekt ist separat in Entwicklung."
+      }
     }
   ]
 }
