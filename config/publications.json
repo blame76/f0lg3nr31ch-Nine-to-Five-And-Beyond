@@ -291,6 +291,78 @@
       "feed": false,
       "index": true,
       "lastmod": "2026-11-19"
+    },
+    {
+      "slug": "intranet/organic-visibility/",
+      "title": "Organic Visibility & AI Search",
+      "section": "Romanwelt · Intranet",
+      "description": "Fiktive interne Arbeitsunterlage aus Folgenreich; Entwurf, öffentliche Leseansicht.",
+      "type": "CollectionPage",
+      "feed": false,
+      "index": false
+    },
+    {
+      "slug": "intranet/organic-visibility/strategie/",
+      "title": "Strategiepapier Büromöbel · Q1 2027",
+      "section": "Romanwelt · Intranet",
+      "description": "Fiktive interne Arbeitsunterlage aus Folgenreich; Entwurf, öffentliche Leseansicht.",
+      "type": "CreativeWork",
+      "feed": false,
+      "index": false
+    },
+    {
+      "slug": "intranet/organic-visibility/playbook/",
+      "title": "Content & Redaktions-Playbook 2027",
+      "section": "Romanwelt · Intranet",
+      "description": "Fiktive interne Arbeitsunterlage aus Folgenreich; Entwurf, öffentliche Leseansicht.",
+      "type": "CreativeWork",
+      "feed": false,
+      "index": false
+    },
+    {
+      "slug": "intranet/organic-visibility/reporting/",
+      "title": "Monatsreporting · Vorlage Q1 2027",
+      "section": "Romanwelt · Intranet",
+      "description": "Fiktive interne Arbeitsunterlage aus Folgenreich; Entwurf, öffentliche Leseansicht.",
+      "type": "CreativeWork",
+      "feed": false,
+      "index": false
+    },
+    {
+      "slug": "intranet/organic-visibility/portfolio/",
+      "title": "Leistungsportfolio & Sales-Leitfaden",
+      "section": "Romanwelt · Intranet",
+      "description": "Fiktive interne Arbeitsunterlage aus Folgenreich; Entwurf, öffentliche Leseansicht.",
+      "type": "CreativeWork",
+      "feed": false,
+      "index": false
+    },
+    {
+      "slug": "intranet/organic-visibility/themenanalyse/",
+      "title": "Emils Themen- & Lückenanalyse",
+      "section": "Romanwelt · Intranet",
+      "description": "Fiktive interne Arbeitsunterlage aus Folgenreich; Entwurf, öffentliche Leseansicht.",
+      "type": "CreativeWork",
+      "feed": false,
+      "index": false
+    },
+    {
+      "slug": "intranet/organic-visibility/kundenportfolio/",
+      "title": "Kundenportfolio",
+      "section": "Romanwelt · Intranet",
+      "description": "Fiktive interne Arbeitsunterlage aus Folgenreich; Entwurf, öffentliche Leseansicht.",
+      "type": "CreativeWork",
+      "feed": false,
+      "index": false
+    },
+    {
+      "slug": "intranet/organic-visibility/release-notes/",
+      "title": "Release-Notes Suchsysteme",
+      "section": "Romanwelt · Intranet",
+      "description": "Fiktive interne Arbeitsunterlage aus Folgenreich; Entwurf, öffentliche Leseansicht.",
+      "type": "CreativeWork",
+      "feed": false,
+      "index": false
     }
   ],
   "excluded_html": [
