@@ -179,6 +179,9 @@ for(let i=0;i<list.length;i++){
   if(c.research.status!=='none') throw new Error('Interne Dokumentation braucht Quellenentscheidung none');
   research={...research,notesHtml:'<section class="research-notes" aria-labelledby="internal-doc-title"><p class="eyebrow">Hinter der Geschichte · Fiktive Agenturdokumentation</p><h2 id="internal-doc-title">Weiterführende Informationen</h2><p>Interne Dokumentation – nur für den internen Gebrauch.</p></section>'};
  }
+ if(c.id==='platz-eins-und-keiner-kommt'){
+  research={...research,notesHtml:research.notesHtml+'<section class="research-notes" aria-labelledby="organic-intranet-link"><p class="eyebrow">Aus der Romanwelt</p><h2 id="organic-intranet-link">Intranet · Organic Visibility &amp; AI Search</h2><p><a href="/intranet/organic-visibility/">Abteilungsbereich und Arbeitsunterlagen</a> · <a href="/intranet/organic-visibility/strategie/">90-Tage-Strategie für Andreas</a></p><p>Öffentliche fiktive Leseansicht; die Unterlagen sind Entwürfe innerhalb der Handlung.</p></section>'};
+ }
  if(c.id==='ein-ganz-normaler-donnerstag'){
   research={...research,notesHtml:research.notesHtml+'<section class="research-notes" aria-labelledby="intranet-link"><p class="eyebrow">Aus der Romanwelt</p><h2 id="intranet-link">Intranet der Agentur</h2><p><a href="/intranet/">Intranet öffnen – Leon, nur Lesezugriff</a></p><p><a href="/intranet/365-tage-e-commerce/">365 Tage E-Commerce – Jahresplaner</a></p><p>Öffentliche fiktive Leseansicht eines Romanexperiments, keine tatsächliche Anmeldung.</p></section>'};
  }

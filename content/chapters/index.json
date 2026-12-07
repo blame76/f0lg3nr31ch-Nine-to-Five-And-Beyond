@@ -1110,6 +1110,44 @@
         "path": "content/references/wir-wollten-doch-nur-wichteln.json",
         "reviewed_on": "2026-12-04"
       }
+    },
+    {
+      "id": "platz-eins-und-keiner-kommt",
+      "title": "Platz eins. Und keiner kommt.",
+      "description": "Die SEO-Abteilung erzielt bessere Rankings, doch ein langjähriger Kunde verliert Bestellungen. Katrin, Simon, Sofia und Emil müssen ihre Arbeit neu bewerten.",
+      "source_ref": "d58a8ed507d02907fa231be36bd55b6779590ad1/episodes/texts/platz-eins-und-keiner-kommt.md",
+      "source_blob_sha": "96721a5638f79af90680c5e696a285b5f460332e",
+      "status": "approved",
+      "position": 29,
+      "path": "content/chapters/platz-eins-und-keiner-kommt.md",
+      "campaign": {
+        "category": "Fiktive Agenturkampagne · Organic Visibility & AI Search",
+        "headline": "Platz 1.",
+        "subheadline": "Herzlichen Glückwunsch.",
+        "promise": "Sichtbarkeit ist nicht gleich Geschäftserfolg.",
+        "context": "Fiktive SEO-Kampagne aus der Romanwelt. Keine buchbare Dienstleistung.",
+        "seo_title": "Platz eins. Und keiner kommt. – SEO, KI-Suche und Geschäftserfolg",
+        "seo_description": "Folge 29 des Agenturromans Folgenreich: Gute Google-Rankings, weniger Klicks und Bestellungen. Eine SEO-Abteilung stellt ihre Arbeit auf den Prüfstand.",
+        "social_title": "Platz 1. Herzlichen Glückwunsch.",
+        "social_description": "Fiktive SEO-Kampagne aus Folgenreich, Folge 29.",
+        "image": "share/platz-eins-und-keiner-kommt.png",
+        "image_alt": "Fiktive SEO-Anzeige mit dem Text Platz 1. Herzlichen Glückwunsch.",
+        "image_lines": [
+          "PLATZ 1."
+        ],
+        "image_detail": [
+          "HERZLICHEN GLUECKWUNSCH."
+        ],
+        "accent": "#43825A"
+      },
+      "approved_by": "Benjamin Lam",
+      "approved_at": "2026-12-07",
+      "research": {
+        "status": "linked",
+        "path": "content/references/platz-eins-und-keiner-kommt.json",
+        "reviewed_on": "2026-12-07"
+      },
+      "document_chapter": true
     }
   ]
 }
