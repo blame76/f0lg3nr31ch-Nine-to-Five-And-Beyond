@@ -1,7 +1,7 @@
 import {escapeHtml, markdownToHtml, renderDocumentChapter} from './lib.mjs';
 
 const e = escapeHtml;
-export const renderResearchProse=(chapterText,chapterId)=>chapterId==='der-kurze-dienstweg'?renderDocumentChapter(chapterText,{expectedDocuments:5,expectedDashboards:0}):markdownToHtml(chapterText);
+export const renderResearchProse=(chapterText,chapterId)=>chapterId==='der-kurze-dienstweg'?renderDocumentChapter(chapterText,{expectedDocuments:5,expectedDashboards:0}):chapterId==='platz-eins-und-keiner-kommt'?renderDocumentChapter(chapterText,{expectedDocuments:2,expectedDashboards:0}):markdownToHtml(chapterText);
 const safeUrl = value => typeof value==='string' && /^https:\/\/[^\s<>"']+$/.test(value);
 const key = id => 'hintergrund-'+id;
 

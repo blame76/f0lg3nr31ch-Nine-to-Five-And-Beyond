@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "chapter_id": "platz-eins-und-keiner-kommt",
+  "reviewed_on": "2026-12-07",
+  "editorial_note": "Handlung, Figuren, Geschäftszahlen und Verträge sind fiktiv. Die Quellen stützen den fachlichen Kontext, nicht die Ursache des Rückgangs beim erfundenen Kunden. Das Handlungsdatum ist der 9. Dezember 2026.",
+  "sources": [
+    {
+      "id": "click-behavior",
+      "placement": "inline",
+      "anchor": "Über den klassischen Suchergebnissen erschien eine KI-generierte Zusammenfassung.",
+      "title": "Klickverhalten bei KI-Zusammenfassungen",
+      "description": "Pew beobachtete im März 2025 in einer US-Stichprobe weniger Klicks auf Suchergebnislinks bei Seiten mit KI-Zusammenfassung. Das ist keine kausale Erklärung für einen bestimmten Shop oder für Deutschland.",
+      "publisher": "Pew Research Center",
+      "source_title": "Google users are less likely to click on links when an AI summary appears in the results (Juli 2025)",
+      "url": "https://www.pewresearch.org/short-reads/2025/07/21/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/"
+    },
+    {
+      "id": "google-reporting",
+      "placement": "inline",
+      "anchor": "Google hat letzte Woche zusätzliche Kennzahlen für die generative Suche angekündigt.",
+      "title": "Neue Kennzahlen in der Google Search Console",
+      "description": "Google kündigte am 1. Dezember 2026 zusätzliche Statistiken an, darunter Klicks und durchschnittliche Klickrate in den Leistungsberichten für generative KI-Suchfunktionen. Verfügbarkeit im konkreten Konto prüfen.",
+      "publisher": "Google Search Central",
+      "source_title": "Deeper insights into your Search generative AI and property group performance in Search Console (01.12.2026)",
+      "url": "https://developers.google.com/search/blog/2026/12/search-generative-ai-insights"
+    },
+    {
+      "id": "google-guide",
+      "placement": "further",
+      "title": "Grundlagen für generative Suchfunktionen",
+      "description": "Google beschreibt technische und redaktionelle Grundlagen; spezielles Schema.org-Markup ist für generative Suchfunktionen nicht erforderlich. Auffindbarkeit garantiert keine Nennung.",
+      "publisher": "Google Search Central",
+      "source_title": "Guide to optimizing for generative AI features on Google Search",
+      "url": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
+    }
+  ]
+}
