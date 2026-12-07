@@ -137,7 +137,7 @@ for(const chapter of list){
   installEditorialAsset('bundles/folge-18-nachvollziehbar-share.jpg.base64',chapter.campaign.image,'b62d628ea1239ac19557767be491c83801e6a29daca41caba9a7583f4709688d');
  }else output(chapter.campaign.image,renderCampaignImage(chapter));
 }
-const indexItems=list.map((c,i)=>'<li><a href="/roman/'+e(c.id)+'/">'+e(c.title)+'</a><small>Folge '+(i+1)+' · '+e(c.description)+'</small><small>'+((c.campaign.recipe_card||c.campaign.chocolate_card)?'Fiktives Rezept: ':'Fiktive Agenturkampagne: ')+e(c.campaign.headline)+' '+e(c.campaign.subheadline)+'</small></li>').join('');
+const indexItems=list.map((c,i)=>'<li><a href="/roman/'+e(c.id)+'/">'+e(c.title)+'</a><small>Folge '+(i+1)+' · '+e(c.description)+'</small>'+(c.campaign.editorial_preview?'':'<small>'+((c.campaign.recipe_card||c.campaign.chocolate_card)?'Fiktives Rezept: ':'Fiktive Agenturkampagne: ')+e(c.campaign.headline)+' '+e(c.campaign.subheadline)+'</small>')+'</li>').join('');
 const items='<ol class="list">'+indexItems+'</ol>';
 const book={'@context':'https://schema.org','@type':'Book','@id':abs('roman/#book'),url:abs('roman/'),name:'f0lg3nr31ch – Nine to Five. And Beyond.',inLanguage:'de',genre:'Roman',author:{'@type':'Person',name:config.author_name},isAccessibleForFree:true};
 output('index.html',page({title:'Folgenreich – Fortsetzungsroman über Arbeit und KI',description:"Folgenreich (f0lg3nr31ch) ist ein Fortsetzungsroman über eine fiktive Digitalagentur, Arbeit, Softwareentwicklung und künstliche Intelligenz.",body:'<section class="hero"><p class="eyebrow">Fortsetzungsroman</p><h1>f0lg3nr31ch</h1><p class="lead">Nine to Five. And Beyond.</p><p>Folgenreich ist ein fortlaufender Roman über den Alltag einer fiktiven Digitalagentur. Er erzählt von Menschen, Softwareentwicklung, künstlicher Intelligenz, wirtschaftlichen Entscheidungen und deren Folgen.</p><p>Ein <a href="/magazin/">fiktives Magazin</a> mit recherchierten Fachtexten und eine <a href="/partnerwelt/">fiktive Partnerwelt</a> ergänzen die Geschichten.</p><p>Neu hier? <a href="/roman/'+e(list[0].id)+'/">Mit der ersten Folge beginnen</a>.</p></section><section><h2>Die Geschichten</h2>'+items+'<p><a href="/experiment/">Wie entsteht dieser Roman?</a></p></section>',schema:{'@context':'https://schema.org','@type':'WebSite','@id':abs('#website'),name:'Folgenreich',alternateName:['f0lg3nr31ch','f0lg3nr31ch – Nine to Five. And Beyond.'],url:site+'/',inLanguage:'de',description:"Folgenreich (f0lg3nr31ch) ist ein Fortsetzungsroman über eine fiktive Digitalagentur, Arbeit, Softwareentwicklung und künstliche Intelligenz."}}));
@@ -145,6 +145,18 @@ output('roman/index.html',page({title:'Alle Folgen',slug:'roman/',body:'<section
 for(let i=0;i<list.length;i++){
  const c=list[i],raw=readFileSync(path.join(root,c.path),'utf8').replace(/^# [^\n]+\n+/,'');
  let research=c.research.status==='linked' ? renderResearchChapter(raw,readJson(c.research.path),c.id) : {chapterHtml:c.id==='eigentlich-ganz-okay'?renderDocumentChapter(raw):markdownToHtml(raw),notesHtml:''};
+ // Episode 30: render the fictional fee calculation without changing the manuscript.
+ if(c.id==='auch-ohne-mich'){
+  const matches=raw.match(/^\|[^\n]+(?:\n\|[^\n]+)+$/gm)||[];
+  if(matches.length!==1)throw new Error('Folge 30: expected one fee table');
+  const source=matches[0],rows=source.split('\n').map(line=>line.trim().slice(1,-1).split('|').map(cell=>cell.trim()));
+  if(rows.length!==7||rows.some(row=>row.length!==3)||!rows[1].every(cell=>/^:?-+:?$/.test(cell)))throw new Error('Folge 30: invalid fee table');
+  const old=markdownToHtml(source);
+  if(research.chapterHtml.split(old).length!==2)throw new Error('Folge 30: fee table not unique');
+  const cellHtml=cell=>e(cell).replace(/\*\*([^*]+)\*\*/g,'<strong>$1</strong>');
+  const table='<div class="akte-table-wrap"><table aria-label="Noras fiktive Honorarkalkulation"><thead><tr>'+rows[0].map(cell=>'<th scope="col">'+cellHtml(cell)+'</th>').join('')+'</tr></thead><tbody>'+rows.slice(2).map(row=>'<tr>'+row.map(cell=>'<td>'+cellHtml(cell)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
+  research={...research,chapterHtml:research.chapterHtml.replace(old,table)};
+ }
  // Episode 24: retain the approved Markdown verbatim and render its one status table
  // as accessible HTML rather than a paragraph of pipe-delimited text.
  if(c.id==='nicht-mehr-verfuegbar'){
@@ -217,7 +229,7 @@ for(let i=0;i<list.length;i++){
  const next=i+1<list.length?'<a href="/roman/'+e(list[i+1].id)+'/">Nächste Folge →</a>':'';
  const chapter={'@context':'https://schema.org','@type':'Chapter','@id':abs('roman/'+c.id+'/#chapter'),name:c.title,description:c.description,inLanguage:'de',url:abs('roman/'+c.id+'/'),position:i+1,isPartOf:{'@type':'Book','@id':book['@id'],name:book.name,url:book.url},author:{'@type':'Person',name:config.author_name}};
  const campaign=c.campaign;
- const bridge=campaign.cocoa_card ? '' : campaign.easter_offer_card
+ const bridge=(campaign.cocoa_card||campaign.editorial_preview) ? '' : campaign.easter_offer_card
  ? '<aside class="campaign-bridge" aria-label="Fiktives Osterangebot"><p class="eyebrow">Anzeige · Fiktives Osterangebot</p><h2>'+e(campaign.headline)+'</h2><p class="campaign-subline">'+e(campaign.subheadline)+'</p><p>'+e(campaign.promise)+'</p><p class="campaign-disclaimer">Fiktive Agenturkampagne aus dem Roman. Keine bestellbaren Waren.</p></aside>'
  : campaign.magazine_editorial_card
  ? '<aside class="campaign-bridge" aria-label="Fiktive Magazinwerbung"><p class="eyebrow">Anzeige · Fiktives Branchenmagazin</p><h2>'+e(campaign.headline)+'</h2><p class="campaign-subline">'+e(campaign.subheadline)+'</p><p><a href="/'+magazineSlug+'">Dezember-Ausgabe lesen →</a></p><p class="campaign-disclaimer">Fiktive Agenturkampagne aus dem Roman; KI-generiertes Editorial-Vorschaubild.</p></aside>'
