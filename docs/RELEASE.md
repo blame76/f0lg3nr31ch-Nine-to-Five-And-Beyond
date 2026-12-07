@@ -137,3 +137,7 @@ Ausdrücklicher Autorenauftrag zur Sicherung und Veröffentlichung des fünfteil
 ## Folge 30 – Auch ohne mich. (07.12.2026)
 
 Ausdrückliche Autorenfreigabe zur Veröffentlichung der gesicherten Fassung `ef3e6f1681be1954f9b9b5785fdec6a85da64724/episodes/texts/auch-ohne-mich.md`. Prosa und Honorartabelle unverändert übernommen; die Tabelle wird im Reader als semantische HTML-Tabelle dargestellt. Auf Wunsch zunächst keine Referenzmaterialien, keine Links zur separat entwickelten ARBEITSPROBE / KI und keine zusätzliche Werbeanzeige. Neutrale typografische Share-Preview. Quellenentscheidung `none` dokumentiert. Fiktive Angaben sind keine Marktmessung. Bestehende Indexierungs- und Rechtsfreigabeflags unverändert. Cloudflare-Live-Status separat prüfen.
+
+## 07.12.2026 – Die Zukunft ist bereits verkauft.
+
+Autorenfreigabe zur Veröffentlichung des unveränderten redaktionellen Essays aus Manuskript-PR #44 (`96db273e27d9be68c643047816108fb17ef4c70b`). Fiktives Unternehmensbeispiel, keine empirische Untersuchung; KI-Unterstützung offengelegt. Kein externer Faktencheck behauptet. Eigenständige typografische Share-Preview, Magazinverlinkung und bestehende Publikations-/Indexierungspolitik. Keine Änderung der juristischen Gesamt-Release-Flags.

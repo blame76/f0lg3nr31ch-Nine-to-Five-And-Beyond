@@ -6,6 +6,7 @@ import {root,readJson,escapeHtml,escapeMeta,normUrl,absoluteUrl,validateManifest
 import {renderContextArticle,articleSlug as contextArticleSlug} from './context-article.mjs';
 import {renderRdmInterview,rdmSlug} from './rdm-interview.mjs';
 import {renderDossier,dossierSlug} from './seo-dossier.mjs';
+import {renderEssay,essaySlug} from './ki-beratung-essay.mjs';
 import {renderIntranet,renderIntranetTextIndex} from './intranet.mjs';
 import {about,imprint,privacy,license} from './pages.mjs';
 import {renderCampaignImage} from './social-image.mjs';
@@ -298,7 +299,7 @@ for(let i=0;i<list.length;i++){
 // Public editorial hub: reliable entry point from the reader, not a new fictional offer.
 const magazineEntries=publications.filter(p=>p.slug.startsWith('magazin/')&&p.slug!=='magazin/');
 const magazineItems='<ul class="list">'+magazineEntries.map(p=>'<li><a href="/'+e(p.slug)+'">'+e(p.title)+'</a><small>'+e(p.description)+'</small></li>').join('')+'</ul>';
-output('magazin/index.html',page({title:'Magazin',slug:'magazin/',description:'WHITE TRASH & WHITEPAPERS – recherchierte Analysen und klar gekennzeichnete fiktive Interviews aus Folgenreich.',body:'<section class="hero"><p class="eyebrow">Redaktion · WHITE TRASH &amp; WHITEPAPERS</p><h1>Magazin</h1><p>Ein fiktives Branchenmagazin mit recherchierten Fachtexten und erfundenen Gesprächen. Reale Quellen und Fiktion bleiben redaktionell getrennt.</p></section><section><h2>Alle Beiträge</h2>'+magazineItems+'</section>',schema:{'@context':'https://schema.org','@type':'CollectionPage','@id':abs('magazin/#collection'),url:abs('magazin/'),name:'WHITE TRASH & WHITEPAPERS – Magazin',inLanguage:'de'}}));
+output('magazin/index.html',page({title:'Magazin',slug:'magazin/',description:'WHITE TRASH & WHITEPAPERS – recherchierte Analysen, Essays und klar gekennzeichnete fiktive Interviews aus Folgenreich.',body:'<section class="hero"><p class="eyebrow">Redaktion · WHITE TRASH &amp; WHITEPAPERS</p><h1>Magazin</h1><p>Ein fiktives Branchenmagazin mit recherchierten Fachtexten, redaktionellen Essays und erfundenen Gesprächen. Reale Quellen und Fiktion bleiben redaktionell getrennt.</p></section><section><h2>Alle Beiträge</h2>'+magazineItems+'</section>',schema:{'@context':'https://schema.org','@type':'CollectionPage','@id':abs('magazin/#collection'),url:abs('magazin/'),name:'WHITE TRASH & WHITEPAPERS – Magazin',inLanguage:'de'}}));
 for(const [slug,title,body] of [['experiment','Über das Experiment',about],['impressum','Impressum',imprint],['datenschutz','Datenschutz',privacy],['lizenz','Lizenz und Urheberschaft',license]]){
  output(slug+'/index.html',page({title,slug:slug+'/',body}));
 }
@@ -318,16 +319,20 @@ if(!editorialCss||!feature.includes('<a href="interview/">Gründerinterview</a>'
 const articleLink='<a href="/'+contextArticleSlug+'">KI-lesbar. Aber liest die KI auch?</a>';
 const rdmLink='<a href="/'+rdmSlug+'">Wem gehört die gewonnene Zeit?</a>';
 const dossierLink='<a href="/'+dossierSlug+'">Das Web nach dem Klick.</a>';
+const essayLink='<a href="/'+essaySlug+'">Die Zukunft ist bereits verkauft.</a>';
+const essayCard='<aside class="shell" aria-label="Essay in dieser Ausgabe"><div class="data"><p class="label">In dieser Ausgabe · Essay</p><h2>'+essayLink+'</h2><p>Über das Geschäftsmodell der KI-Verunsicherung und den Montag nach dem Workshop.</p></div></aside>';
 const dossierCard='<aside class="shell" aria-label="Dossier in dieser Ausgabe"><div class="data"><p class="label">In dieser Ausgabe · Dossier / SEO 2027</p><h2>'+dossierLink+'</h2><p>SpamBrain, KI-Suche, GEO, agentenfähige Shops und die Zukunft des Lesens.</p></div></aside>';
 const rdmCard='<aside class="shell" aria-label="RDM-Interview in dieser Ausgabe"><div class="data"><p class="label">In dieser Ausgabe · Fiktives Interview</p><h2>'+rdmLink+'</h2><p>Holger, Geschäftsführer von Rapid Digital Marketing (RDM), über KI, Wirtschaftlichkeit und Arbeitszeit.</p></div></aside>';
 const editionCard='<aside class="shell" aria-label="Weiterer Fachartikel in dieser Ausgabe"><div class="data"><p class="label">In dieser Ausgabe · Fachartikel</p><h2>'+articleLink+'</h2><p>Über die Grenzen von SEO, GEO und maschineller Kontextverifizierung. Eigenständige Fachrecherche und ein methodischer Prüfansatz.</p></div></aside>';
-writeFileSync(featurePath,feature.replace('<a href="interview/">Gründerinterview</a>','<a href="interview/">Gründerinterview</a>'+articleLink+rdmLink+dossierLink).replace('</nav></div></header>','</nav></div></header>'+editionCard+rdmCard+dossierCard),'utf8');
-writeFileSync(interviewPath,interview.replace('<a href="./" aria-current="page">Das Gespräch</a>','<a href="./" aria-current="page">Das Gespräch</a>'+articleLink+rdmLink+dossierLink),'utf8');
+writeFileSync(featurePath,feature.replace('<a href="interview/">Gründerinterview</a>','<a href="interview/">Gründerinterview</a>'+articleLink+rdmLink+dossierLink+essayLink).replace('</nav></div></header>','</nav></div></header>'+editionCard+rdmCard+dossierCard+essayCard),'utf8');
+writeFileSync(interviewPath,interview.replace('<a href="./" aria-current="page">Das Gespräch</a>','<a href="./" aria-current="page">Das Gespräch</a>'+articleLink+rdmLink+dossierLink+essayLink),'utf8');
 output(contextArticleSlug+'index.html',renderContextArticle({markdown:readFileSync(path.join(root,'content/magazine/2026-12/ki-lesbar.md'),'utf8'),stylesheet:editorialCss,site}));
 output(contextArticleSlug+'share-preview.png',renderCampaignImage({position:1,campaign:{accent:'#E8FF00',context_editorial_card:true}}));
 output(rdmSlug+'index.html',renderRdmInterview({markdown:readFileSync(path.join(root,'content/magazine/2026-12/wem-gehoert-die-gewonnene-zeit.md'),'utf8'),stylesheet:editorialCss,site}));
 output(dossierSlug+'index.html',renderDossier({markdown:readFileSync(path.join(root,'content/magazine/2026-12/das-web-nach-dem-klick.md'),'utf8'),stylesheet:editorialCss,site}));
 output(dossierSlug+'share-preview.png',renderCampaignImage({position:1,campaign:{accent:'#E8FF00',seo_dossier_card:true}}));
+output(essaySlug+'index.html',renderEssay({markdown:readFileSync(path.join(root,'content/magazine/2026-12/die-zukunft-ist-bereits-verkauft.md'),'utf8'),stylesheet:editorialCss,site}));
+output(essaySlug+'share-preview.png',renderCampaignImage({position:1,campaign:{accent:'#E8FF00',ki_beratung_essay_card:true}}));
 // Synchronize canonical and robots policy for all output, including static sub-sites.
 synchronizePublications(dist,site,publications);
 const indexable=publications.filter(p=>p.index);
