@@ -130,6 +130,17 @@ export function renderCampaignImage(chapter){
   fillRect(0,268,W,51,paper);text('NICHT GEGEN TECHNIK. GEGEN AUSTAUSCHBARKEIT.',48,282,4,ink);
   fillRect(0,539,W,48,red);text('MENSCHEN SIND KEINE KOSTENSTELLE.',49,550,4,paper);
   fillRect(0,587,W,43,ink);text('FIKTIVE ANZEIGE / FOLGENREICH / ROMANFOLGE 20',48,601,3,paper);
+ } else if(c.ki_beratung_essay_card===true){
+  const ink=[21,21,21],paper=[244,241,232],neon=[232,255,0];
+  fillRect(0,0,W,H,paper);fillRect(0,0,W,110,ink);
+  text('WHITE TRASH & WHITEPAPERS',48,22,5,paper);
+  text('THE 2027 ISSUE / ESSAY',48,72,3,neon);
+  text('DIE ZUKUNFT',48,160,11,ink);
+  fillRect(36,263,1128,112,neon);
+  text('IST BEREITS VERKAUFT.',49,289,9,ink);
+  text('MONTAG NACH DEM WORKSHOP.',49,436,5,ink);
+  fillRect(0,570,W,60,ink);
+  text('FIKTIVES MAGAZIN / REDAKTIONELLER ESSAY',48,590,3,paper);
  } else if(c.seo_dossier_card===true){
   // Editorial illustration: the classic search results disappear behind an AI answer.
   const ink=[21,21,21],paper=[244,241,232],neon=[232,255,0],gray=[130,130,120],blue=[44,73,170];
