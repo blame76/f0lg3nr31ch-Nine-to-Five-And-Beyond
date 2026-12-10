@@ -293,7 +293,7 @@ for(let i=0;i<list.length;i++){
  '<header class="chapter-heading"><p class="meta">Folge '+(i+1)+' · Roman</p><h1 id="chapter-title">'+e(c.title)+'</h1></header>'+
  '<div class="chapter-text">'+chapterHtml+'</div></article>'+
  '<nav class="pager" aria-label="Folgen-Navigation">'+prev+next+'</nav>'+research.notesHtml+
- (c.id==='auch-ohne-mich'?'<aside class="afterword" aria-label="Begleitprojekt zur Folge"><p><strong>Arbeitsprobe / KI</strong> – Noras fiktives Beratungsangebot und reale Werkzeuge zum Ausprobieren. <a href="/partnerwelt/arbeitsprobe-ki/">Zum Begleitprojekt</a></p></aside>':'')+
+ (c.id==='auch-ohne-mich'?'<section class="research-notes" aria-labelledby="nora-links"><p class="eyebrow">Aus der Romanwelt</p><h2 id="nora-links">Weiterführende Links</h2><p>Noras Beratungsangebot ist fiktiv. Der Arbeitsvertrag ist als reales Lernwerkzeug in einer Testversion verfügbar.</p><ul><li><a href="/partnerwelt/arbeitsprobe-ki/">ARBEITSPROBE / KI – Noras Website</a></li><li><a href="/partnerwelt/arbeitsprobe-ki/angebot/">Das fiktive Beratungsangebot</a></li><li><a href="/partnerwelt/arbeitsprobe-ki/werkzeuge/arbeitsvertrag/">Den Arbeitsvertrag ausprobieren</a></li><li><a href="/partnerwelt/arbeitsprobe-ki/beispiele/kundenservice/">Das Kundenservice-Beispiel</a></li></ul></section>':'')+
  ((bridge||travelAd)?'<div class="afterword" aria-label="Hintergründe zur Folge">'+bridge+travelAd+'</div>':'');
  output('roman/'+c.id+'/index.html',page({title:campaign.seo_title,description:campaign.seo_description,ogTitle:campaign.social_title,ogDescription:campaign.social_description,ogImage:campaign.image,ogAlt:campaign.image_alt,slug:'roman/'+c.id+'/',type:'chapter',indexApprovedChapter:c.status==='approved',body,schema:chapter}));
 }
