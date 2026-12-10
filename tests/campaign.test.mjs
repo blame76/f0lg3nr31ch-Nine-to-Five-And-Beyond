@@ -77,7 +77,9 @@ test('Build uses per-chapter OG images, truthful SEO, and preserves noindex befo
   if(c.campaign.photo_preview){
     const photo=readFileSync('dist/'+c.campaign.image);
     assert.deepEqual([...photo.subarray(0,3)],[255,216,255],'JPEG signature');
-    assert.equal(createHash('sha256').update(photo).digest('hex'),'b62d628ea1239ac19557767be491c83801e6a29daca41caba9a7583f4709688d');
+    const expectedPhotoHashes={nachvollziehbar:'b62d628ea1239ac19557767be491c83801e6a29daca41caba9a7583f4709688d','das-klingt-ueberzeugend':'194540e96d9104caec60d6a5951a138240c540cc6b99879cf3d8c9d40d9a20f9'};
+    assert.ok(expectedPhotoHashes[c.id],'Missing reviewed photo hash');
+    assert.equal(createHash('sha256').update(photo).digest('hex'),expectedPhotoHashes[c.id]);
     assert.match(html,/property="og:image:type" content="image\/jpeg"/);
   } else assert.deepEqual([...readFileSync('dist/'+c.campaign.image).subarray(0,8)],[137,80,78,71,13,10,26,10]);
   if(c.id==='nachvollziehbar'){
@@ -235,4 +237,25 @@ test('Episode 30 preserves approved prose and includes a separate companion link
  for(const asset of ['site.css','identity.css','arbeitsvertrag.mjs','task-spec-v1-example.json','task-spec-v1-example.md'])assert.ok(readFileSync('dist/'+base+'assets/'+asset).length>0);
  for(const f of ['llms.txt','feed.xml','partnerwelt/sitemap.xml'])assert.ok(!readFileSync('dist/'+f,'utf8').includes(base));
  assert.ok(html.includes('Sie wollte, dass sie selbst entscheiden konnten, ob sie sie noch brauchten.'));
+});
+
+
+test('Episode 31 uses the approved Shakshuka photo and distinct source notes',()=>{
+ const c=chapters.find(c=>c.id==='das-klingt-ueberzeugend');
+ assert.equal(c.position,31);assert.equal(c.status,'approved');assert.equal(c.research.status,'linked');
+ const html=readFileSync('dist/roman/das-klingt-ueberzeugend/index.html','utf8');
+ assert.match(html,/og:image[^>]*share\/das-klingt-ueberzeugend\.jpg/);
+ assert.match(html,/image\/jpeg/);
+ assert.match(html,/https:\/\/emmikochteinfach\.de\/shakshuka\//);
+ assert.equal((html.match(/class="research-marker"/g)||[]).length,4);
+ assert.ok(!html.includes('class="campaign-bridge"'));
+ assert.ok(html.includes('Für heute verzichtete sie auf eine weitere Bewertung.'));
+ const jpg=readFileSync('dist/share/das-klingt-ueberzeugend.jpg');
+ let pos=2,found=false;
+ while(pos+9<jpg.length&&jpg[pos]===0xff){
+  const marker=jpg[pos+1],length=jpg.readUInt16BE(pos+2);
+  if(marker===0xc0){assert.equal(jpg.readUInt16BE(pos+5),630);assert.equal(jpg.readUInt16BE(pos+7),1200);found=true;break;}
+  if(length<2)break;pos+=2+length;
+ }
+ assert.ok(found,'JPEG dimensions');
 });
