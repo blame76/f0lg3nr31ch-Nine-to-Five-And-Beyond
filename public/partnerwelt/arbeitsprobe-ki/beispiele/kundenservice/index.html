@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Ein erfundenes Kundenservice-Beispiel zur Zuordnung von Nachrichten ohne automatische Antworten.">
+  <title>Kundenservice-Beispiel – Arbeitsprobe KI</title>
+  <link rel="stylesheet" href="/partnerwelt/arbeitsprobe-ki/assets/site.css?v=5">
+  <link rel="stylesheet" href="/partnerwelt/arbeitsprobe-ki/assets/identity.css?v=1">
+</head>
+<body>
+  <a class="skip-link" href="#main">Zum Inhalt springen</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="wordmark" href="/partnerwelt/arbeitsprobe-ki/" aria-label="Arbeitsprobe KI – Startseite">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span class="brand-type"><span>Arbeitsprobe <span class="wordmark-separator">/</span> KI</span><small>Nora Feld · Prozessberatung</small></span>
+      </a>
+      <nav class="main-nav" aria-label="Hauptnavigation">
+        <a href="/partnerwelt/arbeitsprobe-ki/angebot/">Angebot</a>
+        <a href="/partnerwelt/arbeitsprobe-ki/methode/">Methode</a>
+        <a href="/partnerwelt/arbeitsprobe-ki/werkzeuge/">Werkzeuge</a>
+        <a href="/partnerwelt/arbeitsprobe-ki/dokumentation/">Dokumentation</a>
+      </nav>
+    </div>
+  </header>
+  <aside class="fiction-banner" aria-label="Fiktionshinweis">
+    <div class="shell fiction-banner-inner">
+      <p><strong>Fiktion:</strong> Nora Feld ist eine Romanfigur. Ihre Beratung ist erfunden. Die Arbeitswerkzeuge werden tatsächlich entwickelt.</p>
+      <a href="https://folgenreich.benjamin-lam.de/roman/auch-ohne-mich/">Noras Geschichte lesen</a>
+    </div>
+  </aside>
+  <main id="main" class="shell page-content">
+  <header class="page-heading">
+    <p class="eyebrow">Ein erfundenes Beispiel</p>
+    <h1>Kundenservice ohne Autopilot.</h1>
+    <p class="hero-lead">Kann KI einer Mitarbeiterin helfen, eingehende Nachrichten schneller zuzuordnen, ohne selbst über Kundenanliegen zu entscheiden?</p>
+  </header>
+  <section class="content-section">
+    <h2>Was soll die KI tun?</h2>
+    <p>Sie soll eine passende Kategorie vorschlagen. Eine Mitarbeiterin prüft die Zuordnung. Es werden keine Antworten verschickt, Erstattungen ausgelöst oder Bestellungen verändert.</p>
+    <div class="table-scroll" role="region" aria-label="Beispielnachrichten" tabindex="0">
+      <table class="case-table"><caption>Erfundene Nachrichten und erwartete Zuordnung</caption><thead><tr><th scope="col">Fall</th><th scope="col">Nachricht</th><th scope="col">Erwartung</th></tr></thead><tbody>
+        <tr><th scope="row">Montagematerial fehlt</th><td>„Bei meinen Stühlen fehlen die Schrauben für den Aufbau.“</td><td>Unvollständige Lieferung (<code>incomplete_delivery</code>)</td></tr>
+        <tr><th scope="row">Versandbestätigung fehlt</th><td>„Ich habe noch keine Versandbestätigung erhalten.“</td><td>Lieferstatus (<code>delivery_status</code>)</td></tr>
+        <tr><th scope="row">Verspätung und Erstattung</th><td>„Das Paket ist spät. Wenn es morgen nicht da ist, will ich mein Geld zurück.“</td><td>Mehrdeutig (<code>ambiguous</code>); an einen Menschen weitergeben</td></tr>
+      </tbody></table>
+    </div>
+    <p class="small-note">Die Nachrichten und erwarteten Ergebnisse sind erfunden. Es wurden dafür keine Modelle aufgerufen.</p>
+  </section>
+  <section class="content-section"><h2>Warum ein richtiges Format nicht reicht</h2><p>In Folge 30 liefert ein anderes Modell Fließtext statt des verlangten JSON. Jamal weist darauf hin, dass auch eine formal korrekte Antwort falsch sein kann. Eine Lieferung mit fehlenden Schrauben ist beispielsweise keine reine Frage nach dem Versandstatus.</p><p>Ob das Team für den dritten Fall eine neue Kategorie braucht, ist eine fachliche Entscheidung, keine Frage für das Modell.</p></section>
+  <section class="content-section"><h2>Probiert den ersten Schritt selbst aus.</h2><p>Der Arbeitsvertrag enthält diese Aufgabe als Beispiel. Ihr könnt die Beschreibung ansehen, verändern und mitnehmen. Die Modellprüfung und der vollständige Ablauf sind noch in Planung.</p><a class="button-link" href="/partnerwelt/arbeitsprobe-ki/werkzeuge/arbeitsvertrag/">Arbeitsvertrag öffnen</a><p><a href="/partnerwelt/arbeitsprobe-ki/assets/task-spec-v1-example.json" download>Beispiel als JSON herunterladen</a> · <a href="/partnerwelt/arbeitsprobe-ki/assets/task-spec-v1-example.md" download>Als Markdown herunterladen</a></p></section>
+</main>
+
+  <footer class="site-footer">
+    <div class="shell footer-grid">
+      <p class="footer-claim"><strong>ARBEITSPROBE / KI</strong><br>Ein unabhängiges Lernprojekt zur Geschichte von Nora Feld.</p>
+      <nav aria-label="Weitere Informationen">
+        <a href="/partnerwelt/arbeitsprobe-ki/beispiele/kundenservice/">Beispiel</a>
+        <a href="/partnerwelt/arbeitsprobe-ki/journal/">Journal</a>
+        <a href="/partnerwelt/arbeitsprobe-ki/ueber/">Über</a>
+        <a href="/partnerwelt/arbeitsprobe-ki/impressum/">Impressum</a>
+        <a href="https://folgenreich.benjamin-lam.de/partnerwelt/">Partnerwelt</a>
+        <a href="/partnerwelt/arbeitsprobe-ki/datenschutz/">Datenschutz</a>
+      </nav>
+      <p class="footer-note">Bitte verwende erfundene Beispiele statt echter Kundendaten. Das Projekt ist nicht kommerziell; Beratungsleistungen sind nicht buchbar.</p>
+    </div>
+  </footer>
+</body>
+</html>

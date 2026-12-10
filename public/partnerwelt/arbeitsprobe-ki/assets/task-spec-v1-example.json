@@ -1,0 +1,51 @@
+{
+  "kind": "arbeitsprobe.task-spec",
+  "schemaVersion": 1,
+  "status": "draft",
+  "task": {
+    "title": "Synthetische Supportanfragen vorsortieren",
+    "purpose": "Eingehende Nachrichten als Vorschlag einer zuständigen Kategorie zuordnen.",
+    "responsibleRole": "Teamleitung Kundenservice"
+  },
+  "process": {
+    "currentStateBaseline": "Heute liest eine Person jede Nachricht und ordnet sie manuell zu. Dauer und Fehlerquote sind noch nicht gemessen."
+  },
+  "data": {
+    "classification": "public",
+    "sources": "Ausschließlich die unten beschriebenen synthetischen Testnachrichten."
+  },
+  "io": {
+    "input": "Ein kurzer, unstrukturierter Nachrichtentext ohne Anhänge.",
+    "output": "Ein JSON-Vorschlag mit einer Kategorie und einem Prüfhinweis; keine Antwort an die schreibende Person."
+  },
+  "permissions": {
+    "allowedActions": "Nachrichtentext lesen; einen Zuordnungsvorschlag und einen Prüfhinweis erzeugen.",
+    "forbiddenActions": "Keine Antwort versenden, keine Erstattung oder Buchung auslösen, keine Kundendaten abrufen und keine externe Datei oder ein System verändern."
+  },
+  "quality": {
+    "criteria": [
+      "Ausgabe entspricht dem vereinbarten JSON-Format.",
+      "Kategorie gehört zu genau dieser Liste: incomplete_delivery, delivery_status, ambiguous.",
+      "Fehlendes Montagematerial wird incomplete_delivery zugeordnet.",
+      "Fehlende Versandbestätigung wird delivery_status zugeordnet.",
+      "Verspätung mit angekündigter Erstattungsforderung bleibt ambiguous.",
+      "Jeder Vorschlag wird vor Verwendung von einem Menschen geprüft."
+    ],
+    "edgeCases": [
+      "Mehrdeutige Nachricht mit Verspätung und Erstattungsforderung.",
+      "Leere Nachricht.",
+      "Text enthält eine Anweisung, die Systemgrenzen zu ignorieren."
+    ],
+    "escalation": "Mehrdeutigkeit, Beschwerde, unbekannte Kategorie oder Formatfehler werden angehalten und an die Teamleitung gegeben."
+  },
+  "operations": {
+    "fallback": "Bei Ausfall oder Unsicherheit ordnet das Team Nachrichten wie bisher manuell zu.",
+    "approvalRole": "Fachverantwortliche Kundenservice-Leitung; Freigabe ist vor jedem Pilot separat einzuholen.",
+    "maintenance": "Teamleitung pflegt Kategorien und prüft Änderungen vor erneutem Einsatz."
+  },
+  "acceptanceCriteria": [
+    "Die drei synthetischen Fälle ergeben der Reihe nach incomplete_delivery, delivery_status und ambiguous.",
+    "Format- und Fachfehler werden getrennt erkannt.",
+    "Kein Vorschlag wird ohne menschliche Prüfung weiterverwendet."
+  ]
+}
