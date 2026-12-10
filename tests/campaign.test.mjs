@@ -208,7 +208,9 @@ test('Episode 30 preserves approved prose and includes a separate companion link
  const html=readFileSync('dist/roman/auch-ohne-mich/index.html','utf8');
  assert.match(html,/<table aria-label="Noras fiktive Honorarkalkulation">/);
  assert.match(html,/<strong>2\.850 €<\/strong>/);
- assert.ok(!html.includes('class="research-notes"'));
+ assert.match(html,/<h2 id="nora-links">Weiterführende Links<\/h2>/);
+ assert.ok(html.indexOf('id="nora-links"')>html.indexOf('Sie wollte, dass sie selbst entscheiden konnten, ob sie sie noch brauchten.'));
+ for(const route of ['','angebot/','werkzeuge/arbeitsvertrag/','beispiele/kundenservice/'])assert.ok(html.includes('href="/partnerwelt/arbeitsprobe-ki/'+route+'"'));
  assert.ok(!html.includes('class="campaign-bridge"'));
  assert.ok(!html.includes('benjamin-lam.github.io/arbeitsprobe-ki'));
  assert.ok(html.includes('href="/partnerwelt/arbeitsprobe-ki/"'));
