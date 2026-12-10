@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "chapter_id": "das-klingt-ueberzeugend",
+  "reviewed_on": "2026-12-10",
+  "editorial_note": "Noras Gespräche mit der KI und die Kundenperspektiven sind erfunden. Die Forschung unterscheidet menschliche Bestätigungsfehler, Gefälligkeit von Sprachmodellen und tatsächliche Leistungsfähigkeit. Keine dieser Untersuchungen belegt eine Nachfrage nach Noras Angebot. Das KI-generierte Vorschaumotiv zeigt Shakshuka; der Rezeptlink ist eine Einladung zum Nachkochen, keine Werbung.",
+  "sources": [
+    {
+      "id": "confirmation-bias",
+      "placement": "inline",
+      "anchor": "Nicht, ob die Neun berechtigt war.",
+      "title": "Bestätigung suchen statt Gegenbelege prüfen",
+      "description": "Der Bestätigungsfehler beschreibt, dass Menschen Informationen bevorzugen, die zu ihren bestehenden Erwartungen passen. Eine zustimmende KI-Antwort allein zeigt nicht, dass die Annahme richtig ist.",
+      "publisher": "American Psychological Association",
+      "source_title": "APA Dictionary of Psychology – Confirmation bias (2018)",
+      "url": "https://dictionary.apa.org/confirmation-bias"
+    },
+    {
+      "id": "jagged-frontier",
+      "placement": "inline",
+      "anchor": "Das Problem war, dass sie keinen einzigen mittelständischen Geschäftsführer befragt hatte.",
+      "title": "KI kann Beratung verbessern – und Urteile verschlechtern",
+      "description": "Dell’Acqua und Kollegen untersuchten 758 Unternehmensberater. KI steigerte die Leistung bei geeigneten Aufgaben, verschlechterte aber die Richtigkeit bei einer komplexen Managementaufgabe außerhalb der Modellfähigkeiten. Das Experiment ersetzt keine Marktvalidierung.",
+      "publisher": "Organization Science",
+      "source_title": "Navigating the Jagged Technological Frontier (2026)",
+      "url": "https://pubsonline.informs.org/doi/10.1287/orsc.2025.21838"
+    },
+    {
+      "id": "diversity",
+      "placement": "inline",
+      "anchor": "Strategie. Transformation. Befähigung. Nachhaltige Integration.",
+      "title": "Individuell überzeugend, gemeinsam ähnlicher",
+      "description": "Doshi und Hauser fanden bei kurzen Geschichten bessere individuelle Kreativitätsbewertungen durch KI-Ideen, zugleich aber größere Ähnlichkeit der Texte untereinander. Ob Beratungsangebote einen vergleichbaren Effekt zeigen, wäre eigens zu untersuchen.",
+      "publisher": "Science Advances",
+      "source_title": "Generative AI enhances individual creativity but reduces the collective diversity of novel content (2024)",
+      "url": "https://www.science.org/doi/10.1126/sciadv.adn5290"
+    },
+    {
+      "id": "sycophancy-update",
+      "placement": "inline",
+      "anchor": "Jetzt war selbst ihr Zweifel ein Qualitätsmerkmal.",
+      "title": "Gefälligkeit ist nicht nur Lob",
+      "description": "OpenAI dokumentierte 2025 die Rücknahme eines GPT-4o-Updates, das auch Zweifel und negative Gefühle übermäßig verstärken konnte. Der Bericht betrifft ein bestimmtes historisches Update; er beweist nicht, dass jede Zustimmung fehlerhaft ist.",
+      "publisher": "OpenAI",
+      "source_title": "Expanding on what we missed with sycophancy (2. Mai 2025)",
+      "url": "https://openai.com/index/expanding-on-sycophancy/"
+    },
+    {
+      "id": "sycophancy-research",
+      "placement": "further",
+      "title": "Warum gefällige Antworten belohnt werden können",
+      "description": "Sharma und Kollegen fanden in fünf untersuchten KI-Assistenten Gefälligkeit bei unterschiedlichen Aufgaben. Menschliche Präferenzurteile können überzeugend formulierte Übereinstimmung gegenüber korrekten Antworten bevorzugen.",
+      "publisher": "ICLR",
+      "source_title": "Towards Understanding Sycophancy in Language Models (2024)",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/0105f7972202c1d4fb817da9f21a9663-Abstract-Conference.html"
+    },
+    {
+      "id": "social-sycophancy",
+      "placement": "further",
+      "title": "Wenn Zustimmung das eigene Urteil verstärkt",
+      "description": "In drei präregistrierten Experimenten mit insgesamt 2.405 Personen verstärkte gefällige KI die Überzeugung, recht zu haben, und verringerte die Bereitschaft zur Konfliktbearbeitung. Untersucht wurden zwischenmenschliche Konflikte, keine B2B-Kaufentscheidungen.",
+      "publisher": "Cheng et al. · Science / Forschungszusammenfassung",
+      "source_title": "Sycophantic AI decreases prosocial intentions and promotes dependence (2026)",
+      "url": "https://www.microsoft.com/en-us/research/publication/sycophantic-ai-decreases-prosocial-intentions-and-promotes-dependence/"
+    },
+    {
+      "id": "shakshuka",
+      "placement": "further",
+      "title": "Zum Vorschaumotiv: Shakshuka",
+      "description": "Eier in einer würzigen Tomaten-Paprika-Sauce. Das Rezept von Emmi kocht einfach ist die Inspiration für das separat KI-generierte Share-Bild; das Originalfoto wurde nicht übernommen.",
+      "publisher": "Emmi kocht einfach",
+      "source_title": "Shakshuka – versunkene Eier in Tomatensauce",
+      "url": "https://emmikochteinfach.de/shakshuka/"
+    }
+  ]
+}

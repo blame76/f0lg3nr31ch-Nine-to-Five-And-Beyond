@@ -1187,6 +1187,47 @@
         "reviewed_on": "2026-12-07",
         "reason": "Auf ausdrücklichen Autorenwunsch zunächst ohne Referenzmaterial. Fiktive Kalkulation, Modellantworten und Geschäftsbeziehungen sind keine empirischen Belege; das Begleitprojekt ist separat in Entwicklung."
       }
+    },
+    {
+      "id": "das-klingt-ueberzeugend",
+      "title": "Das klingt überzeugend.",
+      "description": "Nora prüft ihr neues KI-Beratungsangebot. Zustimmung, kritische Rückfragen und simulierte Kundenperspektiven bringen sie ins Zweifeln.",
+      "source_ref": "0d1c764cdd18b14abe714561688e3242e6058841/episodes/texts/das-klingt-ueberzeugend.md",
+      "source_blob_sha": "0c496c50f933eaef0b3260a8c3f54bc8fc6417a7",
+      "status": "approved",
+      "position": 31,
+      "path": "content/chapters/das-klingt-ueberzeugend.md",
+      "campaign": {
+        "category": "Fiktiver Roman · Redaktionelles Vorschaumotiv",
+        "headline": "Das klingt überzeugend.",
+        "subheadline": "Shakshuka zum Feierabend.",
+        "promise": "Eine Geschichte über KI-Beratung und Zweifel.",
+        "context": "Redaktionelles Vorschaumotiv aus der Romanwelt, inspiriert von einem Shakshuka-Rezept. KI-generiertes Bild, keine Werbung und kein buchbares Angebot.",
+        "seo_title": "Das klingt überzeugend. – KI-Beratung und Bestätigungsbias",
+        "seo_description": "Folge 31 des fiktiven Agenturromans Folgenreich: Nora Feld zweifelt an KI-Bewertungen ihres Angebots. Wie belastbar ist simulierte Nachfrage?",
+        "social_title": "Das klingt überzeugend. | Folgenreich – Folge 31",
+        "social_description": "Fiktive Romanfolge über KI-Gefälligkeit, Bestätigungsbias und Noras Suche nach echtem Kundenfeedback. Shakshuka als KI-generiertes Vorschaumotiv.",
+        "image": "share/das-klingt-ueberzeugend.jpg",
+        "image_alt": "KI-generiertes Shakshuka-Motiv zur fiktiven Romanfolge 31: Eier in würziger Tomatensauce in einer Pfanne.",
+        "image_lines": [
+          "DAS KLINGT",
+          "UEBERZEUGEND."
+        ],
+        "image_detail": [
+          "FOLGENREICH",
+          "FOLGE 31"
+        ],
+        "accent": "#C45130",
+        "editorial_preview": true,
+        "photo_preview": true
+      },
+      "approved_by": "Benjamin Lam",
+      "approved_at": "2026-12-10",
+      "research": {
+        "status": "linked",
+        "path": "content/references/das-klingt-ueberzeugend.json",
+        "reviewed_on": "2026-12-10"
+      }
     }
   ]
 }

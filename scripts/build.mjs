@@ -136,6 +136,10 @@ for(const chapter of list){
   installEditorialAsset('bundles/magazin-2026-12-interview.webp.base64',magazineSlug+'assets/martin-interview.webp','3a7d4a5b6da62cc0a54ad883a45ab1a666428072987aa5a6a4b6b08bba9f198a');
  }else if(chapter.id==='nachvollziehbar'){
   installEditorialAsset('bundles/folge-18-nachvollziehbar-share.jpg.base64',chapter.campaign.image,'b62d628ea1239ac19557767be491c83801e6a29daca41caba9a7583f4709688d');
+ }else if(chapter.id==='das-klingt-ueberzeugend'){
+  const photo=readFileSync(path.join(root,'public',chapter.campaign.image));
+  if(createHash('sha256').update(photo).digest('hex')!=='194540e96d9104caec60d6a5951a138240c540cc6b99879cf3d8c9d40d9a20f9')throw Error('Shakshuka preview integrity check failed');
+  output(chapter.campaign.image,photo);
  }else output(chapter.campaign.image,renderCampaignImage(chapter));
 }
 const indexItems=list.map((c,i)=>'<li><a href="/roman/'+e(c.id)+'/">'+e(c.title)+'</a><small>Folge '+(i+1)+' · '+e(c.description)+'</small>'+(c.campaign.editorial_preview?'':'<small>'+((c.campaign.recipe_card||c.campaign.chocolate_card)?'Fiktives Rezept: ':'Fiktive Agenturkampagne: ')+e(c.campaign.headline)+' '+e(c.campaign.subheadline)+'</small>')+'</li>').join('');
