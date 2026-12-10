@@ -71,7 +71,7 @@ const partnerIndex=path.join(dist,'partnerwelt','index.html');
 const partnerHtml=readFileSync(partnerIndex,'utf8');
 const partnerNavEnd='</nav></header>';
 if(!partnerHtml.includes(partnerNavEnd))throw new Error('Missing Partnerwelt navigation for ECHT JETZT');
-writeFileSync(partnerIndex,partnerHtml.replace(partnerNavEnd,'<a href="/partnerwelt/echt-jetzt/">ECHT JETZT?!</a>'+partnerNavEnd),'utf8');
+writeFileSync(partnerIndex,partnerHtml.replace(partnerNavEnd,'<a href="/partnerwelt/echt-jetzt/">ECHT JETZT?!</a><a href="/partnerwelt/arbeitsprobe-ki/">Arbeitsprobe / KI</a>'+partnerNavEnd),'utf8');
 writeFileSync(path.join(dist,echtJetztSlug,'share-preview.png'),renderCampaignImage({position:1,campaign:{accent:'#f5ce65',echt_jetzt_card:true}}));
 const abs=p=>absoluteUrl(site,p);
 const e=escapeHtml, em=escapeMeta;
@@ -293,6 +293,7 @@ for(let i=0;i<list.length;i++){
  '<header class="chapter-heading"><p class="meta">Folge '+(i+1)+' · Roman</p><h1 id="chapter-title">'+e(c.title)+'</h1></header>'+
  '<div class="chapter-text">'+chapterHtml+'</div></article>'+
  '<nav class="pager" aria-label="Folgen-Navigation">'+prev+next+'</nav>'+research.notesHtml+
+ (c.id==='auch-ohne-mich'?'<aside class="afterword" aria-label="Begleitprojekt zur Folge"><p><strong>Arbeitsprobe / KI</strong> – Noras fiktives Beratungsangebot und reale Werkzeuge zum Ausprobieren. <a href="/partnerwelt/arbeitsprobe-ki/">Zum Begleitprojekt</a></p></aside>':'')+
  ((bridge||travelAd)?'<div class="afterword" aria-label="Hintergründe zur Folge">'+bridge+travelAd+'</div>':'');
  output('roman/'+c.id+'/index.html',page({title:campaign.seo_title,description:campaign.seo_description,ogTitle:campaign.social_title,ogDescription:campaign.social_description,ogImage:campaign.image,ogAlt:campaign.image_alt,slug:'roman/'+c.id+'/',type:'chapter',indexApprovedChapter:c.status==='approved',body,schema:chapter}));
 }

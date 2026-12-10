@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Beschreibe eine Aufgabe, vereinbare klare Grenzen und nimm deinen Entwurf als JSON oder Markdown mit.">
+  <title>Arbeitsvertrag – Arbeitsprobe KI</title>
+  <link rel="stylesheet" href="/partnerwelt/arbeitsprobe-ki/assets/site.css?v=5">
+  <link rel="stylesheet" href="/partnerwelt/arbeitsprobe-ki/assets/identity.css?v=1">
+</head>
+<body>
+  <a class="skip-link" href="#main">Zum Inhalt springen</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="wordmark" href="/partnerwelt/arbeitsprobe-ki/" aria-label="Arbeitsprobe KI – Startseite">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span class="brand-type"><span>Arbeitsprobe <span class="wordmark-separator">/</span> KI</span><small>Nora Feld · Prozessberatung</small></span>
+      </a>
+      <nav class="main-nav" aria-label="Hauptnavigation">
+        <a href="/partnerwelt/arbeitsprobe-ki/angebot/">Angebot</a>
+        <a href="/partnerwelt/arbeitsprobe-ki/methode/">Methode</a>
+        <a href="/partnerwelt/arbeitsprobe-ki/werkzeuge/">Werkzeuge</a>
+        <a href="/partnerwelt/arbeitsprobe-ki/dokumentation/">Dokumentation</a>
+      </nav>
+    </div>
+  </header>
+  <aside class="fiction-banner" aria-label="Fiktionshinweis">
+    <div class="shell fiction-banner-inner">
+      <p><strong>Fiktion:</strong> Nora Feld ist eine Romanfigur. Ihre Beratung ist erfunden. Die Arbeitswerkzeuge werden tatsächlich entwickelt.</p>
+      <a href="https://folgenreich.benjamin-lam.de/roman/auch-ohne-mich/">Noras Geschichte lesen</a>
+    </div>
+  </aside>
+  <main id="main" class="shell page-content">
+  <header class="page-heading">
+    <p class="eyebrow">Werkzeug 01 · Aufgabenspezifikation</p>
+    <h1>Arbeitsvertrag</h1>
+    <p class="hero-lead">Beschreibe, was KI bei einer Aufgabe tun darf, welches Ergebnis du erwartest und wer es prüft. Ein Arbeitsvertrag im übertragenen Sinn, kein juristischer Vertrag.</p>
+  </header>
+  <section class="callout" aria-labelledby="tool-state"><h2 id="tool-state">Dein Entwurf bleibt bei dir</h2><p>Deine Eingaben werden im Browser verarbeitet, nicht an einen Server geschickt und nicht automatisch gespeichert. Lade deinen Entwurf herunter, wenn du ihn behalten möchtest. Bitte verwende erfundene Beispiele.</p></section>
+  <p id="tool-init-fallback" class="callout" role="status">Das Formular ist noch nicht bereit. Aktiviere JavaScript und lade die Seite erneut. Das Formular ist bis dahin gesperrt; Eingaben werden nicht gesendet oder gespeichert.</p>
+
+  <section id="tool-start" class="tool-start" aria-labelledby="tool-start-title" hidden>
+    <div class="tool-start-copy">
+      <p class="eyebrow">Ein klarer Auftrag ist der Anfang</p>
+      <h2 id="tool-start-title" tabindex="-1">Von einer Aufgabe zu einer prüfbaren Vereinbarung.</h2>
+      <p>Sieh dir zuerst an, was herauskommt. Oder entwickle deine eigene Spezifikation in vier überschaubaren Schritten.</p>
+    </div>
+    <div class="tool-start-actions">
+      <button class="button-link" type="button" id="load-example">Beispiel ansehen</button>
+      <button class="button-secondary" type="button" id="start-own">Eigene Aufgabe beschreiben</button>
+      <button class="text-link tool-import-link" type="button" id="choose-import">Vorhandene JSON-Datei öffnen</button>
+      <p class="field-hint"><a href="/partnerwelt/arbeitsprobe-ki/assets/task-spec-v1-example.json" download>Beispiel als JSON</a> · <a href="/partnerwelt/arbeitsprobe-ki/assets/task-spec-v1-example.md" download>Beispiel als Markdown</a></p>
+    </div>
+    <aside class="tool-start-preview" aria-label="Das entsteht in vier Schritten">
+      <span class="start-preview-label">DEIN ERGEBNIS</span>
+      <strong>Ein Arbeitsvertrag, den ein Team prüfen kann.</strong>
+      <ol>
+        <li>Aufgabe und Verantwortung</li>
+        <li>Daten, Ein- und Ausgabe</li>
+        <li>Grenzen und Qualität</li>
+        <li>Betrieb und Abnahme</li>
+      </ol>
+      <span class="start-preview-format">JSON + Markdown · Version 1</span>
+    </aside>
+  </section>
+  <input id="import-json" type="file" accept=".json,application/json" hidden>
+
+  <form id="task-spec-form" class="tool-form" novalidate hidden>
+    <div id="task-spec-errors" class="form-message form-error" role="alert" tabindex="-1" hidden></div>
+    <div id="task-spec-warnings" class="form-message form-warning" role="status" hidden></div>
+
+    <section id="wizard-progress" class="wizard-progress" aria-label="Fortschritt" hidden>
+      <div class="wizard-progress-heading">
+        <p id="wizard-step-count" class="eyebrow">Schritt 1 von 4</p>
+        <p id="wizard-step-title" class="wizard-step-title">Aufgabe und Verantwortung</p>
+      </div>
+      <progress id="wizard-progress-bar" max="4" value="1" aria-label="Fortschritt der Spezifikation"></progress>
+      <ol class="wizard-step-list" aria-label="Schritte">
+        <li data-step-label="0" aria-current="step"><span>01</span> Aufgabe</li>
+        <li data-step-label="1"><span>02</span> Daten</li>
+        <li data-step-label="2"><span>03</span> Qualität</li>
+        <li data-step-label="3"><span>04</span> Übergabe</li>
+      </ol>
+    </section>
+
+    <fieldset data-wizard-step="0" hidden>
+      <legend>Aufgabe und Verantwortung</legend>
+      <p class="step-intro">Beschreibe, was heute passiert und wer die fachliche Verantwortung trägt. Wenn du den heutigen Aufwand noch nicht kennst, schreib das ruhig dazu.</p>
+      <label for="title">Aufgabe <span aria-hidden="true">*</span></label>
+      <input id="title" name="title" maxlength="10000" autocomplete="off" placeholder="z. B. Supportanfragen vorsortieren" required>
+      <label for="purpose">Ziel und gewünschter Nutzen <span aria-hidden="true">*</span></label>
+      <textarea id="purpose" name="purpose" rows="3" maxlength="10000" placeholder="Welcher konkrete Arbeitsschritt soll unterstützt werden?" required></textarea>
+      <label for="responsibleRole">Fachverantwortliche Rolle <span aria-hidden="true">*</span></label>
+      <input id="responsibleRole" name="responsibleRole" maxlength="10000" placeholder="z. B. Teamleitung Kundenservice" required>
+      <label for="currentStateBaseline">Heutiger Ablauf und Aufwand <span aria-hidden="true">*</span></label>
+      <textarea id="currentStateBaseline" name="currentStateBaseline" rows="4" maxlength="10000" placeholder="Wie wird die Aufgabe heute erledigt? Was ist bereits gemessen – und was noch nicht?" required></textarea>
+    </fieldset>
+
+    <fieldset data-wizard-step="1" hidden>
+      <legend>Daten und Ein-/Ausgabe</legend>
+      <p class="step-intro">Lege offen, welche Daten verwendet werden dürfen und was das Werkzeug liefern soll. Verwende bitte nur erfundene oder öffentliche Angaben.</p>
+      <label for="classification">Welche Art von Daten? <span aria-hidden="true">*</span></label>
+      <select id="classification" name="classification" required>
+        <option value="">Bitte ausdrücklich auswählen</option>
+        <option value="public">Öffentlich</option>
+        <option value="internal">Intern</option>
+        <option value="confidential">Vertraulich</option>
+        <option value="special-category">Besondere Kategorie / besonders schützenswert</option>
+      </select>
+      <p class="field-hint">Beschreibe die Art der Daten, ohne echte vertrauliche Informationen einzugeben.</p>
+      <label for="sources">Quellen, Herkunft und Nutzungsgrenzen <span aria-hidden="true">*</span></label>
+      <textarea id="sources" name="sources" rows="3" maxlength="10000" placeholder="Woher stammen die erlaubten Quellen? Was darf nicht verwendet werden?" required></textarea>
+      <label for="input">Eingabe: Was liegt vor? <span aria-hidden="true">*</span></label>
+      <textarea id="input" name="input" rows="3" maxlength="10000" placeholder="Welche Information erhält der Prozess – in welchem Format?" required></textarea>
+      <label for="output">Ergebnis: Was soll herauskommen? <span aria-hidden="true">*</span></label>
+      <textarea id="output" name="output" rows="3" maxlength="10000" placeholder="Was soll als Vorschlag oder Ergebnis zurückkommen?" required></textarea>
+    </fieldset>
+
+    <fieldset data-wizard-step="2" hidden>
+      <legend>Erlaubte Schritte und Qualität</legend>
+      <p class="step-intro">Gute Grenzen sind konkret. Trenne ausdrücklich erlaubte Schritte von verbotenen Handlungen und beschreibe, wann ein Mensch übernehmen muss.</p>
+      <label for="allowedActions">Ausdrücklich erlaubte Handlungen <span aria-hidden="true">*</span></label>
+      <textarea id="allowedActions" name="allowedActions" rows="3" maxlength="10000" placeholder="Was darf das System in diesem Versuch tatsächlich tun?" required></textarea>
+      <label for="forbiddenActions">Ausdrücklich verbotene Handlungen <span aria-hidden="true">*</span></label>
+      <textarea id="forbiddenActions" name="forbiddenActions" rows="3" maxlength="10000" placeholder="Was ist ausgeschlossen – auch bei Fehlern oder Unsicherheit?" required></textarea>
+      <label for="criteria">Prüfbare Qualitätskriterien <span aria-hidden="true">*</span></label>
+      <textarea id="criteria" name="criteria" rows="4" maxlength="200000" aria-describedby="criteria-hint" placeholder="z. B. Ausgabe entspricht dem JSON-Schema; unbekannte Kategorie wird angehalten" required></textarea>
+      <p id="criteria-hint" class="field-hint">Ein Eintrag pro Zeile. Zeilenumbrüche innerhalb eines Eintrags als <code>\n</code>, Wagenrückläufe als <code>\r</code> und Backslashes als <code>\\</code> schreiben. Höchstens 50 Einträge. Begriffe wie „gut“ können einen Hinweis auslösen. Ob ein Kriterium wirklich passt, entscheidest du.</p>
+      <label for="edgeCases">Grenz- und Fehlerfälle <span aria-hidden="true">*</span></label>
+      <textarea id="edgeCases" name="edgeCases" rows="4" maxlength="200000" placeholder="Welche unklaren, leeren oder widersprüchlichen Fälle sind wichtig?" required></textarea>
+      <label for="escalation">Wann muss ein Mensch übernehmen? <span aria-hidden="true">*</span></label>
+      <textarea id="escalation" name="escalation" rows="3" maxlength="10000" placeholder="Bei welchem Ereignis wird gestoppt – und an welche Rolle übergeben?" required></textarea>
+    </fieldset>
+
+    <fieldset data-wizard-step="3" hidden>
+      <legend>Betrieb, Freigabe und Abnahme</legend>
+      <p class="step-intro">Halte fest, wie ihr bei einem Ausfall weiterarbeitet, wer die Regeln aktuell hält und woran ihr erkennt, ob die Arbeitsprobe gelungen ist.</p>
+      <label for="fallback">Wie geht es ohne KI weiter? <span aria-hidden="true">*</span></label>
+      <textarea id="fallback" name="fallback" rows="3" maxlength="10000" placeholder="Wie wird ohne das Werkzeug sicher weitergearbeitet?" required></textarea>
+      <label for="approvalRole">Wer muss vor einem Einsatz freigeben? <span aria-hidden="true">*</span></label>
+      <input id="approvalRole" name="approvalRole" maxlength="10000" placeholder="Welche verantwortliche Rolle muss zustimmen?" required>
+      <label for="maintenance">Wer hält die Vereinbarung aktuell? <span aria-hidden="true">*</span></label>
+      <textarea id="maintenance" name="maintenance" rows="3" maxlength="10000" placeholder="Wer hält Regeln, Kategorien und Tests aktuell?" required></textarea>
+      <label for="acceptanceCriteria">Abnahmekriterien <span aria-hidden="true">*</span></label>
+      <textarea id="acceptanceCriteria" name="acceptanceCriteria" rows="4" maxlength="200000" aria-describedby="acceptance-hint" placeholder="Welche überprüfbaren Ergebnisse muss der Versuch liefern, damit das Team ihn abnimmt?" required></textarea>
+      <p id="acceptance-hint" class="field-hint">Ein Eintrag pro Zeile; interne Zeilenumbrüche, Wagenrückläufe und Backslashes werden mit <code>\n</code>, <code>\r</code> und <code>\\</code> verlustfrei dargestellt. Bis zu 50 Einträge.</p>
+    </fieldset>
+
+    <div class="form-actions">
+      <button class="button-secondary" type="button" id="wizard-back" hidden>Zurück</button>
+      <button class="button-link" type="button" id="wizard-next">Weiter</button>
+      <button class="button-link" type="submit" id="create-preview" hidden>Vorschau erstellen</button>
+      <button class="button-secondary" type="button" id="choose-import-active">JSON importieren</button>
+      <button class="button-secondary" type="reset" id="reset-form">Formular zurücksetzen</button>
+    </div>
+  </form>
+
+  <section id="preview-panel" class="content-section preview-panel" aria-labelledby="export-title" hidden>
+    <p class="eyebrow">Dein Ergebnis · Status: Entwurf</p>
+    <h2 id="export-title" tabindex="-1">Eine Aufgabe, klar übergeben.</h2>
+    <p>Lies deinen Entwurf noch einmal durch. Du kannst ihn als JSON zum späteren Bearbeiten oder als Markdown zum Lesen und Teilen herunterladen. Über den tatsächlichen Einsatz entscheidet dein Team.</p>
+    <p>Die <a href="/partnerwelt/arbeitsprobe-ki/dokumentation/">Dokumentation</a> erklärt das Dateiformat und die Größenbegrenzungen. Es wird nichts abgeschnitten.</p>
+    <div id="preview-warnings" class="form-message form-warning" role="status" hidden></div>
+    <div class="form-actions">
+      <button class="button-secondary" type="button" id="download-json" hidden>JSON herunterladen</button>
+      <button class="button-secondary" type="button" id="download-markdown" hidden>Markdown herunterladen</button>
+      <button class="text-link" type="button" id="edit-specification">Spezifikation weiterbearbeiten</button>
+    </div>
+    <pre id="task-spec-preview" class="document-preview" aria-live="polite" hidden></pre>
+  </section>
+
+  <section class="content-section"><h2>Grenzen</h2><ul class="check-list"><li>Das Werkzeug bewertet weder die fachliche Eignung noch die Rechtmäßigkeit einer Aufgabe.</li><li>Die Hinweise zu unklaren Kriterien helfen beim Nachdenken. Ob eine Aufgabe sinnvoll beschrieben ist, entscheidet dein Team.</li><li>Der Arbeitsvertrag ist eine Gesprächsgrundlage. Er erlaubt noch keinen Einsatz im laufenden Betrieb.</li><li>Die Anwendung speichert nichts automatisch; Downloads erfolgen nur nach Auswahl.</li></ul></section>
+  <a class="text-link" href="/partnerwelt/arbeitsprobe-ki/werkzeuge/">Zur Werkzeugübersicht</a>
+</main>
+<script type="module" src="/partnerwelt/arbeitsprobe-ki/assets/arbeitsvertrag.mjs"></script>
+
+  <footer class="site-footer">
+    <div class="shell footer-grid">
+      <p class="footer-claim"><strong>ARBEITSPROBE / KI</strong><br>Ein unabhängiges Lernprojekt zur Geschichte von Nora Feld.</p>
+      <nav aria-label="Weitere Informationen">
+        <a href="/partnerwelt/arbeitsprobe-ki/beispiele/kundenservice/">Beispiel</a>
+        <a href="/partnerwelt/arbeitsprobe-ki/journal/">Journal</a>
+        <a href="/partnerwelt/arbeitsprobe-ki/ueber/">Über</a>
+        <a href="/partnerwelt/arbeitsprobe-ki/impressum/">Impressum</a>
+        <a href="https://folgenreich.benjamin-lam.de/partnerwelt/">Partnerwelt</a>
+        <a href="/partnerwelt/arbeitsprobe-ki/datenschutz/">Datenschutz</a>
+      </nav>
+      <p class="footer-note">Bitte verwende erfundene Beispiele statt echter Kundendaten. Das Projekt ist nicht kommerziell; Beratungsleistungen sind nicht buchbar.</p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -373,11 +373,156 @@
       "type": "CreativeWork",
       "feed": false,
       "index": false
+    },
+    {
+      "slug": "partnerwelt/arbeitsprobe-ki/",
+      "title": "Arbeitsprobe KI – KI, die auch ohne mich funktioniert",
+      "section": "Partnerwelt · Arbeitsprobe KI",
+      "description": "Nora Felds fiktive Beratung und reale Werkzeuge, um KI-Arbeit zu beschreiben, zu prüfen und selbst weiterzuführen.",
+      "type": "WebPage",
+      "feed": false,
+      "index": false
+    },
+    {
+      "slug": "partnerwelt/arbeitsprobe-ki/angebot/",
+      "title": "Das fiktive Angebot – Arbeitsprobe KI",
+      "section": "Partnerwelt · Arbeitsprobe KI",
+      "description": "Eine konkrete Aufgabe, drei Beratungstage und eine nachvollziehbare Übergabe – das erfundene Angebot von Nora Feld.",
+      "type": "WebPage",
+      "feed": false,
+      "index": false
+    },
+    {
+      "slug": "partnerwelt/arbeitsprobe-ki/methode/",
+      "title": "Methode – Arbeitsprobe KI",
+      "section": "Partnerwelt · Arbeitsprobe KI",
+      "description": "Vom heutigen Arbeitsablauf über die Arbeitsprobe bis zur gemeinsamen Entscheidung.",
+      "type": "WebPage",
+      "feed": false,
+      "index": false
+    },
+    {
+      "slug": "partnerwelt/arbeitsprobe-ki/werkzeuge/",
+      "title": "Werkzeuge – Arbeitsprobe KI",
+      "section": "Partnerwelt · Arbeitsprobe KI",
+      "description": "Arbeitsvertrag ausprobieren und fünf weitere geplante Werkzeuge kennenlernen.",
+      "type": "WebPage",
+      "feed": false,
+      "index": false
+    },
+    {
+      "slug": "partnerwelt/arbeitsprobe-ki/werkzeuge/arbeitsvertrag/",
+      "title": "Arbeitsvertrag – Arbeitsprobe KI",
+      "section": "Partnerwelt · Arbeitsprobe KI",
+      "description": "Beschreibe eine Aufgabe, vereinbare klare Grenzen und nimm deinen Entwurf als JSON oder Markdown mit.",
+      "type": "WebPage",
+      "feed": false,
+      "index": false
+    },
+    {
+      "slug": "partnerwelt/arbeitsprobe-ki/werkzeuge/wechselprobe/",
+      "title": "Wechselprobe – Arbeitsprobe KI",
+      "section": "Partnerwelt · Arbeitsprobe KI",
+      "description": "Ein geplantes Werkzeug für Abhängigkeiten, Alternativen und nachvollziehbare Anbieterwechsel.",
+      "type": "WebPage",
+      "feed": false,
+      "index": false
+    },
+    {
+      "slug": "partnerwelt/arbeitsprobe-ki/werkzeuge/modellpruefung/",
+      "title": "Modellprüfung – Arbeitsprobe KI",
+      "section": "Partnerwelt · Arbeitsprobe KI",
+      "description": "Ein geplantes Werkzeug, um Antworten anhand derselben Aufgaben und Beispiele zu vergleichen.",
+      "type": "WebPage",
+      "feed": false,
+      "index": false
+    },
+    {
+      "slug": "partnerwelt/arbeitsprobe-ki/werkzeuge/context-builder/",
+      "title": "Context Builder – Arbeitsprobe KI",
+      "section": "Partnerwelt · Arbeitsprobe KI",
+      "description": "Ein geplantes Werkzeug für nachvollziehbare Quellen, aktuelle Regeln und widersprüchliche Informationen.",
+      "type": "WebPage",
+      "feed": false,
+      "index": false
+    },
+    {
+      "slug": "partnerwelt/arbeitsprobe-ki/werkzeuge/wirtschaftlichkeit/",
+      "title": "Wirtschaftlichkeitsrechner – Arbeitsprobe KI",
+      "section": "Partnerwelt · Arbeitsprobe KI",
+      "description": "Ein geplanter Rechner für Aufwand, menschliche Prüfung, Kosten und mögliche Entlastung.",
+      "type": "WebPage",
+      "feed": false,
+      "index": false
+    },
+    {
+      "slug": "partnerwelt/arbeitsprobe-ki/werkzeuge/workflow-runner/",
+      "title": "Workflow Runner – Arbeitsprobe KI",
+      "section": "Partnerwelt · Arbeitsprobe KI",
+      "description": "Ein geplanter Simulator für begrenzte Arbeitsabläufe und menschliche Entscheidungen.",
+      "type": "WebPage",
+      "feed": false,
+      "index": false
+    },
+    {
+      "slug": "partnerwelt/arbeitsprobe-ki/beispiele/kundenservice/",
+      "title": "Kundenservice-Beispiel – Arbeitsprobe KI",
+      "section": "Partnerwelt · Arbeitsprobe KI",
+      "description": "Ein erfundenes Kundenservice-Beispiel zur Zuordnung von Nachrichten ohne automatische Antworten.",
+      "type": "WebPage",
+      "feed": false,
+      "index": false
+    },
+    {
+      "slug": "partnerwelt/arbeitsprobe-ki/dokumentation/",
+      "title": "Dokumentation – Arbeitsprobe KI",
+      "section": "Partnerwelt · Arbeitsprobe KI",
+      "description": "Dateiformate, technische Hinweise und lokale Entwicklung der Arbeitswerkzeuge.",
+      "type": "WebPage",
+      "feed": false,
+      "index": false
+    },
+    {
+      "slug": "partnerwelt/arbeitsprobe-ki/journal/",
+      "title": "Projektjournal – Arbeitsprobe KI",
+      "section": "Partnerwelt · Arbeitsprobe KI",
+      "description": "Was bei der Entwicklung der Arbeitswerkzeuge funktioniert und was noch untersucht wird.",
+      "type": "WebPage",
+      "feed": false,
+      "index": false
+    },
+    {
+      "slug": "partnerwelt/arbeitsprobe-ki/ueber/",
+      "title": "Über das Projekt – Arbeitsprobe KI",
+      "section": "Partnerwelt · Arbeitsprobe KI",
+      "description": "Die Geschichte von Nora Feld und das reale Lernprojekt hinter ihrem fiktiven Angebot.",
+      "type": "WebPage",
+      "feed": false,
+      "index": false
+    },
+    {
+      "slug": "partnerwelt/arbeitsprobe-ki/impressum/",
+      "title": "Betreiberangaben – Arbeitsprobe KI",
+      "section": "Partnerwelt · Arbeitsprobe KI",
+      "description": "Betreiberangaben zum Folgenreich-Begleitprojekt.",
+      "type": "WebPage",
+      "feed": false,
+      "index": false
+    },
+    {
+      "slug": "partnerwelt/arbeitsprobe-ki/datenschutz/",
+      "title": "Datenschutz – Arbeitsprobe KI",
+      "section": "Partnerwelt · Arbeitsprobe KI",
+      "description": "Lokale Datenverarbeitung und Datenschutzhinweise zum Reader.",
+      "type": "WebPage",
+      "feed": false,
+      "index": false
     }
   ],
   "excluded_html": [
     "404.html",
-    "google49307dac65ef4a00.html"
+    "google49307dac65ef4a00.html",
+    "partnerwelt/arbeitsprobe-ki/404.html"
   ],
-  "policy": "Partnerwelt-Rechtsseiten bleiben erreichbar, aber ohne Indexierung. Kein automatisches Trainings-Opt-in/-Opt-out."
+  "policy": "Partnerwelt-Rechtsseiten bleiben erreichbar, aber ohne Indexierung. Kein automatisches Trainings-Opt-in/-Opt-out. Arbeitsprobe / KI: öffentliche Testfassung, alle Seiten ohne Indexierung; keine Feed-Aufnahme."
 }

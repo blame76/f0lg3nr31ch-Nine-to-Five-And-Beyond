@@ -199,7 +199,7 @@ test('Episode 13 is author-approved and has one self-generated fictional Bingo i
 });
 
 
-test('Episode 30 contains only approved prose, fee table and editorial preview',()=>{
+test('Episode 30 preserves approved prose and includes a separate companion link',()=>{
  const c=chapters.find(c=>c.id==='auch-ohne-mich');
  assert.ok(c&&c.status==='approved'&&c.position===30);
  assert.equal(c.research.status,'none');
@@ -211,5 +211,26 @@ test('Episode 30 contains only approved prose, fee table and editorial preview',
  assert.ok(!html.includes('class="research-notes"'));
  assert.ok(!html.includes('class="campaign-bridge"'));
  assert.ok(!html.includes('benjamin-lam.github.io/arbeitsprobe-ki'));
+ assert.ok(html.includes('href="/partnerwelt/arbeitsprobe-ki/"'));
+ assert.ok(readFileSync('dist/partnerwelt/index.html','utf8').includes('href="/partnerwelt/arbeitsprobe-ki/"'));
+ const base='partnerwelt/arbeitsprobe-ki/';
+ const registry=JSON.parse(readFileSync('config/publications.json','utf8'));
+ const rows=registry.site_pages.filter(p=>p.slug.startsWith(base));
+ assert.equal(rows.length,16);
+ for(const p of rows){
+   assert.equal(p.index,false);assert.equal(p.feed,false);
+   const html=readFileSync('dist/'+p.slug+'index.html','utf8');
+   assert.match(html,/name="robots" content="noindex,follow"/);
+   assert.match(html,/Nora Feld ist eine Romanfigur/);
+   assert.match(html,/assets\/identity\.css/);
+   assert.ok(!html.includes('{{BASE_PATH}}'));
+   assert.ok(!readFileSync('dist/sitemap.xml','utf8').includes(p.slug));
+ }
+ const app=readFileSync('dist/'+base+'werkzeuge/arbeitsvertrag/index.html','utf8');
+ assert.match(app,/id="task-spec-form"[^>]*hidden/);
+ assert.ok(app.includes('/'+base+'assets/arbeitsvertrag.mjs'));
+ assert.match(readFileSync('dist/'+base+'404.html','utf8'),/noindex/);
+ for(const asset of ['site.css','identity.css','arbeitsvertrag.mjs','task-spec-v1-example.json','task-spec-v1-example.md'])assert.ok(readFileSync('dist/'+base+'assets/'+asset).length>0);
+ for(const f of ['llms.txt','feed.xml','partnerwelt/sitemap.xml'])assert.ok(!readFileSync('dist/'+f,'utf8').includes(base));
  assert.ok(html.includes('Sie wollte, dass sie selbst entscheiden konnten, ob sie sie noch brauchten.'));
 });

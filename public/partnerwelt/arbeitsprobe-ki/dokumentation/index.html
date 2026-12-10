@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Dateiformate, technische Hinweise und lokale Entwicklung der Arbeitswerkzeuge.">
+  <title>Dokumentation – Arbeitsprobe KI</title>
+  <link rel="stylesheet" href="/partnerwelt/arbeitsprobe-ki/assets/site.css?v=5">
+  <link rel="stylesheet" href="/partnerwelt/arbeitsprobe-ki/assets/identity.css?v=1">
+</head>
+<body>
+  <a class="skip-link" href="#main">Zum Inhalt springen</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="wordmark" href="/partnerwelt/arbeitsprobe-ki/" aria-label="Arbeitsprobe KI – Startseite">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span class="brand-type"><span>Arbeitsprobe <span class="wordmark-separator">/</span> KI</span><small>Nora Feld · Prozessberatung</small></span>
+      </a>
+      <nav class="main-nav" aria-label="Hauptnavigation">
+        <a href="/partnerwelt/arbeitsprobe-ki/angebot/">Angebot</a>
+        <a href="/partnerwelt/arbeitsprobe-ki/methode/">Methode</a>
+        <a href="/partnerwelt/arbeitsprobe-ki/werkzeuge/">Werkzeuge</a>
+        <a href="/partnerwelt/arbeitsprobe-ki/dokumentation/">Dokumentation</a>
+      </nav>
+    </div>
+  </header>
+  <aside class="fiction-banner" aria-label="Fiktionshinweis">
+    <div class="shell fiction-banner-inner">
+      <p><strong>Fiktion:</strong> Nora Feld ist eine Romanfigur. Ihre Beratung ist erfunden. Die Arbeitswerkzeuge werden tatsächlich entwickelt.</p>
+      <a href="https://folgenreich.benjamin-lam.de/roman/auch-ohne-mich/">Noras Geschichte lesen</a>
+    </div>
+  </aside>
+  <main id="main" class="shell page-content">
+  <header class="page-heading">
+    <p class="eyebrow">Dokumentation</p>
+    <h1>So funktioniert das Projekt.</h1>
+    <p class="hero-lead">Hier findest du technische Informationen zum Nachvollziehen und späteren Weiterentwickeln der Werkzeuge.</p>
+  </header>
+  <section class="content-section"><h2>Arbeitsvertrag</h2><p>Das Werkzeug verarbeitet deine Eingaben im Browser und speichert sie nicht automatisch. Du kannst einen Entwurf als JSON exportieren, erneut öffnen und bearbeiten. Markdown ist die menschenlesbare Fassung.</p><p>Das JSON-Format heißt <code>arbeitsprobe.task-spec</code>, Version 1. Es unterstützt bis zu 5.000 Unicode-Zeichen je Textwert, 50 Einträge pro Liste, 50.000 Unicode-Zeichen insgesamt und eine formatierte JSON-Datei von höchstens 256 KiB. Das Werkzeug schneidet keine Texte ab.</p><p><a href="/partnerwelt/arbeitsprobe-ki/assets/task-spec-v1-example.json" download>Beispiel im JSON-Format</a> · <a href="/partnerwelt/arbeitsprobe-ki/assets/task-spec-v1-example.md" download>Markdown-Fassung</a></p></section>
+  <section class="content-section"><h2>Technik</h2><p>Die Website besteht aus statischem HTML, CSS und JavaScript und wird zusammen mit dem Folgenreich-Reader ausgeliefert. Die Arbeitswerkzeuge benötigen keinen eigenen Anwendungsserver. Der Browser-Code dieser Fassung ist einsehbar; das separate Entwicklungsrepository ist noch nicht öffentlich. Informationen zur Nachnutzung findest du unter <a href="https://folgenreich.benjamin-lam.de/lizenz/">Lizenz und Urheberschaft</a>.</p></section>
+  <section class="content-section"><h2>Grenzen</h2><p>Der Arbeitsvertrag befindet sich in der Testphase. Die Browser- und Barrierefreiheitsprüfung ist noch nicht abgeschlossen. Die Beispiele enthalten keine realen Kundendaten. Andere Werkzeuge und optionale Modelltests sind in Planung.</p></section>
+
+</main>
+
+  <footer class="site-footer">
+    <div class="shell footer-grid">
+      <p class="footer-claim"><strong>ARBEITSPROBE / KI</strong><br>Ein unabhängiges Lernprojekt zur Geschichte von Nora Feld.</p>
+      <nav aria-label="Weitere Informationen">
+        <a href="/partnerwelt/arbeitsprobe-ki/beispiele/kundenservice/">Beispiel</a>
+        <a href="/partnerwelt/arbeitsprobe-ki/journal/">Journal</a>
+        <a href="/partnerwelt/arbeitsprobe-ki/ueber/">Über</a>
+        <a href="/partnerwelt/arbeitsprobe-ki/impressum/">Impressum</a>
+        <a href="https://folgenreich.benjamin-lam.de/partnerwelt/">Partnerwelt</a>
+        <a href="/partnerwelt/arbeitsprobe-ki/datenschutz/">Datenschutz</a>
+      </nav>
+      <p class="footer-note">Bitte verwende erfundene Beispiele statt echter Kundendaten. Das Projekt ist nicht kommerziell; Beratungsleistungen sind nicht buchbar.</p>
+    </div>
+  </footer>
+</body>
+</html>
