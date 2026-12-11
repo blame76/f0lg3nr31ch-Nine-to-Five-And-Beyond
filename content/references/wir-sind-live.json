@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "chapter_id": "wir-sind-live",
+  "reviewed_on": "2026-12-11",
+  "editorial_note": "Die Sonderfolge spielt im November 2000. Die Personen, Klingelkeller und die konkrete Launch-Nacht sind fiktiv, inspiriert von persönlichen Erinnerungen des Autors. Die Quellen dokumentieren den damaligen Markt, nicht die tatsächliche Handlung.",
+  "sources": [
+    {
+      "id": "doering",
+      "placement": "inline",
+      "anchor": "Das Internet war der Katalog. Das Telefon war die Kasse.",
+      "title": "Klingeltöne und Logos als Ausdruck persönlicher Identität",
+      "description": "Die Untersuchung von Nicola Döring beschreibt die damaligen Angebote, Service-Rufnummern und die Individualisierung von Mobiltelefonen. Handystoff.de wird unter den untersuchten Angeboten aufgeführt.",
+      "publisher": "Medien & Kommunikationswissenschaft",
+      "source_title": "Nicola Döring: Klingeltöne und Logos auf dem Handy (2002)",
+      "url": "https://de.readkong.com/page/klingeltone-und-logos-auf-dem-handy-wie-neue-medien-der-4508683"
+    },
+    {
+      "id": "golem",
+      "placement": "further",
+      "title": "Handylogos und Klingeltöne auf CD-ROM",
+      "description": "Zeitgenössischer Bericht über eine Sammlung von Tonfolgen und Handylogos, erschienen Anfang 2000.",
+      "publisher": "Golem",
+      "source_title": "CD-ROM mit Handy-Logos und Klingeltönen erschienen (26.01.2000)",
+      "url": "https://www.golem.de/0001/5965.html"
+    },
+    {
+      "id": "nokia",
+      "placement": "further",
+      "title": "Das Nokia 3310 wird vorgestellt",
+      "description": "Die Originalmeldung kündigt das Gerät für das vierte Quartal 2000 an.",
+      "publisher": "Nokia",
+      "source_title": "Nokia introduces mobile chat with the Nokia 3310 (01.09.2000)",
+      "url": "https://www.globenewswire.com/js/news-release/2000/09/01/1845525/0/en/Nokia-introduces-mobile-chat-with-the-Nokia-3310.html"
+    }
+  ]
+}
