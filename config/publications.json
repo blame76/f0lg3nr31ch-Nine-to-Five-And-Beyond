@@ -517,6 +517,15 @@
       "type": "WebPage",
       "feed": false,
       "index": false
+    },
+    {
+      "slug": "partnerwelt/klingelkeller/",
+      "title": "Klingelkeller – Dein Handy. Dein Sound. Dein Logo.",
+      "section": "Partnerwelt · Internet 2000",
+      "description": "Fiktive Retro-Website mit eigenen Pixelmotiven, monophonen Klingeltönen und einer kostenlosen lokalen Bestellsimulation.",
+      "type": "CreativeWork",
+      "feed": false,
+      "index": false
     }
   ],
   "excluded_html": [

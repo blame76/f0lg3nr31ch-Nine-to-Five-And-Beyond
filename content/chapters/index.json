@@ -1228,6 +1228,44 @@
         "path": "content/references/das-klingt-ueberzeugend.json",
         "reviewed_on": "2026-12-10"
       }
+    },
+    {
+      "id": "wir-sind-live",
+      "title": "Wir sind live.",
+      "description": "Sonderfolge: Bremen, November 2000. Fünf Pizzen, Napster, Handylogos und ein FTP-Upload mitten in der Nacht. Am Ende wartet schon die nächste Website.",
+      "source_ref": "8e0149e3c8123e24b465754bb33e88480ec15e46/episodes/texts/wir-sind-live.md",
+      "source_blob_sha": "ef5cafe8932024c2c9ccff363072e4b9090b5775",
+      "status": "approved",
+      "position": 32,
+      "path": "content/chapters/wir-sind-live.md",
+      "campaign": {
+        "category": "Fiktive Handylogo-Werbung · November 2000",
+        "headline": "Klingelkeller",
+        "subheadline": "Dein Handy. Dein Sound. Dein Logo.",
+        "promise": "Jetzt auch für Nokia 3310.",
+        "context": "Fiktives historisches Webprojekt aus Folgenreich. Keine reale Mehrwertnummer, kein Verkauf und keine SMS-Zustellung.",
+        "seo_title": "Wir sind live. – Sonderfolge über das Internet im Jahr 2000",
+        "seo_description": "Folge 32 des fiktiven Agenturromans Folgenreich: Eine Nacht im Souterrain, Pizza, Napster, Handylogos und der FTP-Launch im November 2000.",
+        "social_title": "Klingelkeller – Dein Handy. Dein Sound. Dein Logo.",
+        "social_description": "Fiktive Handylogo-Kampagne aus dem Jahr 2000. Folgenreich, Sonderfolge 32.",
+        "image": "share/wir-sind-live.png",
+        "image_alt": "Fiktive Klingelkeller-Werbung im Stil des Jahres 2000.",
+        "image_lines": [
+          "KLINGELKELLER"
+        ],
+        "image_detail": [
+          "DEIN HANDY. DEIN SOUND.",
+          "DEIN LOGO."
+        ],
+        "accent": "#B4C78D"
+      },
+      "approved_by": "Benjamin Lam",
+      "approved_at": "2026-12-11",
+      "research": {
+        "status": "linked",
+        "path": "content/references/wir-sind-live.json",
+        "reviewed_on": "2026-12-11"
+      }
     }
   ]
 }
