@@ -1266,6 +1266,47 @@
         "path": "content/references/wir-sind-live.json",
         "reviewed_on": "2026-12-11"
       }
+    },
+    {
+      "id": "das-haus-hinterm-deich",
+      "title": "Das Haus hinterm Deich",
+      "description": "Mara fährt für zwei Nächte an die Nordsee. Das sorgfältig recherchierte Ferienhaus existiert – nur vermietet wird es nicht.",
+      "source_ref": "c3b659f03984f9d6e75a2550245ad586d8f5fd51/episodes/texts/das-haus-hinterm-deich.md",
+      "source_blob_sha": "32ac16a6382d649a7479ba3af9509fec00493ebb",
+      "status": "approved",
+      "position": 33,
+      "path": "content/chapters/das-haus-hinterm-deich.md",
+      "campaign": {
+        "category": "Fiktive Gastro-Satire",
+        "headline": "Vorgekaut. Ausgespuckt.",
+        "subheadline": "Digitaler Einheitsbrei aus der Großküche der künstlichen Intelligenz.",
+        "promise": "Serviert als fundierte Empfehlung.",
+        "context": "Satirische Share Preview einer fiktiven Romanfolge. Kein reales Gastronomieangebot.",
+        "seo_title": "Das Haus hinterm Deich – Ferienhausbetrug und KI-Empfehlungen",
+        "seo_description": "Folge 33 des fiktiven Agenturromans Folgenreich: Maras Wochenende an der Nordsee, ein vorgetäuschtes Ferienhaus und die Grenzen KI-gestützter Recherche.",
+        "social_title": "Vorgekaut. Ausgespuckt.",
+        "social_description": "Mara wollte ein Wochenende an der Nordsee verbringen. Die KI hatte das Ferienhaus empfohlen. Die Frau, die darin wohnte, wusste von nichts. Fiktive Romanfolge 33.",
+        "image": "share/das-haus-hinterm-deich.png",
+        "image_alt": "Fiktive Gastro-Satire: Vorgekaut. Ausgespuckt. Digitaler Einheitsbrei aus der Großküche der KI. Serviert als fundierte Empfehlung.",
+        "image_lines": [
+          "VORGEKAUT.",
+          "AUSGESPUCKT."
+        ],
+        "image_detail": [
+          "DIGITALER EINHEITSBREI AUS DER",
+          "GROSSKUECHE DER KI.",
+          "SERVIERT ALS FUNDIERTE EMPFEHLUNG."
+        ],
+        "accent": "#D6C9A6",
+        "editorial_preview": true
+      },
+      "approved_by": "Benjamin Lam",
+      "approved_at": "2026-12-12",
+      "research": {
+        "status": "linked",
+        "path": "content/references/das-haus-hinterm-deich.json",
+        "reviewed_on": "2026-12-12"
+      }
     }
   ]
 }
