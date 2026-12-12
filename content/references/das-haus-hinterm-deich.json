@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "chapter_id": "das-haus-hinterm-deich",
+  "reviewed_on": "2026-12-12",
+  "editorial_note": "Die Romanhandlung ist fiktiv. Die Quellen dokumentieren reale Betrugsmaschen und unterschiedliche Angriffsflächen von KI-Systemen. Falsche oder voneinander abhängige Webquellen können eine Recherche verzerren, ohne dass ein Modell gehackt wurde. Gezielte Kontamination von Suchquellen, RAG-Datenbanken, Prompt Injection und Memory Poisoning sind voneinander zu unterscheiden. Ob Maras Erlebnis auf einem gezielten Angriff gegen ein LLM beruht, bleibt offen.",
+  "sources": [
+    {
+      "id": "ferienhausbetrug",
+      "placement": "inline",
+      "anchor": "Die Frau schaute noch einmal auf Maras Telefon.",
+      "title": "Gefälschte Ferienunterkünfte",
+      "description": "Das EVZ dokumentiert Fälle mit seriös wirkenden Inseraten, Rechnungen und vorgetäuschten Vermietern. Es empfiehlt unter anderem Beweissicherung, schnellen Kontakt mit der Bank und eine Anzeige.",
+      "publisher": "Europäisches Verbraucherzentrum Deutschland",
+      "source_title": "Betrug mit Ferienwohnung in Europa – Was Sie beachten sollten",
+      "url": "https://www.evz.de/themen/reisen-tourismus/unterkunft/betrug-ferienwohnung/"
+    },
+    {
+      "id": "well-poisoning",
+      "placement": "inline",
+      "anchor": "Übereinstimmende Angaben auf mehreren Websites seien kein abschließender Beweis für deren Richtigkeit.",
+      "title": "Gezielte Kontamination von Webquellen",
+      "description": "Die Forschungsgruppe untersucht, wie falsche Webinhalte die Antworten suchender KI-Agenten beeinflussen können. Die Ergebnisse stammen aus experimentellen Szenarien und belegen keinen konkreten Ferienhausbetrug.",
+      "publisher": "Salesforce Research",
+      "source_title": "Poisoning the Well: Search Agents Get Tricked by Maliciously Hosted Content (11. März 2026)",
+      "url": "https://www.salesforce.com/blog/poisoning-the-well-search-agents/?bc=OTH"
+    },
+    {
+      "id": "travel-phishing",
+      "placement": "further",
+      "title": "Industriell skalierter Betrug in der Reisebranche",
+      "description": "Netcraft dokumentiert eine Phishing-Kampagne mit mehr als 4.300 Domains. Der Bericht behandelt gefälschte Reservierungsbestätigungen, nicht die Erfindung eines Ferienhauses oder einen nachgewiesenen LLM-Angriff.",
+      "publisher": "Netcraft",
+      "source_title": "Thousands of Domains Target Hotel Guests in Massive Phishing Campaign (2025)",
+      "url": "https://www.netcraft.com/blog/thousands-of-domains-target-hotel-guests-in-massive-phishing-campaign"
+    },
+    {
+      "id": "poisonedrag",
+      "placement": "further",
+      "title": "Manipulation von RAG-Wissensbeständen",
+      "description": "Die wissenschaftliche Arbeit untersucht gezielt verfälschte Einträge in externen Wissensdatenbanken und deren Einfluss auf generierte Antworten. Das ist eine eigene Angriffsfläche und nicht gleichbedeutend mit Modelltraining oder Manipulation der öffentlichen Websuche.",
+      "publisher": "USENIX Security 2025",
+      "source_title": "PoisonedRAG: Knowledge Corruption Attacks to Retrieval-Augmented Generation of Large Language Models",
+      "url": "https://www.usenix.org/conference/usenixsecurity25/presentation/zou-poisonedrag"
+    },
+    {
+      "id": "memory-poisoning",
+      "placement": "further",
+      "title": "Manipulierte KI-Empfehlungen durch persistente Erinnerungen",
+      "description": "Microsoft dokumentiert reale Versuche, zukünftige KI-Empfehlungen durch manipulierte Erinnerungen zu beeinflussen. Die Untersuchung betrifft vor allem Werbeabsichten und belegt weder Ferienhausbetrug noch eine Manipulation von Maras Chat.",
+      "publisher": "Microsoft Security Research",
+      "source_title": "Manipulating AI memory for profit: The rise of AI Recommendation Poisoning (10. Februar 2026)",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/02/10/ai-recommendation-poisoning/"
+    },
+    {
+      "id": "prompt-injection",
+      "placement": "further",
+      "title": "Indirekte Prompt Injection",
+      "description": "OWASP ordnet Angriffe ein, bei denen externe Inhalte das Verhalten von LLM-Anwendungen unerwünscht verändern. Die Sicherheitslücke ist von bloß falschen Tatsachen in einer Quelle zu unterscheiden.",
+      "publisher": "OWASP GenAI Security Project",
+      "source_title": "LLM01:2025 Prompt Injection",
+      "url": "https://genai.owasp.org/llmrisk/llm01-prompt-injection/"
+    }
+  ]
+}
