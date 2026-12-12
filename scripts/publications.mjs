@@ -40,7 +40,7 @@ function attr(tag,name){
 }
 function named(html,tag,key,value){return tags(html,tag).filter(t=>(attr(t,key)||'').toLowerCase()===value);}
 const route=p=>p.slug+'index.html';
-const noindex=p=>p.index?'index,follow':'noindex,follow';
+const noindex=p=>p.index?'index,follow':p.nofollow?'noindex,nofollow':'noindex,follow';
 function rawSchema(obj){return '<script type="application/ld+json">'+JSON.stringify(obj).replace(/</g,'\\u003c').replace(/[^\x00-\x7F]/g,ch=>'\\u'+ch.charCodeAt(0).toString(16).padStart(4,'0'))+'</script>';}
 /** Enforce the central policy even for static, bundled, or newly generated HTML. */
 export function synchronizePublications(dist,site,entries){
