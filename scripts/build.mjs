@@ -64,6 +64,14 @@ installPartnerwelt();
 installPartnerweltRedesign(dist);
 // Public, individually shareable fiction-marked Social-Labor and WCAG contrast correction.
 installPartnerweltSocial(dist);
+const scamSlug='partnerwelt/ferienhaus-hinterm-deich/';
+const scamSocialSlug='partnerwelt/share/achtung-scam-ferienhaus/';
+const labIndex=path.join(dist,'partnerwelt','share','index.html');
+const labHtml=readFileSync(labIndex,'utf8');
+if(!labHtml.includes('</main>'))throw Error('Missing Social-Labor main');
+writeFileSync(labIndex,labHtml.replace('</main>','<section aria-labelledby="scam-lab"><h2 id="scam-lab">Achtung Scam?</h2><p>Fiktiver Threads-Beitrag zu Folge 33: Wie lassen sich Ferienhausbetrug und manipulierte KI-Quellen erkennen?</p><p><a href="/'+scamSocialSlug+'">Fiktiven Warnpost ansehen</a></p></section></main>'),'utf8');
+writeFileSync(path.join(dist,scamSlug,'share-preview.png'),renderCampaignImage({position:33,campaign:{category:'Fiktives Romanexperiment',accent:'#D6C9A6',image_lines:['ACHTUNG SCAM?','FIKTIVES FERIENHAUS.'],image_detail:['KEINE REALE UNTERKUNFT.','BETRUGSAUFKLAERUNG.']}}));
+
 
  // Separate fictional landing page; copied from public/ before bundle installation.
 const echtJetztSlug='partnerwelt/echt-jetzt/';
@@ -71,7 +79,7 @@ const partnerIndex=path.join(dist,'partnerwelt','index.html');
 const partnerHtml=readFileSync(partnerIndex,'utf8');
 const partnerNavEnd='</nav></header>';
 if(!partnerHtml.includes(partnerNavEnd))throw new Error('Missing Partnerwelt navigation for ECHT JETZT');
-writeFileSync(partnerIndex,partnerHtml.replace(partnerNavEnd,'<a href="/partnerwelt/echt-jetzt/">ECHT JETZT?!</a><a href="/partnerwelt/arbeitsprobe-ki/">Arbeitsprobe / KI</a>'+partnerNavEnd),'utf8');
+writeFileSync(partnerIndex,partnerHtml.replace(partnerNavEnd,'<a href="/partnerwelt/echt-jetzt/">ECHT JETZT?!</a><a href="/partnerwelt/arbeitsprobe-ki/">Arbeitsprobe / KI</a><a href="/partnerwelt/ferienhaus-hinterm-deich/">Ferienhaus · Scam-Aufklärung</a>'+partnerNavEnd),'utf8');
 writeFileSync(path.join(dist,echtJetztSlug,'share-preview.png'),renderCampaignImage({position:1,campaign:{accent:'#f5ce65',echt_jetzt_card:true}}));
 const abs=p=>absoluteUrl(site,p);
 const e=escapeHtml, em=escapeMeta;
@@ -298,6 +306,7 @@ for(let i=0;i<list.length;i++){
  '<div class="chapter-text">'+chapterHtml+'</div></article>'+
  '<nav class="pager" aria-label="Folgen-Navigation">'+prev+next+'</nav>'+research.notesHtml+
  (c.id==='auch-ohne-mich'?'<section class="research-notes" aria-labelledby="nora-links"><p class="eyebrow">Aus der Romanwelt</p><h2 id="nora-links">Weiterführende Links</h2><p>Noras Beratungsangebot ist fiktiv. Der Arbeitsvertrag ist als reales Lernwerkzeug in einer Testversion verfügbar.</p><ul><li><a href="/partnerwelt/arbeitsprobe-ki/">ARBEITSPROBE / KI – Noras Website</a></li><li><a href="/partnerwelt/arbeitsprobe-ki/angebot/">Das fiktive Beratungsangebot</a></li><li><a href="/partnerwelt/arbeitsprobe-ki/werkzeuge/arbeitsvertrag/">Den Arbeitsvertrag ausprobieren</a></li><li><a href="/partnerwelt/arbeitsprobe-ki/beispiele/kundenservice/">Das Kundenservice-Beispiel</a></li></ul></section>':'')+
+ (c.id==='das-haus-hinterm-deich'?'<section class="research-notes" aria-labelledby="ferienhaus-link"><p class="eyebrow">Aus der Romanwelt · Medienkompetenz</p><h2 id="ferienhaus-link">Das fiktive Ferienhaus</h2><p>Eine erfundene Unterkunft mit realen Hinweisen zur Betrugsprävention. Keine Buchung und kein reales Angebot.</p><p><a href="/partnerwelt/ferienhaus-hinterm-deich/">Onepager und Scam-Checkliste öffnen</a> · <a href="/partnerwelt/share/achtung-scam-ferienhaus/">Fiktiver Threads-Warnpost</a></p></section>':'')+
  (c.id==='wir-sind-live'?'<section class="research-notes" aria-labelledby="klingelkeller-link"><p class="eyebrow">Aus der Romanwelt · November 2000</p><h2 id="klingelkeller-link">Wir brauchen noch eine Seite.</h2><p>Die fiktive Website aus der Geschichte ist erhalten geblieben. Probiere eigene Pixelbilder, monophone Klingeltöne und eine kostenlose Bestellsimulation aus.</p><p><a href="/partnerwelt/klingelkeller/">Klingelkeller – Website besuchen</a></p></section>':'')+
  ((bridge||travelAd)?'<div class="afterword" aria-label="Hintergründe zur Folge">'+bridge+travelAd+'</div>':'');
  output('roman/'+c.id+'/index.html',page({title:campaign.seo_title,description:campaign.seo_description,ogTitle:campaign.social_title,ogDescription:campaign.social_description,ogImage:campaign.image,ogAlt:campaign.image_alt,slug:'roman/'+c.id+'/',type:'chapter',indexApprovedChapter:c.status==='approved',body,schema:chapter}));

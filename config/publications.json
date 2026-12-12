@@ -526,6 +526,26 @@
       "type": "CreativeWork",
       "feed": false,
       "index": false
+    },
+    {
+      "slug": "partnerwelt/ferienhaus-hinterm-deich/",
+      "title": "Hinterm Deich – Fiktives Ferienhaus und Scam-Aufklärung",
+      "section": "Partnerwelt · Medienkompetenz",
+      "description": "Fiktive Unterkunft mit sechs Scam-Präventionshinweisen und Checkliste; keine Buchungsmöglichkeit.",
+      "type": "CreativeWork",
+      "feed": false,
+      "index": false,
+      "nofollow": true
+    },
+    {
+      "slug": "partnerwelt/share/achtung-scam-ferienhaus/",
+      "title": "Achtung Scam? – Fiktiver Threads-Beitrag",
+      "section": "Social-Labor",
+      "description": "Fiktiver Warnpost zur Betrugsprävention, kein tatsächlicher Betrugsvorwurf.",
+      "type": "CreativeWork",
+      "feed": false,
+      "index": false,
+      "nofollow": true
     }
   ],
   "excluded_html": [
