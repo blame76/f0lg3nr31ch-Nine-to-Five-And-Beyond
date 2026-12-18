@@ -159,4 +159,3 @@ a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:3px}a:
 .chapter-text .roman-dashboard{border-left-width:1px;border-top-width:5px}
 @media print{.chapter-text .roman-dokument{break-inside:auto;color:#000;background:#fff}}
 
-.commute-campaign-image{display:block;width:100%;height:auto;margin:.75rem 0;}

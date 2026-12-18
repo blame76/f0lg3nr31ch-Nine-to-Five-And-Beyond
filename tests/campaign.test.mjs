@@ -77,7 +77,7 @@ test('Build uses per-chapter OG images, truthful SEO, and preserves noindex befo
   if(c.campaign.photo_preview){
     const photo=readFileSync('dist/'+c.campaign.image);
     assert.deepEqual([...photo.subarray(0,3)],[255,216,255],'JPEG signature');
-    const expectedPhotoHashes={nachvollziehbar:'b62d628ea1239ac19557767be491c83801e6a29daca41caba9a7583f4709688d','das-klingt-ueberzeugend':'194540e96d9104caec60d6a5951a138240c540cc6b99879cf3d8c9d40d9a20f9'};
+    const expectedPhotoHashes={'bin-schon-unterwegs':'65063908f1dc2a352eab9a7f80ba07e7311a24680a3e633e135884241efc556c',nachvollziehbar:'b62d628ea1239ac19557767be491c83801e6a29daca41caba9a7583f4709688d','das-klingt-ueberzeugend':'194540e96d9104caec60d6a5951a138240c540cc6b99879cf3d8c9d40d9a20f9'};
     assert.ok(expectedPhotoHashes[c.id],'Missing reviewed photo hash');
     assert.equal(createHash('sha256').update(photo).digest('hex'),expectedPhotoHashes[c.id]);
     assert.match(html,/property="og:image:type" content="image\/jpeg"/);
