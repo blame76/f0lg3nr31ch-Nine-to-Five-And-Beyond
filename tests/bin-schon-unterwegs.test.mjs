@@ -1,0 +1,34 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {createHash} from 'node:crypto';
+import {readFileSync} from 'node:fs';
+import {markdownToHtml} from '../scripts/lib.mjs';
+import {validateResearchSources,renderResearchChapter} from '../scripts/references.mjs';
+const md=readFileSync('content/chapters/bin-schon-unterwegs.md','utf8');
+const prose=md.replace(/^# [^\n]+\n+/,'');
+const catalog=JSON.parse(readFileSync('content/references/bin-schon-unterwegs.json','utf8'));
+test('Episode 34 retains exact author-approved prose, punchline and six appendix links',()=>{
+ const bytes=Buffer.from(md);
+ assert.equal(createHash('sha1').update('blob '+bytes.length+'\0').update(bytes).digest('hex'),'bef5b53edca85a8e422860852e7780cc0cfd188d');
+ assert.ok(prose.trimEnd().endsWith('Alex saß im Homeoffice.'));
+ assert.deepEqual(validateResearchSources(prose,catalog),[]);
+ const {chapterHtml,notesHtml}=renderResearchChapter(prose,catalog);
+ assert.equal(chapterHtml,markdownToHtml(prose));
+ assert.doesNotMatch(chapterHtml,/research-marker|persoenliche-haltung/);
+ assert.equal((notesHtml.match(/<li id="hintergrund-/g)||[]).length,6);
+ assert.match(notesHtml,/keine abschließende Entscheidung/);
+ assert.doesNotMatch(notesHtml,/<ol class="research-list"><\/ol>/);
+ const bad=structuredClone(catalog);bad.sources[0].placement='inline';bad.sources[0].anchor='Jamal hatte bereits an der Domsheide einen nassen Socken.';
+ assert.ok(validateResearchSources(prose,bad).some(e=>e.includes('Reiner Anhang')));
+ const tooMany=structuredClone(catalog);tooMany.sources.push({...catalog.sources[0],id:'additional'});
+ assert.ok(validateResearchSources(prose,tooMany).some(e=>e.includes('Reiner Anhang')));
+});
+test('Episode 34 uses the original JPEG and approved statement is separate',()=>{
+ const bytes=Buffer.from(readFileSync('bundles/folge-34-bin-schon-unterwegs-share.jpg.base64','utf8'),'base64');
+ assert.equal(createHash('sha256').update(bytes).digest('hex'),'65063908f1dc2a352eab9a7f80ba07e7311a24680a3e633e135884241efc556c');
+ assert.equal(bytes.readUInt16BE(0),0xffd8);
+ const stance=readFileSync('content/about/persoenliche-haltung.md','utf8');
+ assert.match(stance,/Ich versuche, meine eigene berufliche Zukunft zu verorten\./);
+ assert.match(stance,/Ich nehme die Sorgen von Autoren, Illustratoren und anderen Kreativschaffenden ernst\./);
+ assert.doesNotMatch(md,/Warum ich Folgenreich mit KI weiterführe/);
+});

@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "chapter_id": "bin-schon-unterwegs",
+  "reviewed_on": "2026-12-18",
+  "appendix_only": true,
+  "editorial_note": "Die Demonstration und die betrieblichen Entscheidungen in dieser Folge sind erfunden. Die gesellschaftliche Auseinandersetzung, vor deren Hintergrund Jamal seinen Arbeitsweg antritt, ist es nicht. Die folgenden Beiträge beleuchten unterschiedliche Perspektiven auf geistiges Eigentum, kreative Arbeit, KI-Training und technologische Abhängigkeit.",
+  "sources": [
+    {
+      "id": "pen",
+      "placement": "further",
+      "title": "Schriftstellerinnen und Schriftsteller",
+      "description": "Der PEN Deutschland fordert Transparenz über Trainingsdaten und faire Vergütung. Der Bericht dokumentiert eine Verbandsposition, nicht die fiktive Bremer Demonstration.",
+      "publisher": "Deutschlandfunk Kultur",
+      "source_title": "Schriftstellerverband PEN fordert Schutz geistigen Eigentums bei KI-Training (26.04.2025)",
+      "url": "https://www.deutschlandfunkkultur.de/schriftstellerverband-pen-fordert-schutz-geistigen-eigentums-bei-ki-training-100.html"
+    },
+    {
+      "id": "illustration",
+      "placement": "further",
+      "title": "Die Perspektive eines Illustrators",
+      "description": "Kinderbuchillustrator Michael Mantel spricht über die Auswirkungen generierter Bilder auf seinen Beruf und seine Kritik an der Nutzung menschlicher Werke für das Training. Seine Einschätzung ist eine persönliche Position, kein Gerichtsurteil.",
+      "publisher": "NDR",
+      "source_title": "KI-Illustrationen: „Das ist ein großer Urheberrechtsverstoß“ (20.01.2025)",
+      "url": "https://www.ndr.de/kultur/kunst/Illustrator-Michael-Mantel-Das-ist-ein-grosser-Urheberrechtsverstoss,michaelmantel100.html"
+    },
+    {
+      "id": "lektorat",
+      "placement": "further",
+      "title": "Die Arbeit im Lektorat",
+      "description": "Katharina Picandet beschreibt, welche offenen Fragen KI für das Lektorat und die Buchbranche aufwirft. Ein Einblick in einen anderen kreativen Beruf.",
+      "publisher": "taz",
+      "source_title": "Lektorin über KI und Buchbranche (01.12.2026)",
+      "url": "https://taz.de/Lektorin-ueber-kuenstliche-Intelligenz/!6233494/"
+    },
+    {
+      "id": "verguetung",
+      "placement": "further",
+      "title": "Wer wird für kreative Arbeit vergütet?",
+      "description": "Der Beitrag gibt einen Überblick über Konflikte, Verfahren und Vergütungsfragen im Umgang mit KI und geschützten Werken; einzelne Rechtsverfahren sind nicht auf alle Modelle übertragbar.",
+      "publisher": "Deutschlandfunk Kultur",
+      "source_title": "KI und faire Entlohnung – passt das zusammen? (24.02.2026)",
+      "url": "https://www.deutschlandfunkkultur.de/ki-urheberrecht-autoren-verlage-100.html"
+    },
+    {
+      "id": "bgh",
+      "placement": "further",
+      "title": "Offene Rechtsfragen beim Aufbau von Trainingsdatensätzen",
+      "description": "Der BGH legte dem EuGH am 17.12.2026 im Verfahren I ZR 281/25 Fragen zur Vervielfältigung einer Fotografie bei der Erstellung eines Trainingsdatensatzes vor. Die Vorlage ist keine abschließende Entscheidung über KI-Training und kein Beleg für die fiktive Modellsperre.",
+      "publisher": "BGH-Pressemitteilung, wiedergegeben von DATEV",
+      "source_title": "Bundesgerichtshof legt EuGH Fragen zur urheberrechtlichen Zulässigkeit der Vervielfältigung einer Fotografie bei der Erstellung eines Datensatzes für KI-Training vor",
+      "url": "https://www.datev.de/web/de/berufsgruppenuebergreifend/nachrichten/ndsr/recht/BGH-EuGH-Fragen-Urheberrecht-Vervielfaeltigung-Fotografie-KI-Training"
+    },
+    {
+      "id": "termination-shock",
+      "placement": "further",
+      "title": "Was passiert, wenn ein KI-Werkzeug nicht mehr verfügbar ist?",
+      "description": "Die Gastkolumne aus der fiktionalen Magazinwelt untersucht Kapazitäts- und Abhängigkeitsrisiken anhand eines transparenten Gedankenmodells und realer Fachquellen. Keine empirische Prognose.",
+      "publisher": "WHITE TRASH & WHITEPAPERS · fiktives Branchenmagazin",
+      "source_title": "Erfolgreich abhängig. (18.12.2026)",
+      "url": "https://folgenreich.benjamin-lam.de/magazin/white-trash-whitepapers/2026-12/erfolgreich-abhaengig/"
+    }
+  ]
+}

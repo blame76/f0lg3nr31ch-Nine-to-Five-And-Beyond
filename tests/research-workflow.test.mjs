@@ -29,7 +29,7 @@ test('All chapter-specific source anchors are distinct, ordered and genuinely in
   assert.deepEqual(validateResearchSources(prose,catalog,chapter.id),[],chapter.id);
   const {chapterHtml,notesHtml}=renderResearchChapter(prose,catalog,chapter.id);
   const inlines=catalog.sources.filter(s=>s.placement==='inline');
-  assert.ok(inlines.length>=1 && inlines.length<=6);
+  assert.ok(catalog.appendix_only===true ? inlines.length===0 : inlines.length>=1 && inlines.length<=6);
   assert.equal((chapterHtml.match(/class="research-marker"/g)||[]).length,inlines.length);
   assert.equal((notesHtml.match(/<li id="hintergrund-/g)||[]).length,catalog.sources.length);
   assert.equal((notesHtml.match(/rel="noopener noreferrer"/g)||[]).length,catalog.sources.length);
