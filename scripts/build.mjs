@@ -7,6 +7,7 @@ import {renderContextArticle,articleSlug as contextArticleSlug} from './context-
 import {renderRdmInterview,rdmSlug} from './rdm-interview.mjs';
 import {renderDossier,dossierSlug} from './seo-dossier.mjs';
 import {renderEssay,essaySlug} from './ki-beratung-essay.mjs';
+import {renderColumn,columnSlug,columnDescription} from './termination-shock-column.mjs';
 import {renderIntranet,renderIntranetTextIndex} from './intranet.mjs';
 import {about,imprint,privacy,license} from './pages.mjs';
 import {renderCampaignImage} from './social-image.mjs';
@@ -335,12 +336,14 @@ const articleLink='<a href="/'+contextArticleSlug+'">KI-lesbar. Aber liest die K
 const rdmLink='<a href="/'+rdmSlug+'">Wem gehört die gewonnene Zeit?</a>';
 const dossierLink='<a href="/'+dossierSlug+'">Das Web nach dem Klick.</a>';
 const essayLink='<a href="/'+essaySlug+'">Die Zukunft ist bereits verkauft.</a>';
+const columnLink='<a href="/'+columnSlug+'">Erfolgreich abhängig.</a>';
+const columnCard='<aside class="shell" aria-label="Gastkolumne in dieser Ausgabe"><div class="data"><p class="label">Schlusskolumne · blame76</p><h2>'+columnLink+'</h2><p>'+escapeHtml(columnDescription)+'</p></div></aside>';
 const essayCard='<aside class="shell" aria-label="Essay in dieser Ausgabe"><div class="data"><p class="label">In dieser Ausgabe · Essay</p><h2>'+essayLink+'</h2><p>Über das Geschäftsmodell der KI-Verunsicherung und den Montag nach dem Workshop.</p></div></aside>';
 const dossierCard='<aside class="shell" aria-label="Dossier in dieser Ausgabe"><div class="data"><p class="label">In dieser Ausgabe · Dossier / SEO 2027</p><h2>'+dossierLink+'</h2><p>SpamBrain, KI-Suche, GEO, agentenfähige Shops und die Zukunft des Lesens.</p></div></aside>';
 const rdmCard='<aside class="shell" aria-label="RDM-Interview in dieser Ausgabe"><div class="data"><p class="label">In dieser Ausgabe · Fiktives Interview</p><h2>'+rdmLink+'</h2><p>Holger, Geschäftsführer von Rapid Digital Marketing (RDM), über KI, Wirtschaftlichkeit und Arbeitszeit.</p></div></aside>';
 const editionCard='<aside class="shell" aria-label="Weiterer Fachartikel in dieser Ausgabe"><div class="data"><p class="label">In dieser Ausgabe · Fachartikel</p><h2>'+articleLink+'</h2><p>Über die Grenzen von SEO, GEO und maschineller Kontextverifizierung. Eigenständige Fachrecherche und ein methodischer Prüfansatz.</p></div></aside>';
-writeFileSync(featurePath,feature.replace('<a href="interview/">Gründerinterview</a>','<a href="interview/">Gründerinterview</a>'+articleLink+rdmLink+dossierLink+essayLink).replace('</nav></div></header>','</nav></div></header>'+editionCard+rdmCard+dossierCard+essayCard),'utf8');
-writeFileSync(interviewPath,interview.replace('<a href="./" aria-current="page">Das Gespräch</a>','<a href="./" aria-current="page">Das Gespräch</a>'+articleLink+rdmLink+dossierLink+essayLink),'utf8');
+writeFileSync(featurePath,feature.replace('<a href="interview/">Gründerinterview</a>','<a href="interview/">Gründerinterview</a>'+articleLink+rdmLink+dossierLink+essayLink+columnLink).replace('</nav></div></header>','</nav></div></header>'+editionCard+rdmCard+dossierCard+essayCard+columnCard),'utf8');
+writeFileSync(interviewPath,interview.replace('<a href="./" aria-current="page">Das Gespräch</a>','<a href="./" aria-current="page">Das Gespräch</a>'+articleLink+rdmLink+dossierLink+essayLink+columnLink),'utf8');
 output(contextArticleSlug+'index.html',renderContextArticle({markdown:readFileSync(path.join(root,'content/magazine/2026-12/ki-lesbar.md'),'utf8'),stylesheet:editorialCss,site}));
 output(contextArticleSlug+'share-preview.png',renderCampaignImage({position:1,campaign:{accent:'#E8FF00',context_editorial_card:true}}));
 output(rdmSlug+'index.html',renderRdmInterview({markdown:readFileSync(path.join(root,'content/magazine/2026-12/wem-gehoert-die-gewonnene-zeit.md'),'utf8'),stylesheet:editorialCss,site}));
@@ -348,6 +351,8 @@ output(dossierSlug+'index.html',renderDossier({markdown:readFileSync(path.join(r
 output(dossierSlug+'share-preview.png',renderCampaignImage({position:1,campaign:{accent:'#E8FF00',seo_dossier_card:true}}));
 output(essaySlug+'index.html',renderEssay({markdown:readFileSync(path.join(root,'content/magazine/2026-12/die-zukunft-ist-bereits-verkauft.md'),'utf8'),stylesheet:editorialCss,site}));
 output(essaySlug+'share-preview.png',renderCampaignImage({position:1,campaign:{accent:'#E8FF00',ki_beratung_essay_card:true}}));
+output(columnSlug+'index.html',renderColumn({markdown:readFileSync(path.join(root,'content/magazine/2026-12/erfolgreich-abhaengig.md'),'utf8'),stylesheet:editorialCss,site}));
+installEditorialAsset('bundles/magazin-2026-12-blame76-share.jpg.base64',columnSlug+'share-preview.jpg','47c6aa721aa39c9ecb9a91b88794f3b2426dde4403f1944ce0dc292077b1da3b');
 // Synchronize canonical and robots policy for all output, including static sub-sites.
 synchronizePublications(dist,site,publications);
 const indexable=publications.filter(p=>p.index);

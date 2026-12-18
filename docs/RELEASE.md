@@ -159,3 +159,8 @@ CI-Befund bei PR #62: parallele Tests löschen gemeinsam verwendetes dist/ (ENOT
 ## Folge 32 – Wir sind live. (11.12.2026)
 
 Ausdrückliche Autorenfreigabe zur Reader-Veröffentlichung der nostalgischen Sonderfolge. Quelle: 8e0149e3c8123e24b465754bb33e88480ec15e46. Fiktives Ensemble und Launch-Nacht im November 2000, keine Kanonänderung. Klingelkeller ist eine statische lokale Simulation mit eigenen Pixelgrafiken und Tonfolgen, ohne echte Nummer, Bestellung, Datenübermittlung oder Zahlung. Begleitseite noindex und ohne Feed; bestehende Indexierungs- und Rechtsfreigabeflags unverändert. Share-Preview wird durch den vorhandenen typografischen Generator erstellt. Historische Quellen als separate Leseebene. Browser- und unabhängiges Literaturreview nicht durchgeführt.
+
+
+## 18.12.2026 – Erfolgreich abhängig. (Gastkolumne)
+
+Ausdrückliche Autorenfreigabe zur Reader-Veröffentlichung der finalen Kolumne aus Manuskript-PR #50, Revision `6c8e876a9f2d735718021fec9b7ec2ef91b58946`. Fiktionalisierte Cameo-Rolle blame76, reale Fachquellen, fiktives Rechenmodell. Lediglich interne Redaktionsnotizen entfernt und Materiallinks auf öffentliche Reader-Kopien umgestellt. Modell und Testdatei unverändert. Methodenblatt in redaktionell bereinigter Lesefassung; Exit-Drill nicht durchgeführt. Originales freigegebenes KI-bearbeitetes JPEG auf Fotobasis (1200 × 630), keine neue Generierung; Autorenbild und Social Preview. Artikel in bestehender Dezember-Ausgabe und Publikationsregister gemäß bisheriger Magazin-Indexierungspolitik. Keine Änderung der globalen rechtlichen Freigabeflags und kein Social-Media-Posting beauftragt. Live-Auslieferung nach Merge gesondert prüfen.
