@@ -25,8 +25,14 @@ export function validateResearchSources(chapterText, catalog, expectedChapterId=
     } else if(source.anchor) errors.push('Vertiefungsquelle darf keinen Textanker haben: '+source.id);
   }
   const inlineCount=catalog.sources.filter(s=>s.placement==='inline').length;
-  if(inlineCount<1 || inlineCount>6) errors.push('Verlinkte Folge: 1 bis 6 dezente Textverweise erlaubt');
-  if(catalog.sources.filter(s=>s.placement==='further').length>4) errors.push('Maximal vier zusätzliche Vertiefungen');
+  const furtherCount=catalog.sources.filter(s=>s.placement==='further').length;
+  // Explicit appendix-only option: preserve the unmarked literary text.
+  if(catalog.appendix_only===true){
+    if(inlineCount!==0 || furtherCount<1 || furtherCount>6) errors.push('Reiner Anhang: 1 bis 6 Vertiefungen ohne Textanker');
+  } else {
+    if(inlineCount<1 || inlineCount>6) errors.push('Verlinkte Folge: 1 bis 6 dezente Textverweise erlaubt');
+    if(furtherCount>4) errors.push('Maximal vier zusätzliche Vertiefungen');
+  }
   return errors;
 }
 
@@ -48,8 +54,8 @@ export function renderResearchChapter(chapterText, catalog, expectedChapterId=ca
   const notes='<section class="research-notes" aria-labelledby="research-notes-title">'+
     '<p class="eyebrow">Hinter der Geschichte</p><h2 id="research-notes-title">Weiterführende Hintergründe</h2>'+
     '<p>'+e(catalog.editorial_note)+'</p>'+
-    '<ol class="research-list">'+inline.map((s,j)=>item(s,j+1)).join('')+'</ol>'+
-    (further.length?'<h3 class="research-more">Weitere Vertiefungen</h3><ul class="research-list research-further">'+further.map(s=>item(s,null)).join('')+'</ul>':'')+
+    (inline.length?'<ol class="research-list">'+inline.map((s,j)=>item(s,j+1)).join('')+'</ol>':'')+
+    (further.length?(inline.length?'<h3 class="research-more">Weitere Vertiefungen</h3>':'')+'<ul class="research-list research-further">'+further.map(s=>item(s,null)).join('')+'</ul>':'')+
     '<p class="research-date">Quellen redaktionell geprüft am '+e(catalog.reviewed_on.split('-').reverse().join('.'))+'. Rechts- und Sicherheitsfragen erfordern immer die Prüfung des konkreten Einzelfalls.</p></section>';
   return {chapterHtml:html,notesHtml:notes};
 }

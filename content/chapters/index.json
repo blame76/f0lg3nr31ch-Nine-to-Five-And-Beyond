@@ -1307,6 +1307,47 @@
         "path": "content/references/das-haus-hinterm-deich.json",
         "reviewed_on": "2026-12-12"
       }
+    },
+    {
+      "id": "bin-schon-unterwegs",
+      "title": "Bin schon unterwegs.",
+      "description": "Jamal wartet im Regen auf die Straßenbahn. Während draußen Kreativschaffende protestieren, taucht im Projekt-Chat ein neues Problem auf.",
+      "source_ref": "b5dc3d896f65b49447894092c393bea220a14b7d/episodes/texts/bin-schon-unterwegs.md",
+      "source_blob_sha": "bef5b53edca85a8e422860852e7780cc0cfd188d",
+      "status": "approved",
+      "position": 34,
+      "path": "content/chapters/bin-schon-unterwegs.md",
+      "campaign": {
+        "category": "Fiktive Arbeitgeberkampagne",
+        "headline": "Zusammenarbeit braucht Nähe.",
+        "subheadline": "Drei Tage Präsenz.",
+        "promise": "Für mehr Austausch, kürzere Wege und spontane Begegnungen.",
+        "context": "Fiktive interne Arbeitgeberkampagne aus der Romanwelt. KI-generiertes Vorschaumotiv, keine realen Arbeitgeber- oder Verkehrsangebote.",
+        "seo_title": "Bin schon unterwegs. – KI, Urheberrecht und Arbeitsweg",
+        "seo_description": "Folge 34 des fiktiven Agenturromans Folgenreich: Jamal wartet im Regen, während die Debatte um KI und Urheberrecht den Arbeitsalltag erreicht.",
+        "social_title": "Zusammenarbeit braucht Nähe.",
+        "social_description": "Drei Tage Präsenz. Jamal wartet im Regen auf die Bahn. Fiktive Arbeitgeberkampagne zur Romanfolge 34.",
+        "image": "share/bin-schon-unterwegs.jpg",
+        "image_alt": "Fiktive KI-generierte Arbeitgeberkampagne: Zusammenarbeit braucht Nähe. Drei Tage Präsenz. Regen an einer Straßenbahnhaltestelle.",
+        "image_lines": [
+          "ZUSAMMENARBEIT",
+          "BRAUCHT NAEHE."
+        ],
+        "image_detail": [
+          "DREI TAGE PRAESENZ.",
+          "FIKTIVE ARBEITGEBERKAMPAGNE."
+        ],
+        "accent": "#D6C9A6",
+        "editorial_preview": true,
+        "photo_preview": true
+      },
+      "approved_by": "Benjamin Lam",
+      "approved_at": "2026-12-18",
+      "research": {
+        "status": "linked",
+        "path": "content/references/bin-schon-unterwegs.json",
+        "reviewed_on": "2026-12-18"
+      }
     }
   ]
 }

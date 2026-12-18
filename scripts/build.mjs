@@ -145,6 +145,8 @@ for(const chapter of list){
   installEditorialAsset('bundles/magazin-2026-12-interview.webp.base64',magazineSlug+'assets/martin-interview.webp','3a7d4a5b6da62cc0a54ad883a45ab1a666428072987aa5a6a4b6b08bba9f198a');
  }else if(chapter.id==='nachvollziehbar'){
   installEditorialAsset('bundles/folge-18-nachvollziehbar-share.jpg.base64',chapter.campaign.image,'b62d628ea1239ac19557767be491c83801e6a29daca41caba9a7583f4709688d');
+ }else if(chapter.id==='bin-schon-unterwegs'){
+  installEditorialAsset('bundles/folge-34-bin-schon-unterwegs-share.jpg.base64',chapter.campaign.image,'65063908f1dc2a352eab9a7f80ba07e7311a24680a3e633e135884241efc556c');
  }else if(chapter.id==='das-klingt-ueberzeugend'){
   const photo=readFileSync(path.join(root,'public',chapter.campaign.image));
   if(createHash('sha256').update(photo).digest('hex')!=='194540e96d9104caec60d6a5951a138240c540cc6b99879cf3d8c9d40d9a20f9')throw Error('Shakshuka preview integrity check failed');
@@ -243,7 +245,9 @@ for(let i=0;i<list.length;i++){
  const next=i+1<list.length?'<a href="/roman/'+e(list[i+1].id)+'/">Nächste Folge →</a>':'';
  const chapter={'@context':'https://schema.org','@type':'Chapter','@id':abs('roman/'+c.id+'/#chapter'),name:c.title,description:c.description,inLanguage:'de',url:abs('roman/'+c.id+'/'),position:i+1,isPartOf:{'@type':'Book','@id':book['@id'],name:book.name,url:book.url},author:{'@type':'Person',name:config.author_name}};
  const campaign=c.campaign;
- const bridge=(campaign.cocoa_card||campaign.editorial_preview) ? '' : campaign.easter_offer_card
+ const bridge=c.id==='bin-schon-unterwegs'
+ ? '<aside class="campaign-bridge" aria-label="Fiktive Arbeitgeberkampagne"><p class="eyebrow">Fiktive Arbeitgeberkampagne</p><img class="commute-campaign-image" src="/'+e(campaign.image)+'" width="1200" height="630" loading="lazy" alt="'+e(campaign.image_alt)+'"><p class="campaign-disclaimer">KI-generiertes Motiv aus der Romanwelt. Keine reale Arbeitgeberkampagne.</p></aside>'
+ : (campaign.cocoa_card||campaign.editorial_preview) ? '' : campaign.easter_offer_card
  ? '<aside class="campaign-bridge" aria-label="Fiktives Osterangebot"><p class="eyebrow">Anzeige · Fiktives Osterangebot</p><h2>'+e(campaign.headline)+'</h2><p class="campaign-subline">'+e(campaign.subheadline)+'</p><p>'+e(campaign.promise)+'</p><p class="campaign-disclaimer">Fiktive Agenturkampagne aus dem Roman. Keine bestellbaren Waren.</p></aside>'
  : campaign.magazine_editorial_card
  ? '<aside class="campaign-bridge" aria-label="Fiktive Magazinwerbung"><p class="eyebrow">Anzeige · Fiktives Branchenmagazin</p><h2>'+e(campaign.headline)+'</h2><p class="campaign-subline">'+e(campaign.subheadline)+'</p><p><a href="/'+magazineSlug+'">Dezember-Ausgabe lesen →</a></p><p class="campaign-disclaimer">Fiktive Agenturkampagne aus dem Roman; KI-generiertes Editorial-Vorschaubild.</p></aside>'
@@ -306,6 +310,7 @@ for(let i=0;i<list.length;i++){
  '<header class="chapter-heading"><p class="meta">Folge '+(i+1)+' · Roman</p><h1 id="chapter-title">'+e(c.title)+'</h1></header>'+
  '<div class="chapter-text">'+chapterHtml+'</div></article>'+
  '<nav class="pager" aria-label="Folgen-Navigation">'+prev+next+'</nav>'+research.notesHtml+
+ (c.id==='bin-schon-unterwegs'?'<section class="research-notes" aria-labelledby="author-stance-link"><p class="eyebrow">Außerhalb der Romanwelt</p><h2 id="author-stance-link">Persönliche Haltung des Projektinitiators</h2><p><a href="/experiment/#persoenliche-haltung">Warum ich Folgenreich mit KI weiterführe – Benjamin Lam</a></p></section>':'')+
  (c.id==='auch-ohne-mich'?'<section class="research-notes" aria-labelledby="nora-links"><p class="eyebrow">Aus der Romanwelt</p><h2 id="nora-links">Weiterführende Links</h2><p>Noras Beratungsangebot ist fiktiv. Der Arbeitsvertrag ist als reales Lernwerkzeug in einer Testversion verfügbar.</p><ul><li><a href="/partnerwelt/arbeitsprobe-ki/">ARBEITSPROBE / KI – Noras Website</a></li><li><a href="/partnerwelt/arbeitsprobe-ki/angebot/">Das fiktive Beratungsangebot</a></li><li><a href="/partnerwelt/arbeitsprobe-ki/werkzeuge/arbeitsvertrag/">Den Arbeitsvertrag ausprobieren</a></li><li><a href="/partnerwelt/arbeitsprobe-ki/beispiele/kundenservice/">Das Kundenservice-Beispiel</a></li></ul></section>':'')+
  (c.id==='das-haus-hinterm-deich'?'<section class="research-notes" aria-labelledby="ferienhaus-link"><p class="eyebrow">Aus der Romanwelt · Medienkompetenz</p><h2 id="ferienhaus-link">Das fiktive Ferienhaus</h2><p>Eine erfundene Unterkunft mit realen Hinweisen zur Betrugsprävention. Keine Buchung und kein reales Angebot.</p><p><a href="/partnerwelt/ferienhaus-hinterm-deich/">Onepager und Scam-Checkliste öffnen</a> · <a href="/partnerwelt/share/achtung-scam-ferienhaus/">Fiktiver Threads-Warnpost</a></p></section>':'')+
  (c.id==='wir-sind-live'?'<section class="research-notes" aria-labelledby="klingelkeller-link"><p class="eyebrow">Aus der Romanwelt · November 2000</p><h2 id="klingelkeller-link">Wir brauchen noch eine Seite.</h2><p>Die fiktive Website aus der Geschichte ist erhalten geblieben. Probiere eigene Pixelbilder, monophone Klingeltöne und eine kostenlose Bestellsimulation aus.</p><p><a href="/partnerwelt/klingelkeller/">Klingelkeller – Website besuchen</a></p></section>':'')+
@@ -316,7 +321,9 @@ for(let i=0;i<list.length;i++){
 const magazineEntries=publications.filter(p=>p.slug.startsWith('magazin/')&&p.slug!=='magazin/');
 const magazineItems='<ul class="list">'+magazineEntries.map(p=>'<li><a href="/'+e(p.slug)+'">'+e(p.title)+'</a><small>'+e(p.description)+'</small></li>').join('')+'</ul>';
 output('magazin/index.html',page({title:'Magazin',slug:'magazin/',description:'WHITE TRASH & WHITEPAPERS – recherchierte Analysen, Essays und klar gekennzeichnete fiktive Interviews aus Folgenreich.',body:'<section class="hero"><p class="eyebrow">Redaktion · WHITE TRASH &amp; WHITEPAPERS</p><h1>Magazin</h1><p>Ein fiktives Branchenmagazin mit recherchierten Fachtexten, redaktionellen Essays und erfundenen Gesprächen. Reale Quellen und Fiktion bleiben redaktionell getrennt.</p></section><section><h2>Alle Beiträge</h2>'+magazineItems+'</section>',schema:{'@context':'https://schema.org','@type':'CollectionPage','@id':abs('magazin/#collection'),url:abs('magazin/'),name:'WHITE TRASH & WHITEPAPERS – Magazin',inLanguage:'de'}}));
-for(const [slug,title,body] of [['experiment','Über das Experiment',about],['impressum','Impressum',imprint],['datenschutz','Datenschutz',privacy],['lizenz','Lizenz und Urheberschaft',license]]){
+const personalStance=readFileSync(path.join(root,'content/about/persoenliche-haltung.md'),'utf8').replace(/^# [^\n]+\n+/, '');
+const stanceHtml='<section class="prose" id="persoenliche-haltung" aria-labelledby="haltung-title"><h2 id="haltung-title">Warum ich Folgenreich mit KI weiterführe</h2>'+markdownToHtml(personalStance)+'<p>Benjamin Lam</p></section>';
+for(const [slug,title,body] of [['experiment','Über das Experiment',about+stanceHtml],['impressum','Impressum',imprint],['datenschutz','Datenschutz',privacy],['lizenz','Lizenz und Urheberschaft',license]]){
  output(slug+'/index.html',page({title,slug:slug+'/',body}));
 }
 // Fictional read-only cloud intranet; generated from the versioned planner.
