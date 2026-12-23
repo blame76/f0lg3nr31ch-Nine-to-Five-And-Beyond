@@ -4,6 +4,7 @@ import {readFileSync} from 'node:fs';
 import {runInNewContext} from 'node:vm';
 import {readJson} from '../scripts/lib.mjs';
 import {renderInfinityFeed,validateInfinityFeed,infinitySlug} from '../scripts/infinity-scroll.mjs';
+import {spinOffShare,isSpinOffSlug,renderSpinOffImageMeta} from '../scripts/spin-off-share.mjs';
 const seed=readJson('content/infinity-scroll/feed.json');
 const config=readJson('config/publications.json');
 test('Seed contains valid, distinct posts and replies from known fictional profiles',()=>{
@@ -118,4 +119,34 @@ test('The unnumbered story and the feed remain distinct and link to each other',
  assert.ok(build.includes("['bin-schon-unterwegs','wuerden-wir-uns-noch-einstellen'].includes(c.id)"));
  assert.match(build,/href="\/infinity-scroll\/">Infinity Scroll/);
  assert.match(build,/href="\/zwischen\/unpassend\/">Unpassend\./);
+});
+
+test('The author-approved spin-off share motif is stable and separate from chapter cards',()=>{
+ assert.ok(isSpinOffSlug('zwischen/unpassend/'));
+ assert.ok(isSpinOffSlug('zwischen/kuenftige-geschichte/'));
+ assert.ok(isSpinOffSlug('infinity-scroll/'));
+ assert.equal(isSpinOffSlug('roman/bin-schon-unterwegs/'),false);
+ const image=readFileSync(new URL('../public/'+spinOffShare.path,import.meta.url));
+ assert.equal(image.readUInt16BE(0),0xffd8);
+ let offset=2,found=false;
+ while(offset+4<image.length){
+  assert.equal(image[offset++],0xff);
+  const marker=image[offset++];
+  if(marker===0xda||marker===0xd9)break;
+  const length=image.readUInt16BE(offset);
+  assert.ok(length>=2&&offset+length<=image.length);
+  if([0xc0,0xc1,0xc2].includes(marker)){
+   assert.equal(image.readUInt16BE(offset+3),630);
+   assert.equal(image.readUInt16BE(offset+5),1200);
+   found=true;break;
+  }
+  offset+=length;
+ }
+ assert.ok(found,'JPEG dimensions');
+ const site='https://folgenreich.benjamin-lam.de';
+ const html=renderInfinityFeed(seed,site);
+ assert.ok(html.includes(renderSpinOffImageMeta(site)));
+ assert.match(html,/<meta property="og:image" content="https:\/\/folgenreich\.benjamin-lam\.de\/zwischen\/share-preview\.jpg">/);
+ assert.match(html,/<meta name="twitter:card" content="summary_large_image">/);
+ assert.equal((html.match(/property="og:image"/g)||[]).length,1);
 });

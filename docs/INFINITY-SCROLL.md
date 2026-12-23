@@ -37,6 +37,10 @@ Antwort auf einen früheren Kommentar desselben Threads: zusätzlich `"replyTo":
 
 Optionales Feld `avatar` in einem Profil: lokaler WebP-Dateiname (z. B. `kathrin.webp`) aus `public/infinity-scroll/avatars/`. Ohne Bild werden Initialen gerendert. Optional `avatarPosition: "top"` für den oberen Bildausschnitt (Standard: Mitte). Nur freigegebene Motive verwenden, bewusst beiläufige Unschärfe respektieren, technisch verkleinern und Metadaten entfernen. Keine externen Bildquellen zur Laufzeit. 
 
+### Social Share – feste Bildsprache des Spin-offs
+
+Alle unnummerierten Seiten unter `/zwischen/` sowie Infinity Scroll verwenden dasselbe vom Autor freigegebene Motiv: `public/zwischen/share-preview.jpg` (1200 × 630, JPEG). Die zentrale Regel und OG-/Twitter-Bildmetadaten stehen in `scripts/spin-off-share.mjs`; die Reader-Buildprüfung erfasst auch künftige Spin-off-Seiten im Veröffentlichungsregister. Titel und Beschreibung bleiben seitenspezifisch. Romanfolgen behalten ihre eigenen Social Cards.
+
 ## Prüfen und veröffentlichen
 
 ```sh
