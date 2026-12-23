@@ -1347,6 +1347,46 @@
         "path": "content/references/bin-schon-unterwegs.json",
         "reviewed_on": "2026-12-18"
       }
+    },
+    {
+      "id": "wuerden-wir-uns-noch-einstellen",
+      "title": "Würden wir uns noch einstellen?",
+      "description": "Eine Agentur sucht einen neuen Mitarbeiter. Bei der Formulierung der Stellenanzeige stellt sich heraus, dass einige der eigenen Mitarbeiter die Anforderungen nicht erfüllen würden.",
+      "source_ref": "85dc400403d90b202441c245e495cae1e20e3f20/episodes/texts/wuerden-wir-uns-noch-einstellen.md",
+      "source_blob_sha": "1ab7e75afcf847ae84b4f03bd265a75b515c573f",
+      "status": "approved",
+      "position": 35,
+      "path": "content/chapters/wuerden-wir-uns-noch-einstellen.md",
+      "campaign": {
+        "category": "Fiktive Karriereanzeige",
+        "headline": "Qualifiziert, beschäftigt, unvermittelbar.",
+        "subheadline": "Würdest du dich heute noch einstellen?",
+        "promise": "Wir suchen Menschen mit Entwicklungspotenzial. Mehrjährige Erfahrung in der Anwendung zukünftiger Technologien setzen wir voraus.",
+        "context": "Fiktive Agenturkampagne zu Romanfolge 35. Die Agentur stellt ihr eigenes Anforderungsprofil auf die Probe. Kein reales Stellenangebot.",
+        "seo_title": "Würden wir uns noch einstellen? – Kompetenz und Marktwert",
+        "seo_description": "Folge 35 des fiktiven Agenturromans Folgenreich: Eine neue Stellenanzeige wirft Fragen nach Kompetenz, Erfahrung, Einkommen und Vermittelbarkeit auf.",
+        "social_title": "Qualifiziert, beschäftigt, unvermittelbar.",
+        "social_description": "Würdest du dich heute noch einstellen? Fiktive Romanfolge 35 von f0lg3nr31ch.",
+        "image": "share/wuerden-wir-uns-noch-einstellen.png",
+        "image_alt": "Fiktive Agenturkampagne: Qualifiziert, beschäftigt, unvermittelbar. Würdest du dich heute noch einstellen?",
+        "image_lines": [
+          "QUALIFIZIERT.",
+          "BESCHAEFTIGT.",
+          "UNVERMITTELBAR."
+        ],
+        "image_detail": [
+          "WUERDEST DU DICH HEUTE",
+          "NOCH EINSTELLEN?"
+        ],
+        "accent": "#D6C9A6"
+      },
+      "approved_by": "Benjamin Lam",
+      "approved_at": "2026-12-23",
+      "research": {
+        "status": "linked",
+        "path": "content/references/wuerden-wir-uns-noch-einstellen.json",
+        "reviewed_on": "2026-12-23"
+      }
     }
   ]
 }

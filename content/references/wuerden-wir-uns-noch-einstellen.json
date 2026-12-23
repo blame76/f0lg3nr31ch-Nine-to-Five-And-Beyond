@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "chapter_id": "wuerden-wir-uns-noch-einstellen",
+  "reviewed_on": "2026-12-23",
+  "appendix_only": true,
+  "editorial_note": "Die Handlung ist fiktiv. Die Diskrepanz zwischen formaler Qualifikation, tatsächlicher Kompetenz, betrieblichem Nutzen und Vermittelbarkeit auf dem Arbeitsmarkt ist jedoch Gegenstand arbeitsmarktökonomischer Forschung. Die folgenden Untersuchungen beleuchten unterschiedliche Aspekte dieser Fragen, ohne die konkrete Situation der Romanfiguren zu belegen.",
+  "sources": [
+    {
+      "id": "oecd-qualifikationen",
+      "placement": "further",
+      "title": "Qualifikation und tatsächliche Beschäftigung",
+      "description": "In der Erhebung über die Kompetenzen Erwachsener sind 28 Prozent der untersuchten abhängig Beschäftigten in Deutschland gemessen am Bildungsabschluss überqualifiziert, sieben Prozent unterqualifiziert. Bei 33 Prozent passt das Fachgebiet des höchsten Abschlusses nicht zum relevantesten Fachgebiet der Tätigkeit. Die Daten betreffen Qualifikationsmismatches, nicht individuelle Unverzichtbarkeit.",
+      "publisher": "OECD",
+      "source_title": "Erhebung über die Kompetenzen Erwachsener 2023: Deutschland (2024)",
+      "url": "https://www.oecd.org/de/publications/erhebung-uber-die-kompetenzen-erwachsener-2023_5c61e314-de/deutschland_a70d92ac-de.html"
+    },
+    {
+      "id": "hidden-workers",
+      "placement": "further",
+      "title": "Qualifizierte Menschen außerhalb des Bewerbungsrasters",
+      "description": "Die Untersuchung betrachtet, wie standardisierte und automatisierte Einstellungsverfahren qualifizierte Arbeitskräfte ausschließen können. Sie beruht auf Befragungen in Deutschland, Großbritannien und den USA; sie belegt keine tatsächliche Ablehnung der fiktiven Bewerber.",
+      "publisher": "Harvard Business School und Accenture",
+      "source_title": "Hidden Workers: Untapped Talent (2021)",
+      "url": "https://www.hbs.edu/managing-the-future-of-work/research/hidden-workers-untapped-talent"
+    },
+    {
+      "id": "skills-based-hiring",
+      "placement": "further",
+      "title": "Stellenanzeige und Einstellungspraxis",
+      "description": "Das Entfernen formaler Abschlussanforderungen aus Stellenanzeigen führt nicht automatisch zu dauerhaft veränderten Einstellungen. Der Bericht untersucht die Lücke zwischen dem Versprechen kompetenzbasierter Einstellung und der beobachteten Praxis.",
+      "publisher": "Harvard Business School und Burning Glass Institute",
+      "source_title": "Skills-Based Hiring: The Long Road from Pronouncements to Practice (2024)",
+      "url": "https://www.burningglassinstitute.org/research/skills-based-hiring-the-long-road-from-pronouncements-to-practice"
+    },
+    {
+      "id": "ai-skills",
+      "placement": "further",
+      "title": "Was sich bei KI-bezogenen Stellen verändert",
+      "description": "Die Studie von Bone, Ehlinger und Stephany analysiert rund elf Millionen britische Stellenanzeigen von 2018 bis Mitte 2024. Bei KI-bezogenen Stellen gewinnen konkrete Fähigkeiten gegenüber formalen Bildungsanforderungen an Bedeutung. Die britischen Ergebnisse lassen sich nicht pauschal auf den deutschen Arbeitsmarkt übertragen.",
+      "publisher": "Institute for New Economic Thinking, University of Oxford",
+      "source_title": "Skills or Degree? The Rise of Skill-Based Hiring for AI and Green Jobs (2025)",
+      "url": "https://www.inet.ox.ac.uk/publications/skills-or-degree-the-rise-of-skill-based-hiring-for-ai-and-green-jobs"
+    },
+    {
+      "id": "wage-premiums",
+      "placement": "further",
+      "title": "Warum Einkommen und Produktivität nicht dasselbe sind",
+      "description": "Fackler, Mueller und Stegmaier untersuchen anhand deutscher Arbeitsmarktdaten Lohnverluste nach Arbeitsplatzverlusten. Ein großer Teil lässt sich durch den Wegfall betriebsspezifischer Lohnprämien erklären. Ein verändertes Einkommen ist deshalb nicht zwangsläufig Ausdruck gesunkener individueller Produktivität.",
+      "publisher": "Journal of the European Economic Association",
+      "source_title": "Explaining Wage Losses After Job Displacement: Employer Size and Lost Firm Wage Premiums (2021)",
+      "url": "https://academic.oup.com/jeea/article-abstract/19/5/2695/6284041"
+    },
+    {
+      "id": "berufseinstieg",
+      "placement": "further",
+      "title": "KI, wirtschaftliche Lage und Berufseinstieg",
+      "description": "Die Befragung von Langer und Wittich zeigt, dass fehlender Personalbedarf, Budgetrestriktionen und die Bevorzugung erfahrener Arbeitskräfte unter den befragten Unternehmen ohne Neueinstellungen von Berufseinsteigenden häufiger als Gründe genannt werden als KI oder Automatisierung. Die Studie erlaubt keine eindeutige kausale Zuordnung zur KI.",
+      "publisher": "ifo Institut",
+      "source_title": "KI am Arbeitsplatz und Hürden beim Berufseinstieg: Die Sicht von Recruiter*innen und Kandidat*innen (01.12.2026)",
+      "url": "https://www.ifo.de/publikationen/2026/aufsatz-zeitschrift/ki-am-arbeitsplatz-und-huerden-beim-berufseinstieg"
+    }
+  ]
+}
