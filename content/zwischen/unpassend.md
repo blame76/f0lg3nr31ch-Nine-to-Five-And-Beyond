@@ -4,11 +4,17 @@ Happy New Year.
 
 Sie würde das neue Jahr arbeitslos beginnen.
 
-Sie scrollte durch die Stellenanzeigen, als auf Spotify ein Lied anlief, das sie lange nicht mehr gehört hatte.
+Der junge Mann ihr gegenüber nahm seinen Rucksack auf den Schoß, damit sie ihre Tasche abstellen konnte.
+
+„Danke.“
+
+Sie klemmte das zusammengerollte Demonstrationsplakat zwischen ihre Knie und zog ihr Handy heraus. Unter einem Fingernagel klebte noch gelbe Farbe.
+
+Sie setzte ihre Kopfhörer auf und scrollte durch die Stellenanzeigen, als auf Spotify ein Lied anlief, das sie lange nicht mehr gehört hatte.
 
 *Ally McBeal.*
 
-Damals hatte sie es zum ersten Mal bewusst wahrgenommen. In der Fassung von Vonda Shepard. Aber die Stimme klang anders. Sie griff nach ihrem Handy.
+Damals hatte sie es zum ersten Mal bewusst wahrgenommen. In der Fassung von Vonda Shepard. Aber die Stimme klang anders.
 
 Skeeter Davis – The End of the World.
 
