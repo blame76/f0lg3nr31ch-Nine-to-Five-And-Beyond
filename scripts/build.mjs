@@ -13,6 +13,7 @@ import {about,imprint,privacy,license} from './pages.mjs';
 import {renderCampaignImage} from './social-image.mjs';
 import {renderResearchChapter} from './references.mjs';
 import {renderAdminBookAd} from './book-ad.mjs';
+import {renderInfinityFeed,infinitySlug} from './infinity-scroll.mjs';
 import {renderLlmsTxt,renderRss,renderNotFound,renderArdManifest,renderLegacyAiCatalog} from './discovery.mjs';
 import {installPartnerweltRedesign} from './partnerwelt-redesign.mjs';
 import {installPartnerweltSocial} from './partnerwelt-social.mjs';
@@ -358,6 +359,8 @@ output(essaySlug+'index.html',renderEssay({markdown:readFileSync(path.join(root,
 output(essaySlug+'share-preview.png',renderCampaignImage({position:1,campaign:{accent:'#E8FF00',ki_beratung_essay_card:true}}));
 output(columnSlug+'index.html',renderColumn({markdown:readFileSync(path.join(root,'content/magazine/2026-12/erfolgreich-abhaengig.md'),'utf8'),stylesheet:editorialCss,site}));
 installEditorialAsset('bundles/magazin-2026-12-blame76-share.jpg.base64',columnSlug+'share-preview.jpg','47c6aa721aa39c9ecb9a91b88794f3b2426dde4403f1944ce0dc292077b1da3b');
+// Stand-alone, unnumbered fiction feed; deliberately excluded from discovery.
+output(infinitySlug+'index.html',renderInfinityFeed(readJson('content/infinity-scroll/feed.json'),site));
 // Synchronize canonical and robots policy for all output, including static sub-sites.
 synchronizePublications(dist,site,publications);
 const indexable=publications.filter(p=>p.index);

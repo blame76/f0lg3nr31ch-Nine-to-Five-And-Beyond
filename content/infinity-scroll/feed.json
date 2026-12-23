@@ -1,0 +1,255 @@
+{
+  "schemaVersion": 1,
+  "viewpoint": "kathrin",
+  "authors": {
+    "kathrin": {
+      "name": "Kathrin Voss",
+      "handle": "kathrin.v",
+      "color": "clay",
+      "avatar": "kathrin.webp"
+    },
+    "keinplan": {
+      "name": "Noch keinen Plan",
+      "handle": "keinplan",
+      "color": "moss"
+    },
+    "elisa": {
+      "name": "Elisa",
+      "handle": "elisa_zwischen_allem",
+      "color": "gold"
+    },
+    "jannis": {
+      "name": "Jannis",
+      "handle": "jannis.baut",
+      "color": "blue"
+    },
+    "holger": {
+      "name": "Holger",
+      "handle": "papierunddruck",
+      "color": "moss"
+    },
+    "jana": {
+      "name": "Jana",
+      "handle": "janagenug",
+      "color": "clay",
+      "avatar": "jana.webp"
+    },
+    "rika": {
+      "name": "Rika",
+      "handle": "rikamacht",
+      "color": "violet",
+      "avatar": "rika.webp"
+    },
+    "chris": {
+      "name": "Chris",
+      "handle": "chris.ohne.filter",
+      "color": "blue",
+      "avatar": "chris.webp"
+    },
+    "frank": {
+      "name": "Frank",
+      "handle": "frank_freitag",
+      "color": "gold",
+      "avatar": "frank.webp",
+      "avatarPosition": "top"
+    },
+    "silvia": {
+      "name": "Silvia",
+      "handle": "nebenbeisilvia",
+      "color": "moss"
+    },
+    "neo": {
+      "name": "neo",
+      "handle": "neomorgen",
+      "color": "violet",
+      "avatar": "neo.webp"
+    }
+  },
+  "posts": [
+    {
+      "id": "kein-hausarzt",
+      "author": "keinplan",
+      "publishedAt": "2026-12-23T07:12:00+01:00",
+      "text": "Scheiße, fühle mich krank. Habe keinen Hausarzt. Ausgerechnet jetzt.",
+      "comments": [
+        {
+          "id": "kein-hausarzt-a",
+          "author": "elisa",
+          "publishedAt": "2026-12-23T07:18:00+01:00",
+          "text": "Hatte gehofft, dieses Jahr wenigstens ohne sowas zu Ende zu bringen. Gute Besserung."
+        },
+        {
+          "id": "kein-hausarzt-b",
+          "author": "chris",
+          "publishedAt": "2026-12-23T07:26:00+01:00",
+          "text": "Wir reden über die Zukunft der Medizin und ich komme seit Wochen nicht mal ans Telefon einer Praxis."
+        }
+      ]
+    },
+    {
+      "id": "alles-nicht-mehr",
+      "author": "jana",
+      "publishedAt": "2026-12-23T07:39:00+01:00",
+      "text": "Ich kann das alles nicht mehr sehen.\nKI, Krise, KI, Krise, noch eine KI. Ich wollte eigentlich nur ein Rezept für Kartoffelsalat.",
+      "comments": [
+        {
+          "id": "alles-nicht-mehr-a",
+          "author": "frank",
+          "publishedAt": "2026-12-23T07:45:00+01:00",
+          "text": "App zu und Kartoffeln kochen."
+        },
+        {
+          "id": "alles-nicht-mehr-b",
+          "author": "jana",
+          "publishedAt": "2026-12-23T07:49:00+01:00",
+          "text": "Wenn es nur die App wäre.",
+          "replyTo": "alles-nicht-mehr-a"
+        }
+      ]
+    },
+    {
+      "id": "weihnachtsmarkt",
+      "author": "rika",
+      "publishedAt": "2026-12-23T08:02:00+01:00",
+      "text": "KI und Weihnachtsmarkt. Gestern an einem Stand lauter KI-generierte Weihnachtsmotive auf Tassen gesehen. Irgendwie hatte ich auf etwas anderes gehofft.",
+      "comments": [
+        {
+          "id": "weihnachtsmarkt-a",
+          "author": "jannis",
+          "publishedAt": "2026-12-23T08:08:00+01:00",
+          "text": "Wenn die Tasse schön ist, ist sie schön. Warum muss alles von Hand gemacht sein?"
+        },
+        {
+          "id": "weihnachtsmarkt-b",
+          "author": "holger",
+          "publishedAt": "2026-12-23T08:11:00+01:00",
+          "text": "Muss es doch gar nicht. Mich interessiert, was vom Preis bei wem ankommt.",
+          "replyTo": "weihnachtsmarkt-a"
+        },
+        {
+          "id": "weihnachtsmarkt-c",
+          "author": "rika",
+          "publishedAt": "2026-12-23T08:14:00+01:00",
+          "text": "Ich wollte einfach mit jemandem reden, der etwas gemacht hat, das ihm etwas bedeutet."
+        }
+      ]
+    },
+    {
+      "id": "keine-mails",
+      "author": "neo",
+      "publishedAt": "2026-12-23T08:25:00+01:00",
+      "text": "Automatisieren. Jetzt.\nIch lese keine Mails mehr selbst. Mein Agent sortiert, fasst zusammen und erstellt die Antworten. Was für eine Befreiung.",
+      "comments": [
+        {
+          "id": "keine-mails-a",
+          "author": "jannis",
+          "publishedAt": "2026-12-23T08:28:00+01:00",
+          "text": "Genau das. Die halbe Woche besteht aus Kopfarbeit, die keine sein müsste."
+        },
+        {
+          "id": "keine-mails-b",
+          "author": "elisa",
+          "publishedAt": "2026-12-23T08:31:00+01:00",
+          "text": "Ich warte seit drei Tagen auf eine Antwort auf eine ziemlich wichtige Mail. Ist meine vielleicht in irgendeiner Zusammenfassung verschwunden?"
+        },
+        {
+          "id": "keine-mails-c",
+          "author": "neo",
+          "publishedAt": "2026-12-23T08:36:00+01:00",
+          "text": "Kann passieren. Ist mir vorher aber auch passiert.",
+          "replyTo": "keine-mails-b"
+        }
+      ]
+    },
+    {
+      "id": "digitale-produkte",
+      "author": "jannis",
+      "publishedAt": "2026-12-23T08:41:00+01:00",
+      "text": "Digitale Produkte sind die besten. Kein Lager. Kein Versand. Einmal erstellen, immer wieder verkaufen. Warum machen wir das nicht alle?",
+      "comments": [
+        {
+          "id": "digitale-produkte-a",
+          "author": "chris",
+          "publishedAt": "2026-12-23T08:44:00+01:00",
+          "text": "Und wer kauft die ganzen Sachen, wenn wir sie alle verkaufen?"
+        },
+        {
+          "id": "digitale-produkte-b",
+          "author": "silvia",
+          "publishedAt": "2026-12-23T08:47:00+01:00",
+          "text": "Ich verkaufe seit Jahren digitale Schnittmuster nebenbei. Funktioniert für mich. Aber Beratung, Updates und die ganzen Rückfragen macht keiner für mich."
+        },
+        {
+          "id": "digitale-produkte-c",
+          "author": "jannis",
+          "publishedAt": "2026-12-23T08:53:00+01:00",
+          "text": "Okay. Vielleicht verkaufe ich erstmal eins.",
+          "replyTo": "digitale-produkte-a"
+        }
+      ]
+    },
+    {
+      "id": "kartoffeln",
+      "author": "frank",
+      "publishedAt": "2026-12-23T08:56:00+01:00",
+      "text": "Ich habe gerade festgestellt, dass ich für morgen neun Kilo Kartoffeln gekauft habe. Wir sind vier.",
+      "comments": [
+        {
+          "id": "kartoffeln-a",
+          "author": "jana",
+          "publishedAt": "2026-12-23T08:58:00+01:00",
+          "text": "Ich hätte gerne dein Rezept."
+        }
+      ]
+    },
+    {
+      "id": "erfahrung",
+      "author": "kathrin",
+      "publishedAt": "2026-12-23T09:02:00+01:00",
+      "text": "Ich bin 37. Wann genau wurde aus Berufserfahrung eigentlich ein Vermittlungshemmnis?",
+      "comments": [
+        {
+          "id": "erfahrung-a",
+          "author": "neo",
+          "publishedAt": "2026-12-23T09:06:00+01:00",
+          "text": "Vielleicht mal schauen, was man heute mit KI machen kann, statt sich an alte Abläufe zu klammern."
+        },
+        {
+          "id": "erfahrung-b",
+          "author": "kathrin",
+          "publishedAt": "2026-12-23T09:09:00+01:00",
+          "text": "Das habe ich die letzten zwei Jahre beruflich gemacht.",
+          "replyTo": "erfahrung-a"
+        }
+      ]
+    },
+    {
+      "id": "gute-nachricht",
+      "author": "elisa",
+      "publishedAt": "2026-12-23T09:14:00+01:00",
+      "text": "Meine Schwester hat endlich wieder einen Job. Seit gestern redet sie zum ersten Mal seit Monaten über etwas anderes.",
+      "comments": [
+        {
+          "id": "gute-nachricht-a",
+          "author": "rika",
+          "publishedAt": "2026-12-23T09:16:00+01:00",
+          "text": "Das freut mich richtig."
+        }
+      ]
+    },
+    {
+      "id": "kunde",
+      "author": "holger",
+      "publishedAt": "2026-12-23T09:21:00+01:00",
+      "text": "Ein Kunde hat mir gerade erzählt, er könne sich zum ersten Mal ein professionelles Plakat leisten, weil wir ein paar Arbeitsschritte mit KI hinbekommen haben, ohne sie berechnen zu müssen. Schön, sowas.",
+      "comments": [
+        {
+          "id": "kunde-a",
+          "author": "silvia",
+          "publishedAt": "2026-12-23T09:25:00+01:00",
+          "text": "Und ich hoffe, dass er wiederkommt und du dann auch deine Arbeit bezahlt bekommst."
+        }
+      ]
+    }
+  ]
+}
