@@ -1,16 +1,30 @@
-Die Kündigung war im Herbst gekommen. Zum Jahresende würde ihr Arbeitsverhältnis enden.
+Die Kündigung war im Herbst gekommen. Die Frist lief bis zum 31. Dezember.
 
 Happy New Year.
 
-Sie scrollte durch die Stellenanzeigen. Auf Spotify lief ein Lied, das sie damals bei *Ally McBeal* zum ersten Mal bewusst gehört hatte. In der Fassung von Vonda Shepard. Das Original war wesentlich älter.
+Sie würde das neue Jahr arbeitslos beginnen.
 
-Sie sah auf ihr Handy.
+Sie scrollte durch die Stellenanzeigen, als auf Spotify ein Lied anlief, das sie lange nicht mehr gehört hatte.
+
+*Ally McBeal.*
+
+Damals hatte sie es zum ersten Mal bewusst wahrgenommen. In der Fassung von Vonda Shepard. Aber die Stimme klang anders. Sie griff nach ihrem Handy.
 
 Skeeter Davis – The End of the World.
 
-Sie hatte das Lied seit Jahren nicht mehr gehört. Jetzt lauschte sie auf den Text, während sie auf dem Bildschirm die Anforderungen an ihre nächste berufliche Zukunft las.
+Das Original. Von 1962.
 
-Gewünschter Eintrittstermin: ab sofort.
+Sie hörte eine Weile zu, ohne weiterzuscrollen. Diese eigenartig sanfte Stimme, die von etwas sang, das für einen Menschen die ganze Welt veränderte, während für alle anderen das Leben einfach weiterging.
+
+Damals hatte sie das Lied mit Liebeskummer verbunden.
+
+Im Treppenhaus wünschten sich zwei Nachbarn einen guten Rutsch.
+
+Sie scrollte weiter.
+
+*Freuen Sie sich mit uns auf ein erfolgreiches Jahr 2027.*
+
+Sie hatte nie darüber nachgedacht, dass man auch um einen Teil seines Lebens trauern konnte, ohne einen Menschen verloren zu haben.
 
 Wie passend, dachte sie.
 
