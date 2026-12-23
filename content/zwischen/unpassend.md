@@ -18,9 +18,11 @@ Sie hörte eine Weile zu, ohne weiterzuscrollen. Diese eigenartig sanfte Stimme,
 
 Damals hatte sie das Lied mit Liebeskummer verbunden.
 
-Im Treppenhaus wünschten sich zwei Nachbarn einen guten Rutsch.
+Eine Nachricht erschien auf ihrem Handy.
 
-Sie scrollte weiter.
+„Was machst du eigentlich Silvester?“
+
+Sie ließ die Nachricht unbeantwortet und scrollte weiter.
 
 *Freuen Sie sich mit uns auf ein erfolgreiches Jahr 2027.*
 
