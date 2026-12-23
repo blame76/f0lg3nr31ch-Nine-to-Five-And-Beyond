@@ -8,3 +8,5 @@
 @media(prefers-color-scheme:dark){:root{--bg:#181c1a;--paper:#242925;--ink:#f7f2e8;--muted:#b9c3b9;--line:#4e594f;--accent:#ffab96;--accent-strong:#ffc3b5;--focus:#ffbd55}.brand-mark{background:var(--accent);color:#242925}.load-more{color:#242925}}
 
 .origin{font-size:.85rem;margin:.75rem 0 0;color:var(--muted)}
+
+.avatar-photo{object-fit:cover;object-position:center;aspect-ratio:1}.avatar-photo.avatar-top{object-position:center top}

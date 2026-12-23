@@ -1,6 +1,6 @@
 # Infinity Scroll — redaktioneller Workflow
 
-Eine eigenständige, fiktive Feed-Leseansicht im Folgenreich-Universum. Keine Kopie einer realen Plattform. Keine echten Nutzerkonten, keine öffentlichen Eingaben, keine Tracking- oder externen Skripte und kein Backend. Die **Inhalte sind ein literarischer Entwurf und kein Social-Media-Monitoring**.
+Eine eigenständige, fiktive Feed-Leseansicht im Folgenreich-Universum. Keine Kopie einer realen Plattform. Keine echten Nutzerkonten, keine öffentlichen Eingaben, keine Tracking- oder externen Skripte und kein Backend. Die **Inhalte sind ein literarische Fiktion und kein Social-Media-Monitoring**.
 
 ## Wo werden Posts gepflegt?
 
@@ -33,6 +33,10 @@ Kommentare im `comments`-Array ergänzen:
 
 Antwort auf einen früheren Kommentar desselben Threads: zusätzlich `"replyTo": "kaffee-am-mittwoch-a"`. Kommentare werden chronologisch, Posts nach neuestem Zeitpunkt zuerst angeordnet. Permalinks: `/infinity-scroll/#post-kaffee-am-mittwoch` bzw. `#comment-kaffee-am-mittwoch-a`. Neue Beiträge dürfen sehr kurz sein; mehrere Perspektiven und offene Fragen sind erwünscht. Keine erfundenen Quellen, echten Nutzernamen oder zusammengesetzten realen Biografien.
 
+### Profilbilder
+
+Optionales Feld `avatar` in einem Profil: lokaler WebP-Dateiname (z. B. `kathrin.webp`) aus `public/infinity-scroll/avatars/`. Ohne Bild werden Initialen gerendert. Optional `avatarPosition: "top"` für den oberen Bildausschnitt (Standard: Mitte). Nur freigegebene Motive verwenden, bewusst beiläufige Unschärfe respektieren, technisch verkleinern und Metadaten entfernen. Keine externen Bildquellen zur Laufzeit. 
+
 ## Prüfen und veröffentlichen
 
 ```sh
@@ -43,4 +47,4 @@ npm run build
 
 `dist/infinity-scroll/index.html` lokal prüfen, insbesondere vollständige No-JS-Ansicht und mobile Lesbarkeit. Die Seite bleibt außerhalb des Folgenregisters, der Sitemap, des RSS und von llms.txt (noindex). Die bestehende Romanausgabe wird nicht verändert. Ein direkter redaktioneller Link von „Unpassend.“ kann nach Abstimmung der separaten Reader-PRs hinzugefügt werden; die Feed-Seite verlinkt bereits zur Begegnung aus Folge 34.
 
-Der PR ist technische und literarische Arbeitsfassung, keine Veröffentlichungsfreigabe. Ergänzungen über kleine PRs; erst nach konkreter Autorenfreigabe in die veröffentlichte Fassung übernehmen.
+Ergänzungen über kleine PRs; erst nach konkreter Autorenfreigabe in die veröffentlichte Fassung übernehmen.

@@ -2,6 +2,7 @@
 import {escapeHtml} from './lib.mjs';
 export const infinitySlug='infinity-scroll/';
 const ID=/^[a-z0-9]+(?:-[a-z0-9]+)*$/;
+const AVATAR=/^[a-z0-9]+(?:-[a-z0-9]+)*\.webp$/;
 const HANDLE=/^[a-z0-9._]{1,40}$/;
 const TIME=/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:Z|[+-]\d{2}:\d{2})$/;
 const colors=new Set(['clay','moss','violet','gold','blue']);
@@ -16,6 +17,8 @@ export function validateInfinityFeed(feed){
   if(!ID.test(id)||!a||!validText(a.name,60)||typeof a.handle!=='string'||!HANDLE.test(a.handle)||!colors.has(a.color))issues.push('Invalid author: '+id);
   else if(handles.has(a.handle))issues.push('Duplicate handle: '+a.handle);
   else handles.add(a.handle);
+  if(a?.avatar!==undefined && (typeof a.avatar!=='string'||!AVATAR.test(a.avatar)))issues.push('Invalid avatar: '+id);
+  if(a?.avatarPosition!==undefined && (!a.avatar||!['top','center'].includes(a.avatarPosition)))issues.push('Invalid avatar position: '+id);
  }
  if(!own(feed.authors,feed.viewpoint))issues.push('Unknown viewpoint');
  const validateEntry=(entry,label)=>{
@@ -50,8 +53,12 @@ const initials=name=>name.trim().split(/\s+/).slice(0,2).map(s=>Array.from(s)[0]
 const timeOrder=(a,b)=>Date.parse(a.publishedAt)-Date.parse(b.publishedAt)||a.id.localeCompare(b.id,'de');
 const E=escapeHtml;
 function timestamp(entry){return '<time datetime="'+E(entry.publishedAt)+'">'+E(fmt.format(new Date(entry.publishedAt)))+'</time>';}
+function avatarMarkup(author){
+ if(!author.avatar)return '<span class="avatar tone-'+author.color+'" aria-hidden="true">'+E(initials(author.name))+'</span>';
+ return '<img class="avatar avatar-photo tone-'+author.color+(author.avatarPosition==='top'?' avatar-top':'')+'" src="/infinity-scroll/avatars/'+E(author.avatar)+'" alt="" width="42" height="42" decoding="async">';
+}
 function authorHeader(entry,author,anchor){
- return '<div class="post-by"><span class="avatar tone-'+author.color+'" aria-hidden="true">'+E(initials(author.name))+'</span><div class="byline"><span class="name">'+E(author.name)+'</span><span class="handle">@'+E(author.handle)+'</span></div><div class="post-meta">'+timestamp(entry)+'<a href="#'+anchor+'" class="permalink" aria-label="Direktlink zu diesem Beitrag">#</a></div></div>';
+ return '<div class="post-by">'+avatarMarkup(author)+'<div class="byline"><span class="name">'+E(author.name)+'</span><span class="handle">@'+E(author.handle)+'</span></div><div class="post-meta">'+timestamp(entry)+'<a href="#'+anchor+'" class="permalink" aria-label="Direktlink zu diesem Beitrag">#</a></div></div>';
 }
 export function renderInfinityFeed(feed,site){
  const issues=validateInfinityFeed(feed);
@@ -72,7 +79,7 @@ export function renderInfinityFeed(feed,site){
  const canonical=site?'<link rel="canonical" href="'+E(site.replace(/\/$/,'')+'/'+infinitySlug)+'">':'';
  return '<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,follow"><meta name="description" content="Infinity Scroll – ein fiktiver Social-Media-Feed aus dem Folgenreich-Universum."><title>Infinity Scroll · Kathrins Feed</title>'+canonical+'<link rel="stylesheet" href="/infinity-scroll/feed.css"><script defer src="/infinity-scroll/feed.js"></script></head><body>'+
  '<a class="skip" href="#feed">Zum Feed springen</a><header class="masthead"><div class="head-inner"><a href="/infinity-scroll/" class="brand"><span class="brand-mark" aria-hidden="true">∞</span><span>infinity<span class="brand-second">scroll.</span></span></a><a href="/roman/" class="home-link">Folgenreich ↗</a></div></header>'+
- '<main class="layout"><aside class="intro"><p class="context">Aus dem Folgenreich-Universum</p><h1>Kathrins <br>Feed.</h1><p class="claim">Die Welt dreht sich weiter.</p><div class="persona"><span class="avatar tone-'+author.color+'" aria-hidden="true">'+E(initials(author.name))+'</span><div><span class="name">'+E(author.name)+'</span><span class="handle">@'+E(author.handle)+'</span></div></div><p class="fiction">Eine fiktive Plattform. Alle Profile, Beiträge und Kommentare sind Teil einer literarischen Erzählung. Keine echten Nutzerkonten oder öffentlichen Eingaben.</p><p class="origin"><a href="/roman/bin-schon-unterwegs/">Zur Begegnung in der Straßenbahn</a></p></aside>'+
+ '<main class="layout"><aside class="intro"><p class="context">Aus dem Folgenreich-Universum</p><h1>Kathrins <br>Feed.</h1><p class="claim">Die Welt dreht sich weiter.</p><div class="persona">'+avatarMarkup(author)+'<div><span class="name">'+E(author.name)+'</span><span class="handle">@'+E(author.handle)+'</span></div></div><p class="fiction">Eine fiktive Plattform. Alle Profile, Beiträge und Kommentare sind Teil einer literarischen Erzählung. Keine echten Nutzerkonten oder öffentlichen Eingaben.</p><p class="origin"><a href="/roman/bin-schon-unterwegs/">Zur Begegnung in der Straßenbahn</a></p></aside>'+
  '<section id="feed" class="feed" aria-label="Beiträge in Kathrins Feed" tabindex="-1"><div class="feed-top"><h2>Für dich.</h2><span>Neueste zuerst</span></div><div class="posts">'+(html||'<p class="empty">Noch keine Beiträge.</p>')+'</div><div class="feed-end"><button type="button" class="load-more" hidden>Weitere Beiträge</button><p class="status" role="status" aria-live="polite"></p><span class="sentinel" aria-hidden="true"></span></div></section></main>'+
  '<footer><a href="/">Folgenreich</a> · <a href="/experiment/">Über das Projekt</a> · <a href="/impressum/">Impressum</a> · <a href="/datenschutz/">Datenschutz</a></footer></body></html>';
 }

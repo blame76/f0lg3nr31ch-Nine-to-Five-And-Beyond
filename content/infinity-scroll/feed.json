@@ -5,7 +5,8 @@
     "kathrin": {
       "name": "Kathrin Voss",
       "handle": "kathrin.v",
-      "color": "clay"
+      "color": "clay",
+      "avatar": "kathrin.webp"
     },
     "keinplan": {
       "name": "Noch keinen Plan",
@@ -30,22 +31,27 @@
     "jana": {
       "name": "Jana",
       "handle": "janagenug",
-      "color": "clay"
+      "color": "clay",
+      "avatar": "jana.webp"
     },
     "rika": {
       "name": "Rika",
       "handle": "rikamacht",
-      "color": "violet"
+      "color": "violet",
+      "avatar": "rika.webp"
     },
     "chris": {
       "name": "Chris",
       "handle": "chris.ohne.filter",
-      "color": "blue"
+      "color": "blue",
+      "avatar": "chris.webp"
     },
     "frank": {
       "name": "Frank",
       "handle": "frank_freitag",
-      "color": "gold"
+      "color": "gold",
+      "avatar": "frank.webp",
+      "avatarPosition": "top"
     },
     "silvia": {
       "name": "Silvia",
@@ -55,7 +61,8 @@
     "neo": {
       "name": "neo",
       "handle": "neomorgen",
-      "color": "violet"
+      "color": "violet",
+      "avatar": "neo.webp"
     }
   },
   "posts": [

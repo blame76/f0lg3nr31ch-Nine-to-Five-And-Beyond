@@ -85,3 +85,24 @@ test('Load button works without IntersectionObserver',()=>{
  click();
  assert.equal(posts.filter(p=>!p.hidden).length,6);
 });
+
+test('Local avatar photos are optional, valid WebP assets and consistently rendered',()=>{
+ const html=renderInfinityFeed(seed,'https://example.com');
+ const profiles=Object.entries(seed.authors).filter(([,a])=>a.avatar);
+ assert.equal(profiles.length,6);
+ for(const [id,a] of profiles){
+  assert.match(a.avatar,/^[a-z0-9-]+\.webp$/);
+  const bytes=readFileSync(new URL('../public/infinity-scroll/avatars/'+a.avatar,import.meta.url));
+  assert.equal(bytes.toString('ascii',0,4),'RIFF');
+  assert.equal(bytes.toString('ascii',8,12),'WEBP');
+  assert.ok(html.includes('src="/infinity-scroll/avatars/'+a.avatar+'" alt=""'));
+ }
+ assert.match(html,/<span class="avatar tone-moss" aria-hidden="true">NK<\/span>/);
+ assert.match(html,/avatar-top" src="\/infinity-scroll\/avatars\/frank\.webp"/);
+ const bad=structuredClone(seed);
+ bad.authors.frank.avatar='../outside.webp';
+ bad.authors.jana.avatar='https://example.com/photo.webp';
+ bad.authors.neo.avatarPosition='unchecked';
+ assert.equal(validateInfinityFeed(bad).filter(s=>s.includes('Invalid avatar')).length,3);
+ assert.throws(()=>renderInfinityFeed(bad,'https://example.com'));
+});
