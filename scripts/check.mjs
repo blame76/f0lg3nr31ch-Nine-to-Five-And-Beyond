@@ -2,8 +2,10 @@ import {readFileSync} from 'node:fs';
 import path from 'node:path';
 import {validateResearchSources} from './references.mjs';
 import {root,readJson,validateManifest} from './lib.mjs';
+import {validateInfinityFeed} from './infinity-scroll.mjs';
 const manifest=readJson('content/chapters/index.json');
 const errors=validateManifest(readJson('config/site.json'),manifest);
+errors.push(...validateInfinityFeed(readJson('content/infinity-scroll/feed.json')));
 for(const chapter of manifest.chapters||[]) {
  if(chapter.research?.status!=='linked') continue;
  const raw=readFileSync(path.join(root,chapter.path),'utf8').replace(/^# [^\n]+\n+/,'');
