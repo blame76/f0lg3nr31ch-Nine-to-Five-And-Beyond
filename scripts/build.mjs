@@ -14,6 +14,7 @@ import {renderCampaignImage} from './social-image.mjs';
 import {renderResearchChapter} from './references.mjs';
 import {renderAdminBookAd} from './book-ad.mjs';
 import {renderInfinityFeed,infinitySlug} from './infinity-scroll.mjs';
+import {isSpinOffSlug,renderSpinOffImageMeta,spinOffShare} from './spin-off-share.mjs';
 import {renderLlmsTxt,renderRss,renderNotFound,renderArdManifest,renderLegacyAiCatalog} from './discovery.mjs';
 import {installPartnerweltRedesign} from './partnerwelt-redesign.mjs';
 import {installPartnerweltSocial} from './partnerwelt-social.mjs';
@@ -114,13 +115,16 @@ function page({title,description=config.description,slug='',type='website',body,
  if(site){
    head.push('<link rel="canonical" href="'+em(url)+'">');
    head.push('<meta property="og:url" content="'+em(url)+'">');
-   head.push('<meta property="og:image" content="'+em(abs(ogImage))+'">');
-   head.push('<meta property="og:image:secure_url" content="'+em(abs(ogImage))+'">');
-   head.push('<meta property="og:image:type" content="'+(/\.jpe?g$/i.test(ogImage)?'image/jpeg':'image/png')+'">');
-   head.push('<meta property="og:image:width" content="1200">');
-   head.push('<meta property="og:image:height" content="630">');
-   head.push('<meta property="og:image:alt" content="'+em(ogAlt)+'">');
-   head.push('<meta name="twitter:image" content="'+em(abs(ogImage))+'">');
+   if(isSpinOffSlug(slug))head.push(renderSpinOffImageMeta(site));
+   else {
+    head.push('<meta property="og:image" content="'+em(abs(ogImage))+'">');
+    head.push('<meta property="og:image:secure_url" content="'+em(abs(ogImage))+'">');
+    head.push('<meta property="og:image:type" content="'+(/\.jpe?g$/i.test(ogImage)?'image/jpeg':'image/png')+'">');
+    head.push('<meta property="og:image:width" content="1200">');
+    head.push('<meta property="og:image:height" content="630">');
+    head.push('<meta property="og:image:alt" content="'+em(ogAlt)+'">');
+    head.push('<meta name="twitter:image" content="'+em(abs(ogImage))+'">');
+   }
  }
  if(site) head.push('<link rel="describedby" type="text/plain" href="'+em(abs('llms.txt'))+'">');
  if(schema && (ready || (publicIndexReady && type!=='chapter') || (chapterIndexReady && type==='chapter' && indexApprovedChapter))) head.push(structured(schema));
@@ -378,6 +382,15 @@ output('llms.txt',renderLlmsTxt({site,config,chapters:list,ready,publicIndexRead
 output('.well-known/ard.json',renderArdManifest());
 output('.well-known/ai-catalog.json',renderLegacyAiCatalog());
 output('404.html',renderNotFound());
+// Enforce the single share motif across every registered spin-off page, including future chapters.
+if(site){
+ const tags=renderSpinOffImageMeta(site);
+ if(!readFileSync(path.join(dist,spinOffShare.path)).length)throw Error('Missing spin-off share image');
+ for(const p of publications.filter(p=>isSpinOffSlug(p.slug))){
+  const html=readFileSync(path.join(dist,p.slug,'index.html'),'utf8');
+  if(!html.includes(tags))throw Error('Spin-off share preview mismatch: '+p.slug);
+ }
+}
 const audit=auditPublications(dist,site,publications);
 console.log('SEO/GEO build audit: '+JSON.stringify(audit));
 console.log('Pages build finished: '+list.length+' chapters; approved chapter indexing '+(ready || chapterIndexReady?'ENABLED':'DISABLED')+'; full release '+(ready?'ENABLED':'PENDING')+'; URL '+(site||'not set'));
