@@ -13,6 +13,7 @@ import {about,imprint,privacy,license} from './pages.mjs';
 import {renderCampaignImage} from './social-image.mjs';
 import {renderResearchChapter} from './references.mjs';
 import {renderAdminBookAd} from './book-ad.mjs';
+import {renderInfinityFeed,infinitySlug} from './infinity-scroll.mjs';
 import {renderLlmsTxt,renderRss,renderNotFound,renderArdManifest,renderLegacyAiCatalog} from './discovery.mjs';
 import {installPartnerweltRedesign} from './partnerwelt-redesign.mjs';
 import {installPartnerweltSocial} from './partnerwelt-social.mjs';
@@ -309,7 +310,7 @@ for(let i=0;i<list.length;i++){
  '<div class="chapter-text">'+chapterHtml+'</div></article>'+
  '<nav class="pager" aria-label="Folgen-Navigation">'+prev+next+'</nav>'+research.notesHtml+
  (c.id==='bin-schon-unterwegs'?'<section class="research-notes" aria-labelledby="author-stance-link"><p class="eyebrow">Außerhalb der Romanwelt</p><h2 id="author-stance-link">Persönliche Haltung des Projektinitiators</h2><p><a href="/experiment/#persoenliche-haltung">Warum ich Folgenreich mit KI weiterführe – Benjamin Lam</a></p></section>':'')+
- (['bin-schon-unterwegs','wuerden-wir-uns-noch-einstellen'].includes(c.id)?'<section class="research-notes" aria-labelledby="unpassend-link"><p class="eyebrow">Aus der Romanwelt</p><h2 id="unpassend-link">Weiterführende Links</h2><p><a href="/zwischen/unpassend/">Unpassend.</a></p></section>':'')+
+ (['bin-schon-unterwegs','wuerden-wir-uns-noch-einstellen'].includes(c.id)?'<section class="research-notes" aria-labelledby="unpassend-link"><p class="eyebrow">Aus der Romanwelt</p><h2 id="unpassend-link">Weiterführende Links</h2><p><a href="/zwischen/unpassend/">Unpassend. – Eine sich verändernde Arbeitswelt</a></p></section>':'')+
  (c.id==='auch-ohne-mich'?'<section class="research-notes" aria-labelledby="nora-links"><p class="eyebrow">Aus der Romanwelt</p><h2 id="nora-links">Weiterführende Links</h2><p>Noras Beratungsangebot ist fiktiv. Der Arbeitsvertrag ist als reales Lernwerkzeug in einer Testversion verfügbar.</p><ul><li><a href="/partnerwelt/arbeitsprobe-ki/">ARBEITSPROBE / KI – Noras Website</a></li><li><a href="/partnerwelt/arbeitsprobe-ki/angebot/">Das fiktive Beratungsangebot</a></li><li><a href="/partnerwelt/arbeitsprobe-ki/werkzeuge/arbeitsvertrag/">Den Arbeitsvertrag ausprobieren</a></li><li><a href="/partnerwelt/arbeitsprobe-ki/beispiele/kundenservice/">Das Kundenservice-Beispiel</a></li></ul></section>':'')+
  (c.id==='das-haus-hinterm-deich'?'<section class="research-notes" aria-labelledby="ferienhaus-link"><p class="eyebrow">Aus der Romanwelt · Medienkompetenz</p><h2 id="ferienhaus-link">Das fiktive Ferienhaus</h2><p>Eine erfundene Unterkunft mit realen Hinweisen zur Betrugsprävention. Keine Buchung und kein reales Angebot.</p><p><a href="/partnerwelt/ferienhaus-hinterm-deich/">Onepager und Scam-Checkliste öffnen</a> · <a href="/partnerwelt/share/achtung-scam-ferienhaus/">Fiktiver Threads-Warnpost</a></p></section>':'')+
  (c.id==='wir-sind-live'?'<section class="research-notes" aria-labelledby="klingelkeller-link"><p class="eyebrow">Aus der Romanwelt · November 2000</p><h2 id="klingelkeller-link">Wir brauchen noch eine Seite.</h2><p>Die fiktive Website aus der Geschichte ist erhalten geblieben. Probiere eigene Pixelbilder, monophone Klingeltöne und eine kostenlose Bestellsimulation aus.</p><p><a href="/partnerwelt/klingelkeller/">Klingelkeller – Website besuchen</a></p></section>':'')+
@@ -318,7 +319,7 @@ for(let i=0;i<list.length;i++){
 }
 // An unnumbered literary side path, separate from the chapter manifest and feed.
 const unpassendText=readFileSync(path.join(root,'content/zwischen/unpassend.md'),'utf8');
-output('zwischen/unpassend/index.html',page({title:'Unpassend.',description:'Eine Frau liest im Dezember Stellenanzeigen. Eine literarische Miniatur.',slug:'zwischen/unpassend/',body:'<article class="reader" id="romantext" lang="de" aria-labelledby="unpassend-title"><header class="chapter-heading"><h1 id="unpassend-title">Unpassend.</h1></header><div class="chapter-text">'+markdownToHtml(unpassendText)+'</div></article><nav class="pager" aria-label="Verbundene Folgen"><a href="/roman/bin-schon-unterwegs/#unpassend-link">Bin schon unterwegs.</a><a href="/roman/wuerden-wir-uns-noch-einstellen/#unpassend-link">Würden wir uns noch einstellen?</a></nav>'}));
+output('zwischen/unpassend/index.html',page({title:'Unpassend.',description:'Eine Frau liest im Dezember Stellenanzeigen. Eine literarische Miniatur.',slug:'zwischen/unpassend/',body:'<article class="reader" id="romantext" lang="de" aria-labelledby="unpassend-title"><header class="chapter-heading"><h1 id="unpassend-title">Unpassend.</h1></header><div class="chapter-text">'+markdownToHtml(unpassendText)+'</div></article><nav class="pager" aria-label="Verbundene Folgen"><a href="/roman/bin-schon-unterwegs/#unpassend-link">Bin schon unterwegs.</a><a href="/roman/wuerden-wir-uns-noch-einstellen/#unpassend-link">Würden wir uns noch einstellen?</a></nav><section class="research-notes" aria-labelledby="kathrin-feed-link"><p class="eyebrow">Nicht mehr im System</p><h2 id="kathrin-feed-link">Kathrins Feed</h2><p><a href="/infinity-scroll/">Infinity Scroll – Die Welt dreht sich weiter.</a></p></section>'}));
 // Public editorial hub: reliable entry point from the reader, not a new fictional offer.
 const magazineEntries=publications.filter(p=>p.slug.startsWith('magazin/')&&p.slug!=='magazin/');
 const magazineItems='<ul class="list">'+magazineEntries.map(p=>'<li><a href="/'+e(p.slug)+'">'+e(p.title)+'</a><small>'+e(p.description)+'</small></li>').join('')+'</ul>';
@@ -362,6 +363,8 @@ output(essaySlug+'index.html',renderEssay({markdown:readFileSync(path.join(root,
 output(essaySlug+'share-preview.png',renderCampaignImage({position:1,campaign:{accent:'#E8FF00',ki_beratung_essay_card:true}}));
 output(columnSlug+'index.html',renderColumn({markdown:readFileSync(path.join(root,'content/magazine/2026-12/erfolgreich-abhaengig.md'),'utf8'),stylesheet:editorialCss,site}));
 installEditorialAsset('bundles/magazin-2026-12-blame76-share.jpg.base64',columnSlug+'share-preview.jpg','47c6aa721aa39c9ecb9a91b88794f3b2426dde4403f1944ce0dc292077b1da3b');
+// Stand-alone, unnumbered fiction feed; deliberately excluded from discovery.
+output(infinitySlug+'index.html',renderInfinityFeed(readJson('content/infinity-scroll/feed.json'),site));
 // Synchronize canonical and robots policy for all output, including static sub-sites.
 synchronizePublications(dist,site,publications);
 const indexable=publications.filter(p=>p.index);

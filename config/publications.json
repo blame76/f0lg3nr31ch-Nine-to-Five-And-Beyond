@@ -2,6 +2,15 @@
   "schema_version": 1,
   "site_pages": [
     {
+      "slug": "infinity-scroll/",
+      "title": "Infinity Scroll – Kathrins Feed",
+      "section": "Literarische Nebenwelt",
+      "description": "Fiktiver Social-Media-Feed aus dem Folgenreich-Universum.",
+      "type": "CreativeWork",
+      "feed": false,
+      "index": false
+    },
+    {
       "slug": "",
       "title": "Startseite",
       "section": "Projekt",
