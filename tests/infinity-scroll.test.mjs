@@ -106,3 +106,16 @@ test('Local avatar photos are optional, valid WebP assets and consistently rende
  assert.equal(validateInfinityFeed(bad).filter(s=>s.includes('Invalid avatar')).length,3);
  assert.throws(()=>renderInfinityFeed(bad,'https://example.com'));
 });
+
+test('The unnumbered story and the feed remain distinct and link to each other',()=>{
+ const story=config.site_pages.find(p=>p.slug==='zwischen/unpassend/');
+ assert.ok(story);
+ assert.equal(story.index,false);
+ assert.equal(story.feed,false);
+ assert.ok(readJson('content/chapters/index.json').chapters.every(c=>c.id!=='unpassend'));
+ assert.match(renderInfinityFeed(seed,'https://example.com'),/href="\/zwischen\/unpassend\/">Unpassend\./);
+ const build=readFileSync(new URL('../scripts/build.mjs',import.meta.url),'utf8');
+ assert.ok(build.includes("['bin-schon-unterwegs','wuerden-wir-uns-noch-einstellen'].includes(c.id)"));
+ assert.match(build,/href="\/infinity-scroll\/">Infinity Scroll/);
+ assert.match(build,/href="\/zwischen\/unpassend\/">Unpassend\./);
+});

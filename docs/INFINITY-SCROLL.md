@@ -1,6 +1,6 @@
 # Infinity Scroll — redaktioneller Workflow
 
-Eine eigenständige, fiktive Feed-Leseansicht im Folgenreich-Universum. Keine Kopie einer realen Plattform. Keine echten Nutzerkonten, keine öffentlichen Eingaben, keine Tracking- oder externen Skripte und kein Backend. Die **Inhalte sind ein literarische Fiktion und kein Social-Media-Monitoring**.
+Eine eigenständige, fiktive Feed-Leseansicht im Folgenreich-Universum. Keine Kopie einer realen Plattform. Keine echten Nutzerkonten, keine öffentlichen Eingaben, keine Tracking- oder externen Skripte und kein Backend. Die **Inhalte sind literarische Fiktion und kein Social-Media-Monitoring**.
 
 ## Wo werden Posts gepflegt?
 
@@ -45,6 +45,6 @@ npm test
 npm run build
 ```
 
-`dist/infinity-scroll/index.html` lokal prüfen, insbesondere vollständige No-JS-Ansicht und mobile Lesbarkeit. Die Seite bleibt außerhalb des Folgenregisters, der Sitemap, des RSS und von llms.txt (noindex). Die bestehende Romanausgabe wird nicht verändert. Ein direkter redaktioneller Link von „Unpassend.“ kann nach Abstimmung der separaten Reader-PRs hinzugefügt werden; die Feed-Seite verlinkt bereits zur Begegnung aus Folge 34.
+`dist/infinity-scroll/index.html` lokal prüfen, insbesondere vollständige No-JS-Ansicht und mobile Lesbarkeit. Die Seite bleibt außerhalb des Folgenregisters, der Sitemap, des RSS und von llms.txt (noindex). Die bestehende Romanausgabe wird nicht verändert. „Unpassend.“ ist unter den weiterführenden Links der Folgen 34 und 35 erreichbar. Der Seitenweg und der Feed verlinken sich gegenseitig. Beide bleiben unnummeriert und außerhalb der Discovery-Register.
 
 Ergänzungen über kleine PRs; erst nach konkreter Autorenfreigabe in die veröffentlichte Fassung übernehmen.
