@@ -10,6 +10,7 @@ import {renderEssay,essaySlug} from './ki-beratung-essay.mjs';
 import {renderColumn,columnSlug,columnDescription} from './termination-shock-column.mjs';
 import {renderIntranet,renderIntranetTextIndex} from './intranet.mjs';
 import {about,imprint,privacy,license} from './pages.mjs';
+import {renderLanding,landingTitle,landingDescription} from './landing.mjs';
 import {renderCampaignImage} from './social-image.mjs';
 import {renderResearchChapter} from './references.mjs';
 import {renderAdminBookAd} from './book-ad.mjs';
@@ -161,7 +162,7 @@ for(const chapter of list){
 const indexItems=list.map((c,i)=>'<li><a href="/roman/'+e(c.id)+'/">'+e(c.title)+'</a><small>Folge '+(i+1)+' · '+e(c.description)+'</small>'+(c.campaign.editorial_preview?'':'<small>'+((c.campaign.recipe_card||c.campaign.chocolate_card)?'Fiktives Rezept: ':'Fiktive Agenturkampagne: ')+e(c.campaign.headline)+' '+e(c.campaign.subheadline)+'</small>')+'</li>').join('');
 const items='<ol class="list">'+indexItems+'</ol>';
 const book={'@context':'https://schema.org','@type':'Book','@id':abs('roman/#book'),url:abs('roman/'),name:'f0lg3nr31ch – Nine to Five. And Beyond.',inLanguage:'de',genre:'Roman',author:{'@type':'Person',name:config.author_name},isAccessibleForFree:true};
-output('index.html',page({title:'Folgenreich – Fortsetzungsroman über Arbeit und KI',description:"Folgenreich (f0lg3nr31ch) ist ein Fortsetzungsroman über eine fiktive Digitalagentur, Arbeit, Softwareentwicklung und künstliche Intelligenz.",body:'<section class="hero"><p class="eyebrow">Fortsetzungsroman</p><h1>f0lg3nr31ch</h1><p class="lead">Nine to Five. And Beyond.</p><p>Folgenreich ist ein fortlaufender Roman über den Alltag einer fiktiven Digitalagentur. Er erzählt von Menschen, Softwareentwicklung, künstlicher Intelligenz, wirtschaftlichen Entscheidungen und deren Folgen.</p><p>Ein <a href="/magazin/">fiktives Magazin</a> mit recherchierten Fachtexten und eine <a href="/partnerwelt/">fiktive Partnerwelt</a> ergänzen die Geschichten.</p><p>Neu hier? <a href="/roman/'+e(list[0].id)+'/">Mit der ersten Folge beginnen</a>.</p></section><section><h2>Die Geschichten</h2>'+items+'<p><a href="/experiment/">Wie entsteht dieser Roman?</a></p></section>',schema:{'@context':'https://schema.org','@type':'WebSite','@id':abs('#website'),name:'Folgenreich',alternateName:['f0lg3nr31ch','f0lg3nr31ch – Nine to Five. And Beyond.'],url:site+'/',inLanguage:'de',description:"Folgenreich (f0lg3nr31ch) ist ein Fortsetzungsroman über eine fiktive Digitalagentur, Arbeit, Softwareentwicklung und künstliche Intelligenz."}}));
+output('index.html',page({title:landingTitle,description:landingDescription,body:renderLanding(list),schema:{'@context':'https://schema.org','@type':'WebSite','@id':abs('#website'),name:'Folgenreich',alternateName:['f0lg3nr31ch','f0lg3nr31ch – Nine to Five. And Beyond.'],url:site+'/',inLanguage:'de',description:landingDescription}}));
 output('roman/index.html',page({title:'Alle Folgen',slug:'roman/',body:'<section class="hero"><p class="eyebrow">Roman</p><h1>Alle Folgen</h1><p>Geschichten aus dem Alltag einer fiktiven Agentur.</p></section>'+items,schema:book}));
 for(let i=0;i<list.length;i++){
  const c=list[i],source=readFileSync(path.join(root,c.path),'utf8');
