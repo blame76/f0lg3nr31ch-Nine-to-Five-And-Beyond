@@ -151,7 +151,10 @@ test('Build uses per-chapter OG images, truthful SEO, and preserves noindex befo
  }
  assert.match(readFileSync('dist/robots.txt','utf8'),/Allow: \//);
  const home=readFileSync('dist/index.html','utf8');
- assert.ok(home.includes('<ol class="list">'));
+ assert.ok(readFileSync('dist/roman/index.html','utf8').includes('<ol class="list">'),'Complete reading order remains on /roman/');
+ assert.match(home,/Die Zukunft der Arbeit\.<br>Im Testbetrieb\./);
+ assert.match(home,/From pocket to production\./);
+ assert.match(home,/href="\/roman\/"/);
  assert.match(home,/name="robots" content="index,follow"/);
  for(const route of ['roman','experiment','impressum','datenschutz','lizenz']){
   const html=readFileSync('dist/'+route+'/index.html','utf8');

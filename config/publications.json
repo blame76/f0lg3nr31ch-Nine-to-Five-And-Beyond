@@ -14,7 +14,7 @@
       "slug": "",
       "title": "Startseite",
       "section": "Projekt",
-      "description": "Literatur- und Rechercheprojekt über Arbeit, Technologie und Verantwortung.",
+      "description": "Folgenreich untersucht KI, Arbeit und Verantwortung. Ein versioniertes Literatur- und Softwareexperiment mit zwei Git-Repositories, Quality Gates, GitHub Actions und Cloudflare Pages.",
       "type": "WebSite",
       "feed": false,
       "index": true
