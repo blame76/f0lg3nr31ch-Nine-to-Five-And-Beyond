@@ -66,6 +66,13 @@ test('Build uses per-chapter OG images, truthful SEO, and preserves noindex befo
   assert.ok(!html.includes('<aside class="notice"'));
   assert.doesNotMatch(html,/Arbeitsfassung|Release-Kandidat|private[srn]? Autorenarchiv|Öffentliche Vorschau/i);
   assert.ok(html.includes('<div class="chapter-text">'));
+  if(c.id==='wir-sind-erreichbar'){
+   const prose=html.slice(html.indexOf('<div class="chapter-text">',article),articleEnd);
+   assert.equal((prose.match(/<h2>/g)||[]).length,15);
+   assert.ok(!prose.includes('Sonderfolge – Wir sind erreichbar.'));
+   assert.equal((prose.match(/<p>11:03 Uhr<\/p>/g)||[]).length,2);
+   assert.ok(prose.includes('<p>In der Agentur war er noch als verfügbar gekennzeichnet.</p>'));
+  }
   assert.ok(html.includes('<meta name="author" content="Benjamin Lam">'));
   assert.ok((html.slice(article,articleEnd).match(/<p>/g)||[]).length>20);
   assert.ok(!html.slice(html.indexOf('<body>')).includes('<img'), 'OG images belong in metadata, not body');
